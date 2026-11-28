@@ -130,6 +130,9 @@ html.intro .loader.out { transform: translateY(-100%); }
 .nav-links a { position: relative; padding: 10px 0; color: #bed0e1; font: 500 .9rem/1 var(--ff-b); text-decoration: none; transition: color .25s; }
 .nav-links a:hover, .nav-links a.active { color: var(--tx); }
 .nav-ind { position: absolute; left: 0; bottom: 0; width: 0; height: 2px; border-radius: 2px; background: var(--grad); box-shadow: 0 0 10px var(--acc); opacity: 0; transition: transform .5s var(--ez), width .5s var(--ez), opacity .3s; pointer-events: none; }
+.lang-switch { display: inline-flex; align-items: center; gap: 3px; flex: 0 0 auto; padding: 3px; border: 1px solid var(--line2); border-radius: 999px; background: rgba(10, 28, 47, .8); }
+.lang-switch a { padding: 6px 7px; border-radius: 999px; color: var(--mute); font: 700 .68rem var(--ff-m); text-decoration: none; }
+.lang-switch a[aria-current="page"] { background: var(--btn); color: #021019; }
 .burger { position: relative; display: none; width: 46px; height: 46px; flex: 0 0 auto; border: 1px solid var(--line2); border-radius: 50%; background: rgba(255, 255, 255, .03); cursor: pointer; }
 .burger i { position: absolute; left: 14px; right: 14px; height: 2px; border-radius: 2px; background: var(--tx); transition: transform .4s var(--ez), top .4s var(--ez); }
 .burger i:first-child { top: 18px; }
@@ -295,6 +298,36 @@ section[id] { scroll-margin-top: 64px; }
 .service-card .more .ico { width: 14px; height: 14px; transition: transform .35s var(--ez); }
 .service-card:hover .more { color: var(--acc); }
 .service-card:hover .more .ico { transform: translateX(4px); }
+.service-card.cnc-service { grid-column: 1 / -1; min-height: 0; }
+.service-card.cnc-service h3 { margin-top: 24px; }
+.service-card.cnc-service p { max-width: 780px; }
+
+/* percorso CNC: anteprima del software e passaggio alla pagina interna */
+.cnc-focus-cta { margin-top: 32px; }
+.focus-visual.cnc-preview { display: flex; flex-direction: column; min-height: 0; color: inherit; text-decoration: none; transition: transform .5s var(--ez), border-color .3s, box-shadow .5s; }
+.cnc-preview:hover { transform: translateY(-6px); border-color: rgba(45, 212, 255, .6); box-shadow: 0 44px 100px -30px rgba(0, 0, 0, .75), 0 0 60px -32px rgba(45, 212, 255, .55); }
+.cnc-preview-screen { position: relative; display: block; margin: 26px 26px 16px; overflow: hidden; border: 1px solid rgba(45, 212, 255, .27); border-radius: 16px; background: var(--bg); box-shadow: 0 20px 42px rgba(0, 0, 0, .38); }
+.cnc-preview-screen img { display: block; width: 100%; height: auto; transition: transform .7s var(--ez); }
+.cnc-preview:hover .cnc-preview-screen img { transform: scale(1.035); }
+.cnc-preview-screen::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(105deg, transparent 38%, rgba(45, 212, 255, .13) 50%, transparent 62%); transform: translateX(-120%); pointer-events: none; }
+.cnc-preview.live .cnc-preview-screen::after { animation: cncScreenSweep 5s ease-in-out infinite; }
+@keyframes cncScreenSweep { 0%, 18% { transform: translateX(-120%); } 50%, 100% { transform: translateX(120%); } }
+.cnc-preview-flow { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 0 26px 18px; color: var(--tx2); font: 600 .7rem var(--ff-m); letter-spacing: .04em; }
+.cnc-preview-flow > span, .cnc-preview-flow > strong { padding: 9px 11px; border: 1px solid rgba(147, 171, 195, .2); border-radius: 9px; background: rgba(7, 20, 34, .7); }
+.cnc-preview-flow > strong { color: var(--ok); border-color: rgba(73, 230, 161, .3); }
+.cnc-preview-flow .ico { color: var(--acc); }
+.cnc-preview-action { display: inline-flex; align-items: center; gap: 8px; margin: auto 26px 24px; color: var(--acc); font: 600 .9rem var(--ff-d); }
+.cnc-preview-action .ico { transition: transform .3s var(--ez); }
+.cnc-preview:hover .cnc-preview-action .ico { transform: translateX(5px); }
+.cnc-transition { position: fixed; inset: 0; z-index: 300; display: grid; place-items: center; background: radial-gradient(circle at 50% 45%, #102b46, #050b14 67%); opacity: 0; visibility: hidden; transform: translateY(102%); pointer-events: none; transition: transform .62s var(--ez2), opacity .62s, visibility 0s linear .62s; }
+body.cnc-leaving .cnc-transition { opacity: 1; visibility: visible; transform: translateY(0); pointer-events: auto; transition: transform .62s var(--ez2), opacity .62s; }
+.cnc-transition-inner { display: grid; justify-items: center; gap: 10px; text-align: center; }
+.cnc-transition-inner img { width: 74px; height: auto; filter: drop-shadow(0 0 24px rgba(45, 212, 255, .45)); }
+.cnc-transition-inner span { color: var(--mute); font: 600 .68rem var(--ff-m); letter-spacing: .22em; }
+.cnc-transition-inner strong { color: var(--tx); font: 700 clamp(2.8rem, 8vw, 5.2rem)/1 var(--ff-d); letter-spacing: -.05em; }
+.cnc-transition-inner i { display: block; width: 180px; height: 2px; margin-top: 12px; background: var(--grad); transform: scaleX(0); transform-origin: left; }
+body.cnc-leaving .cnc-transition-inner i { animation: cncProgress .58s ease-out .08s forwards; }
+@keyframes cncProgress { to { transform: scaleX(1); } }
 
 /* sezioni con pannello */
 .focus-section { padding: 130px 0; }
@@ -558,7 +591,7 @@ html:not(.js) .home-score::before, .panel.live .home-score::before { --p: var(--
 .back-link:hover { color: var(--tx); }
 .legal-ftr { padding: 30px 0 40px; }
 
-@media (max-width: 1140px) {
+@media (max-width: 1280px) {
   .nav { gap: 14px; }
   .nav-links { display: none; }
   .burger { display: block; }

@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /invia.php
+Disallow: /cnc/invia.php
 
-Sitemap: https://eacweb.vercel.app/sitemap.xml
+Sitemap: https://eactechnologies.it/sitemap.xml

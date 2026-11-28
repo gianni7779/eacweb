@@ -2,9 +2,8 @@
 (function () {
   'use strict';
 
-  var CONTACT_EMAIL = 'infoelectronicascione@gmail.com';
+  var CONTACT_EMAIL = 'info@eactechnologies.it';
   var CONTACT_PHONE = '339 174 9658';
-  var WHATSAPP_NUMBER = '393391749658';
 
   var root = document.documentElement;
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -305,8 +304,7 @@
     }
   }
 
-  // modulo contatti: online spedisce con invia.php; se non funziona (o se il sito
-  // e' aperto sul PC) apre il programma di posta, cosi' la richiesta non si perde
+  // Il modulo spedisce dal server tramite invia.php.
   var form = document.getElementById('project-form');
   var status = document.getElementById('form-status');
   if (form && status) {
@@ -328,33 +326,8 @@
       if (!form.reportValidity()) return;
 
       var data = new FormData(form);
-      var value = function (name) { return String(data.get(name) || '').trim(); };
-      var details = [
-        ['Nome', value('nome')],
-        ['Azienda', value('azienda')],
-        ['Email', value('email')],
-        ['Telefono', value('telefono')],
-        ['Tipo di progetto', value('tipo')],
-        ['Budget indicativo', value('budget')]
-      ].filter(function (row) { return row[1]; })
-        .map(function (row) { return row[0] + ': ' + row[1]; })
-        .join('\n');
-      var message = details + '\n\n' + value('descrizione');
-
-      if (event.submitter && event.submitter.value === 'whatsapp') {
-        window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent('Richiesta dal sito EAC\n\n' + message), '_blank', 'noopener');
-        showStatus('Abbiamo aperto WhatsApp con la richiesta già scritta: premi Invia nella chat per completare.');
-        return;
-      }
-
-      var openMail = function () {
-        var subject = 'Richiesta dal sito - ' + value('tipo');
-        window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
-        showStatus('Si apre il tuo programma di posta con la richiesta già scritta: premi Invia per completare. Se non si apre nulla, scrivici a ' + CONTACT_EMAIL + ' o chiama il ' + CONTACT_PHONE + '.');
-      };
-
       setBusy(true);
-      fetch('invia.php', { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+      fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
         .then(function (response) { return response.ok ? response.json() : { ok: false }; })
         .catch(function () { return { ok: false }; })
         .then(function (result) {
@@ -363,10 +336,26 @@
             form.reset();
             showStatus('Richiesta inviata! Ti ricontatteremo al più presto.');
           } else {
-            openMail();
+            showStatus('Invio non riuscito. Riprova oppure scrivici a ' + CONTACT_EMAIL + ' o chiama il ' + CONTACT_PHONE + '.');
           }
         });
     });
+  }
+
+  // passaggio alla pagina CNC, con navigazione immediata per chi riduce le animazioni
+  var cncTransition = document.getElementById('cnc-transition');
+  if (cncTransition) {
+    each(document.querySelectorAll('a[data-cnc-link]'), function (link) {
+      link.addEventListener('click', function (event) {
+        if (reduced || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target === '_blank') return;
+        event.preventDefault();
+        if (document.body.classList.contains('cnc-leaving')) return;
+        try { sessionStorage.setItem('eac-cnc-arriving', '1'); } catch (err) { /* navigazione privata */ }
+        document.body.classList.add('cnc-leaving');
+        window.setTimeout(function () { window.location.href = link.href; }, 690);
+      });
+    });
+    window.addEventListener('pageshow', function () { document.body.classList.remove('cnc-leaving'); });
   }
 
   var year = document.getElementById('year');

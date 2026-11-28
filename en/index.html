@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>/* animazioni attive; introduzione solo alla prima visita */document.documentElement.classList.add('js');try{if(!sessionStorage.getItem('eac-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro')}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b14">
+  <title>EAC Technologies | Integrated systems for homes and businesses</title>
+  <meta name="description" content="EAC Technologies designs and integrates home automation, networks, video surveillance, backups, automations, websites, and apps for homes and businesses. A single point of contact, everything connected.">
+  <link rel="canonical" href="https://eactechnologies.it/en/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EAC Technologies">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://eactechnologies.it/en/">
+  <meta property="og:title" content="EAC Technologies | One system. Everything connected.">
+  <meta property="og:description" content="Home automation, networks, video surveillance, servers and backups, automations, websites, and apps: we design and integrate systems for homes and businesses.">
+  <meta property="og:image" content="https://eactechnologies.it/media/og-eac.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="EAC Electronic Ascione Company - One system. Everything connected.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="../media/favicon.png">
+  <link rel="apple-touch-icon" href="../media/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/fonts.css?v=1">
+  <link rel="stylesheet" href="../assets/style.css?v=4">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "EAC Technologies",
+    "alternateName": "Electronic Ascione Company",
+    "url": "https://eactechnologies.it/",
+    "logo": "https://eactechnologies.it/media/eac-mark.png",
+    "email": "info@eactechnologies.it",
+    "telephone": "+39 339 174 9658",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "telephone": "+39 339 174 9658",
+      "email": "info@eactechnologies.it",
+      "availableLanguage": "English"
+    },
+    "knowsAbout": ["Domotica", "Smart building", "Reti professionali", "Videosorveglianza", "Server e backup", "Automazioni aziendali", "Automazione di macchinari", "Siti web ed e-commerce", "Applicazioni web"]
+  }
+  </script>
+</head>
+<body class="has-cta">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></symbol>
+    <symbol id="arrow-down" viewBox="0 0 16 16"><path d="M8 2v11M4 9l4 4 4-4"/></symbol>
+    <symbol id="arrow-up" viewBox="0 0 16 16"><path d="M8 14V3M4 7l4-4 4 4"/></symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path class="solid" d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11L12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M9.3 15a3.8 3.8 0 015.4 0"/><path d="M11 17.2a1.4 1.4 0 012 0"/></symbol>
+    <symbol id="i-net" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.3"/><circle cx="5" cy="18.5" r="2.3"/><circle cx="19" cy="18.5" r="2.3"/><path d="M12 7.3v4.4M12 11.7l-5.3 5M12 11.7l5.3 5"/></symbol>
+    <symbol id="i-cam" viewBox="0 0 24 24"><path d="M3.5 7.8l12.6-3.4 1.7 6.2-12.6 3.4z"/><path d="M17.5 7.4l3-.8v4.6l-2.4.6"/><path d="M8.6 13l1 3.9H5"/><path d="M5 14.6v5"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="7" rx="1.8"/><rect x="4" y="13.5" width="16" height="7" rx="1.8"/><path d="M7.8 7h.01M7.8 17h.01M11.5 7H16M11.5 17H16"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3.5" width="7" height="7" rx="1.8"/><rect x="14" y="13.5" width="7" height="7" rx="1.8"/><path d="M10 7h4a3.5 3.5 0 013.5 3.5V13"/><path d="M14 17h-4a3.5 3.5 0 01-3.5-3.5V11"/><path d="M15.6 11.2l1.9 1.9 1.9-1.9M8.4 12.8L6.5 10.9l-1.9 1.9"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.2"/><path d="M3 8.6h18M6.3 6.3h.01M8.8 6.3h.01M7 12.5h6.5M7 16h4"/></symbol>
+    <symbol id="i-app" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.4h3"/><rect x="9.2" y="6.3" width="2.4" height="2.4" rx=".6"/><rect x="12.4" y="6.3" width="2.4" height="2.4" rx=".6"/><rect x="9.2" y="9.9" width="2.4" height="2.4" rx=".6"/><rect x="12.4" y="9.9" width="2.4" height="2.4" rx=".6"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="17" rx="2.2"/><path d="M7.5 16.5v-3.5M12 16.5V8.5M16.5 16.5v-6"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v2.7M12 18.8v2.7M21.5 12h-2.7M5.2 12H2.5M18.7 5.3l-1.9 1.9M7.2 16.8l-1.9 1.9M18.7 18.7l-1.9-1.9M7.2 7.2L5.3 5.3"/><circle cx="12" cy="12" r="6.6"/></symbol>
+    <symbol id="i-cnc" viewBox="0 0 24 24"><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M6 14V5h12v9M12 5v5M10.5 10h3L12 13z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5l2.6.4 1.3 4-2 1.6a12 12 0 006 6l1.6-2 4 1.3.4 2.6a2 2 0 01-2 2.1A17.5 17.5 0 014.5 5.5a2 2 0 012.1-2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 01-12.3 7.4L3.5 20.5 5 16.1a8.4 8.4 0 1115.5-4.5z"/><path d="M8.8 10.2c.3 1.9 2.5 4 4.6 4.6l1.2-1.2 1.8.9"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-house" viewBox="0 0 24 24"><path d="M3.5 11L12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></symbol>
+    <symbol id="i-office" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.6"/><path d="M8.8 7h1.6M13.6 7h1.6M8.8 10.8h1.6M13.6 10.8h1.6M8.8 14.6h1.6M13.6 14.6h1.6M10.5 21v-3h3v3"/></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 20.5V10l5 3v-3l5 3v-3l5 3V4h3v16.5z"/><path d="M7 17h2M12 17h2"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8 20.5h8M12 16.5v4"/><path d="M6.5 11.5l2.6-2.6 2.6 2 3-3.4 2.8 2.4"/></symbol>
+    <symbol id="i-backup" viewBox="0 0 24 24"><path d="M4.5 11.5a7.5 7.5 0 0113-4.8L19.5 9"/><path d="M19.5 4.5V9H15"/><path d="M19.5 12.5a7.5 7.5 0 01-13 4.8L4.5 15"/><path d="M4.5 19.5V15H9"/></symbol>
+    <symbol id="i-grow" viewBox="0 0 24 24"><path d="M3.5 18l5.6-5.6 3.6 3.6L20.5 8"/><path d="M15 8h5.5v5.5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#inizio">Skip to content</a>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-in">
+      <img src="../media/eac-mark.png" alt="" width="168" height="157">
+      <div class="loader-bar"><i id="loaderBar"></i></div>
+      <div class="loader-txt"><span id="loaderTxt">Connection</span><b id="loaderPct">0%</b></div>
+    </div>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+
+  <header class="topbar" id="topbar">
+    <div class="shell nav">
+      <a class="brand" href="#inizio" aria-label="EAC Technologies, back to the beginning">
+        <img src="../media/eac-mark.png" alt="" width="42" height="39">
+        <span class="brand-copy"><strong>EAC</strong><span>Technologies</span></span>
+      </a>
+      <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+        <a href="#servizi">Services</a>
+        <a href="#automazioni">Automations</a>
+        <a href="#automazione-macchinari">Machinery</a>
+        <a href="#domotica">Home Automation</a>
+        <a href="#webapp">Web &amp; App</a>
+        <a href="#metodo">Methodology</a>
+        <a href="#contatti">Contact Us</a>
+        <span class="nav-ind" id="navInd" aria-hidden="true"></span>
+      </nav>
+      <a class="button sm magnetic nav-cta" href="#contatti">Let's talk about your project <svg class="ico"><use href="#arrow"/></svg></a>
+      <nav class="lang-switch" aria-label="Language"><a href="../" lang="it">IT</a><a href="../en/" lang="en" aria-current="page">EN</a><a href="../es/" lang="es">ES</a></nav>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <div class="mnav" id="mnav" aria-hidden="true" inert>
+    <nav class="mnav-links" aria-label="Menu">
+      <a href="#servizi"><span>01</span>Services</a>
+      <a href="#automazioni"><span>02</span>Automations</a>
+      <a href="#automazione-macchinari"><span>03</span>Machinery</a>
+      <a href="#domotica"><span>04</span>Home Automation</a>
+      <a href="#webapp"><span>05</span>Web &amp; App</a>
+      <a href="#metodo"><span>06</span>Methodology</a>
+      <a href="#contatti"><span>07</span>Contact Us</a>
+    </nav>
+    <div class="mnav-foot">
+      <a href="tel:+393391749658"><svg class="ico"><use href="#i-phone"/></svg>339 174 9658</a>
+      <a href="mailto:info@eactechnologies.it"><svg class="ico"><use href="#i-mail"/></svg>info@eactechnologies.it</a>
+    </div>
+  </div>
+
+  <main id="inizio">
+    <section class="hero">
+      <canvas class="hero-net" id="heroNet" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="kicker hero-k">Integrated technology · homes and businesses</p>
+          <h1 class="hero-t"><span class="ln"><span style="--d:0s">A single system.</span></span><span class="ln"><span style="--d:.14s">Everything connected.</span></span></h1>
+          <p class="hero-lead">We design and integrate home automation, security, networks, and digital infrastructure for residences and businesses. Fewer isolated systems, more control.</p>
+          <div class="hero-actions">
+            <a class="button lg magnetic" href="#contatti">Tell us about your project <svg class="ico"><use href="#arrow"/></svg></a>
+            <a class="button ghost lg" href="#servizi">Explore our services</a>
+          </div>
+          <ul class="hero-notes" aria-label="Key points">
+            <li>Custom Project</li>
+            <li>Installation and Integration</li>
+            <li>Continuous Support</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="system-card tilt" role="img" aria-label="EAC schema connecting home automation, network, security and data">
+            <div class="card-top"><i></i><i></i><i></i><b>EAC / CORE</b><span>ACTIVE SYSTEM</span></div>
+            <div class="diagram">
+              <svg class="links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <path pathLength="100" d="M50 50L21 22"/><path pathLength="100" d="M50 50L79 24"/><path pathLength="100" d="M50 50L20 79"/><path pathLength="100" d="M50 50L80 81"/>
+                <path class="pulse" pathLength="100" d="M50 50L21 22"/><path class="pulse" pathLength="100" d="M50 50L79 24"/><path class="pulse" pathLength="100" d="M50 50L20 79"/><path class="pulse" pathLength="100" d="M50 50L80 81"/>
+              </svg>
+              <div class="core"><img src="../media/eac-mark.png" alt="" width="168" height="157"></div>
+              <div class="node n1"><b>Smart spaces</b><small>Control and Scenarios</small></div>
+              <div class="node n2"><b>Networking</b><small>Wi-Fi · LAN · VPN</small></div>
+              <div class="node n3"><b>Security</b><small>Video · Access Control</small></div>
+              <div class="node n4"><b>Data &amp; server</b><small>Backup · NAS</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#servizi" aria-label="Scroll to services"><span>Scroll</span><i></i></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="mq-track">
+        <span>Home Automation</span><svg class="ico fill"><use href="#bolt"/></svg><span>Professional Networks</span><svg class="ico fill"><use href="#bolt"/></svg><span>Surveillance</span><svg class="ico fill"><use href="#bolt"/></svg><span>Server &amp; backup</span><svg class="ico fill"><use href="#bolt"/></svg><span>Automations</span><svg class="ico fill"><use href="#bolt"/></svg><span>Machinery</span><svg class="ico fill"><use href="#bolt"/></svg><span>Websites</span><svg class="ico fill"><use href="#bolt"/></svg><span>App &amp; portals</span><svg class="ico fill"><use href="#bolt"/></svg>
+        <span>Home Automation</span><svg class="ico fill"><use href="#bolt"/></svg><span>Professional Networks</span><svg class="ico fill"><use href="#bolt"/></svg><span>Surveillance</span><svg class="ico fill"><use href="#bolt"/></svg><span>Server &amp; backup</span><svg class="ico fill"><use href="#bolt"/></svg><span>Automations</span><svg class="ico fill"><use href="#bolt"/></svg><span>Machinery</span><svg class="ico fill"><use href="#bolt"/></svg><span>Websites</span><svg class="ico fill"><use href="#bolt"/></svg><span>App &amp; portals</span><svg class="ico fill"><use href="#bolt"/></svg>
+      </div>
+    </div>
+
+    <section id="servizi">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="kicker">What we do</p><h2>Solutions that work <em>together.</em></h2></div>
+          <p>Starting from the real environment, we build the suitable infrastructure: connectivity, automation, protection and management become coordinated parts of the same project.</p>
+        </div>
+        <div class="services-grid" data-stagger>
+          <a class="service-card spot" data-code="SYS / 01" href="#domotica" data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-home"/></svg></span>
+            <h3>Home automation and smart buildings</h3>
+            <p>Lights, climate, blinds, access, energy and scenarios coordinated in a simple-to-use experience, at home and in business.</p>
+            <ul><li>Home Assistant</li><li>Local Control</li><li>Dashboard</li></ul>
+            <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot" data-code="NET / 02" href="#reti-professionali" data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-net"/></svg></span>
+            <h3>Professional Networks</h3>
+            <p>Wi-Fi, cabling, radio bridges, switching and segmentation designed to cover real spaces and support all connected systems.</p>
+            <ul><li>Wi-Fi &amp; mesh</li><li>VLAN</li><li>VPN</li></ul>
+            <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot" data-code="SEC / 03" href="#videosorveglianza" data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-cam"/></svg></span>
+            <h3>Surveillance and Security</h3>
+            <p>IP Cameras, recording, access control and notifications integrated with the network and configured according to site needs.</p>
+            <ul><li>IP Cameras</li><li>NVR</li><li>Access control</li></ul>
+            <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot" data-code="DAT / 04" href="#server-backup" data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-server"/></svg></span>
+            <h3>Server, backup and automation</h3>
+            <p>NAS, backup, remote access and digital workflows to protect data and reduce repetitive tasks in business processes.</p>
+            <ul><li>NAS &amp; backup</li><li>Automations</li><li>Support</li></ul>
+            <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot" data-code="AUT / 05" href="#automazioni" data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-flow"/></svg></span>
+            <h3>Business automations</h3>
+            <p>Documents, requests, notifications and repetitive tasks linked in organized, verifiable and custom flows.</p>
+            <ul><li>Workflows</li><li>Documents</li><li>Supervised AI</li></ul>
+            <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot" data-code="WEB / 06" href="#web-siti" data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-web"/></svg></span>
+            <h3>Corporate websites and e-commerce</h3>
+            <p>Fast and responsive sites to present the company, collect contacts and sell products or services online.</p>
+            <ul><li>Responsive</li><li>SEO</li><li>E-commerce</li></ul>
+            <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot" data-code="APP / 07" href="#web-portali" data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-app"/></svg></span>
+            <h3>Web portals and applications</h3>
+            <p>Customer areas, internal tools and custom applications accessible everywhere directly from the browser.</p>
+            <ul><li>Web apps</li><li>Customer area</li><li>ERP systems</li></ul>
+            <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot" data-code="API / 08" href="#web-dashboard" data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-chart"/></svg></span>
+            <h3>Dashboard and integrations</h3>
+            <p>Data, facilities, and services combined in simple operational interfaces, connected via APIs and automations.</p>
+            <ul><li>Dashboard</li><li>API</li><li>Integrations</li></ul>
+            <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot featured-service" data-code="MCH / 09" href="#automazione-macchinari" data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-gear"/></svg></span>
+            <h3>Machine automation</h3>
+            <p>Control, sensors, interfaces, and data collection to make machines and lines more coordinated and easier to manage.</p>
+            <ul><li>PLC &amp; HMI</li><li>Revamping</li><li>Monitoring</li></ul>
+            <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot cnc-service" data-code="CNC / 10" href="cnc/" data-cnc-link data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-cnc"/></svg></span>
+            <h3>EAC CNC</h3>
+            <p>AlphaPilot Pro and Start, ForgeCAM, Render, and Transform: from drawing to program for CNC routers, laser, plasma, CNC lathes, and stone and marble machines. Compatibility is verified by model and control.</p>
+            <ul><li>AlphaPilot</li><li>ForgeCAM</li><li>Render &amp; Transform</li></ul>
+            <span class="more">Explore EAC CNC <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section alt" id="automazioni">
+      <div class="shell focus-grid">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">AUT / 05 · Corporate Automations</p>
+          <h2>Fewer manual steps. <em>More control over work.</em></h2>
+          <p>We connect tools, documents, and activities that today require copy-paste, repetitive checks, or continuous handoffs between people. Each flow is designed on the real process and keeps status, responsibility, and outcome visible.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Documents and requests</h3><p>Classification, data extraction, storage and forwarding to the correct person or system.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Operational workflows</h3><p>Modules, emails, folders, notifications and tickets linked in automatic and verifiable sequences.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>AI with supervision</h3><p>Search, summarization and draft preparation on authorized content, with human oversight at critical steps.</p></div></div>
+          </div>
+        </div>
+        <div class="focus-visual panel" role="img" aria-label="Example of automatic business flow" data-reveal>
+          <div class="panel-bar"><b>EAC / BUSINESS FLOW</b><span class="panel-state">IN EXECUTION</span></div>
+          <div class="workflow">
+            <div class="workflow-step"><span class="workflow-icon">IN PROGRESS</span><div><b>Request received</b><small>Email, form or document</small></div><em>OBTAINED</em></div>
+            <div class="workflow-step"><span class="workflow-icon">AI</span><div><b>Data read and organized</b><small>Classification and useful fields</small></div><em>VERIFIED</em></div>
+            <div class="workflow-step"><span class="workflow-icon">→</span><div><b>Activity assigned</b><small>Folder, ticket or responsible person</small></div><em>SENT</em></div>
+            <div class="workflow-step"><span class="workflow-icon">✓</span><div><b>Registration successful</b><small>Status, log and final notification</small></div><em>COMPLETED</em></div>
+          </div>
+          <div class="panel-foot"><span>Traceable</span><span>Modular</span><span>Integratable</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section" id="automazione-macchinari">
+      <div class="shell focus-grid reverse">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">MCH / 09 · Machine automation</p>
+          <h2>From command to cycle. <em>Everything under control.</em></h2>
+          <p>We design control and integration systems for machines and small lines: from field signals to supervision, with solutions sized to the real process and existing plant.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Machine control</h3><p>PLCs, sensors, actuators and HMI interfaces organized to govern sequences, consents and operating parameters.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Revamping and integration</h3><p>Control updates and connection to networks, management or data collection systems already present.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Monitoring and diagnostics</h3><p>States, alarms, counts and production information clearly visible to facilitate control and maintenance.</p></div></div>
+          </div>
+        </div>
+        <div class="focus-visual panel" role="img" aria-label="Example panel for machine automation" data-reveal>
+          <div class="panel-bar"><b>EAC / MACHINE CONTROL</b><span class="panel-state">CYCLE ACTIVE</span></div>
+          <div class="workflow">
+            <div class="workflow-step"><span class="workflow-icon">S1</span><div><b>Sensors and permissions</b><small>Presence, position and conditions</small></div><em>READY</em></div>
+            <div class="workflow-step"><span class="workflow-icon">PLC</span><div><b>Control logic</b><small>Process sequences and parameters</small></div><em>IN CYCLE</em></div>
+            <div class="workflow-step"><span class="workflow-icon">I/O</span><div><b>Actuators and commands</b><small>OUTPUTS, MOTORS AND DEVICES</small></div><em>ACTIVE</em></div>
+            <div class="workflow-step"><span class="workflow-icon">D</span><div><b>Data and diagnostics</b><small>Counts, states and notifications</small></div><em>ONLINE</em></div>
+          </div>
+          <div class="panel-foot"><span>Modular</span><span>Connected</span><span>Assistable</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section alt" id="software-cnc">
+      <div class="shell focus-grid">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">CNC / 10 · EAC CNC Software</p>
+          <h2>From the customer file <em>to the machine program.</em></h2>
+          <p>AlphaPilot Pro and Start, ForgeCAM, Render and Transform accompany work from drawing to the machine program for CNC routers, machining centers, laser, plasma, CNC lathes and stone and marble machines. Configuration depends on the model and machine control.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Reads customer files</h3><p>STEP, ARD, DXF and even quoted PDF become the starting point of work.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Prepares and checks</h3><p>Finished drawing, machining operations and simulation before creating the CNC program.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Writes for your machine</h3><p>Postprocessor for OSAI, SCM Maestro and Xilog, NUM, Fanuc, Siemens and Heidenhain.</p></div></div>
+          </div>
+          <a class="button lg magnetic cnc-focus-cta" href="cnc/" data-cnc-link>Discover EAC CNC <svg class="ico"><use href="#arrow"/></svg></a>
+        </div>
+        <a class="focus-visual panel cnc-preview" href="cnc/" data-cnc-link data-reveal aria-label="Open EAC CNC and discover AlphaPilot Pro">
+          <span class="panel-bar"><b>EAC / ALPHAPILOT PRO</b><span class="panel-state">CNC SOFTWARE</span></span>
+          <span class="cnc-preview-screen"><img src="../cnc/media/shot-alphapilot-pro.jpg" alt="AlphaPilot Pro interface with file selection and CNC settings" width="1600" height="841" loading="lazy"></span>
+          <span class="cnc-preview-flow" aria-hidden="true"><span>STEP · ARD · DXF · PDF</span><svg class="ico"><use href="#arrow"/></svg><strong>Machine program</strong></span>
+          <span class="cnc-preview-action">Explore CNC software <svg class="ico"><use href="#arrow"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="focus-section alt" id="reti-professionali">
+      <div class="shell focus-grid">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">NET / 02 · Professional networks</p>
+          <h2>A stable network is <em>the foundation of everything.</em></h2>
+          <p>We design connectivity and infrastructure that cover real spaces, separate critical flows, and enable devices, people, and services to work together.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Wi-Fi and Coverage</h3><p>Access points, mesh, and radio bridges sized for homes, offices, shops, and distributed facilities.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Cabling and Segmentation</h3><p>Switching, VLANs, and organized connections to keep data, guests, video surveillance, and automations separate.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Secure Remote Access</h3><p>VPN and monitoring to connect to installations and intervene with control and continuity.</p></div></div>
+          </div>
+        </div>
+        <div class="focus-visual panel" role="img" aria-label="EAC network architecture example" data-reveal>
+          <div class="panel-bar"><b>EAC / NETWORK CORE</b><span class="panel-state">STABLE NETWORK</span></div>
+          <div class="workflow">
+            <div class="workflow-step"><span class="workflow-icon">WAN</span><div><b>Main Connection</b><small>Fiber, radio bridge, or backup</small></div><em>ONLINE</em></div>
+            <div class="workflow-step"><span class="workflow-icon">AP</span><div><b>Wi-Fi and Access Points</b><small>Coordinated Coverage and Roaming</small></div><em>ACTIVE</em></div>
+            <div class="workflow-step"><span class="workflow-icon">V</span><div><b>VLANs and Security</b><small>Separated and Protected Flows</small></div><em>PROTECTED</em></div>
+            <div class="workflow-step"><span class="workflow-icon">VPN</span><div><b>Remote access</b><small>Authorized support and monitoring</small></div><em>READY</em></div>
+          </div>
+          <div class="panel-foot"><span>Covered</span><span>Segmented</span><span>Monitored</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section" id="videosorveglianza">
+      <div class="shell focus-grid reverse">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">SEC / 03 · Video surveillance and security</p>
+          <h2>See better. <em>Act sooner.</em></h2>
+          <p>We integrate IP cameras, recording, access control, and notifications into a clear, consistent system that aligns with the building network.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Cameras and NVR</h3><p>Framing, recording, and storage tailored to location and monitoring needs.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Accesses and permissions</h3><p>Doorway, passage, and area control with profiles and notifications designed for the right people.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Integrated notifications</h3><p>Important events reported quickly, with remote access and organized alarm management.</p></div></div>
+          </div>
+        </div>
+        <div class="focus-visual panel" role="img" aria-label="EAC safety panel example" data-reveal>
+          <div class="panel-bar"><b>EAC / SECURITY CONTROL</b><span class="panel-state">PROTECTED PERIMETER</span></div>
+          <div class="home-panel">
+            <div class="home-status"><div><small>Safety status</small><strong>All active points</strong></div><div class="home-score" style="--to:100">04</div></div>
+            <div class="room-grid">
+              <div class="room"><div class="room-top"><b>Input</b><span class="toggle"></span></div><span class="room-value">Active</span><small>Access control</small></div>
+              <div class="room"><div class="room-top"><b>External area</b><span class="toggle"></span></div><span class="room-value">Online</span><small>IP Cameras</small></div>
+              <div class="room"><div class="room-top"><b>Registration</b><span class="toggle"></span></div><span class="room-value">NVR</span><small>Archive available</small></div>
+              <div class="room"><div class="room-top"><b>Notifications</b><span class="toggle"></span></div><span class="room-value">Ready</span><small>Important events</small></div>
+            </div>
+            <div class="scene-row"><span class="live-dot">Live</span><span>Events</span><span>Accesses</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section alt" id="server-backup">
+      <div class="shell focus-grid">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">DAT / 04 · Server, backup and automation</p>
+          <h2>Data at hand. <em>More reliable systems.</em></h2>
+          <p>We organize servers, NAS, backups, and remote access to protect information and simplify daily tasks.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Storage and Access</h3><p>Files, users, and permissions organized in a central space accessible when needed.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Verified Backups</h3><p>Automatic copies, versions, and recovery procedures designed to reduce the risk of losing data.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Connected Workflows</h3><p>Notifications, folders, documents, and repetitive tasks connected to save time and steps.</p></div></div>
+          </div>
+        </div>
+        <div class="focus-visual panel" role="img" aria-label="EAC server and backup panel example" data-reveal>
+          <div class="panel-bar"><b>EAC / DATA CORE</b><span class="panel-state">VERIFIED BACKUP</span></div>
+          <div class="workflow">
+            <div class="workflow-step"><span class="workflow-icon">NAS</span><div><b>Central Archive</b><small>Shared Files and Services</small></div><em>ONLINE</em></div>
+            <div class="workflow-step"><span class="workflow-icon">B1</span><div><b>Local Copy</b><small>Automatic Versions</small></div><em>COMPLETED</em></div>
+            <div class="workflow-step"><span class="workflow-icon">B2</span><div><b>External Copy</b><small>Continuity and Recovery</small></div><em>VERIFIED</em></div>
+            <div class="workflow-step"><span class="workflow-icon">↗</span><div><b>Remote access</b><small>Control and Support</small></div><em>SAFE</em></div>
+          </div>
+          <div class="panel-foot"><span>Protected</span><span>Restorable</span><span>Connected</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section" id="domotica">
+      <div class="shell focus-grid reverse">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">SYS / 01 · Home automation and smart building</p>
+          <h2>Technology disappears. <em>Space responds.</em></h2>
+          <p>A single system coordinates lights, climate, blinds, access, security, and energy. Physical controls remain simple; scenarios and dashboards add control without complicating daily life.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Customized Scenarios</h3><p>Exit, entry, night, opening or closing business: multiple actions become a single command.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Comfort and Energy</h3><p>Zone climate, lighting, presence, and consumption coordinated based on schedules and actual usage.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Local Control</h3><p>Clear dashboard, multi-device integration, and operation designed for reliability and privacy.</p></div></div>
+          </div>
+        </div>
+        <div class="focus-visual panel" role="img" aria-label="Example panel for home automation management" data-reveal>
+          <div class="panel-bar"><b>EAC / SMART SPACE</b><span class="panel-state">CONNECTED HOME</span></div>
+          <div class="home-panel">
+            <div class="home-status"><div><small>General Status</small><strong>Everything Under Control</strong></div><div class="home-score" style="--to:92">92</div></div>
+            <div class="room-grid">
+              <div class="room"><div class="room-top"><b>Day Zone</b><span class="toggle"></span></div><span class="room-value">22.5°</span><small>Climate comfort</small></div>
+              <div class="room"><div class="room-top"><b>Security</b><span class="toggle"></span></div><span class="room-value">Active</span><small>Protected perimeter</small></div>
+              <div class="room"><div class="room-top"><b>Energy</b><span class="toggle"></span></div><span class="room-value">2.4 kW</span><small>Current consumption</small></div>
+              <div class="room"><div class="room-top"><b>Exterior</b><span class="toggle"></span></div><span class="room-value">Car</span><small>Lights and irrigation</small></div>
+            </div>
+            <div class="scene-row"><span>Return</span><span class="on">Night</span><span>Away from home</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section alt" id="webapp">
+      <div class="shell focus-grid">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">WEB / 06 · Websites and app development</p>
+          <h2>Digital experiences <em>built around your work.</em></h2>
+          <p>We create responsive websites and web applications that showcase the company, collect requests, and turn operational tasks into simple tools to use. The project can connect to existing flows and infrastructure.</p>
+          <div class="focus-list">
+            <div class="focus-item" id="web-siti"><span>01</span><div><h3>Corporate websites and e-commerce</h3><p>Fast, clear online presence optimized for smartphones, with catalogs and commercial functions when needed.</p></div></div>
+            <div class="focus-item" id="web-portali"><span>02</span><div><h3>Web portals and applications</h3><p>Customer areas, internal tools, request management, and custom applications accessible via browser.</p></div></div>
+            <div class="focus-item" id="web-dashboard"><span>03</span><div><h3>Dashboard and integrations</h3><p>Data, facilities, documents and services combined in operational interfaces connected via API and workflows.</p></div></div>
+          </div>
+          <div class="tech-row" aria-label="Project types"><span>Responsive design</span><span>Web apps</span><span>Customer area</span><span>Dashboard</span><span>API Integrations</span></div>
+        </div>
+        <div class="focus-visual panel" role="img" aria-label="Preview of a responsive website and mobile application" data-reveal>
+          <div class="panel-bar"><b>EAC / DIGITAL STUDIO</b><span class="panel-state">ONLINE</span></div>
+          <div class="web-canvas">
+            <div class="browser-frame">
+              <div class="browser-head"><i></i><i></i><i></i><span class="address"></span></div>
+              <div class="web-preview">
+                <div class="web-preview-nav"><span class="web-preview-logo"></span><span class="web-preview-menu"><i></i><i></i><i></i></span></div>
+                <div class="web-preview-hero"><div class="preview-copy"><strong></strong><p></p><span class="preview-btn"></span></div><div class="preview-visual"></div></div>
+                <div class="preview-cards"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <div class="phone-frame">
+              <div class="phone-screen"><div class="app-title"></div><div class="app-metric"><small>TODAY'S ACTIVITIES</small><b>24</b></div><div class="app-bars"><i></i><i></i><i></i><i></i></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="method" id="metodo">
+      <div class="shell method-grid">
+        <div class="method-copy" data-reveal>
+          <p class="kicker">How we work</p>
+          <h2>From the problem <em>to the finished system.</em></h2>
+          <p>Every project is sized to its context: no forced packages, no technology added without a reason.</p>
+        </div>
+        <ol class="timeline" id="timeline">
+          <li class="t-step" data-reveal><span class="t-dot">01</span><div><h3>Listening and site visit</h3><p>We gather objectives, constraints, spaces and issues of the existing facility or process.</p></div></li>
+          <li class="t-step" data-reveal><span class="t-dot">02</span><div><h3>Technical design</h3><p>We define architecture, priorities, components, integrations and growth possibilities.</p></div></li>
+          <li class="t-step" data-reveal><span class="t-dot">03</span><div><h3>Installation and testing</h3><p>We configure the system, verify operation and deliver an organized experience.</p></div></li>
+          <li class="t-step" data-reveal><span class="t-dot">04</span><div><h3>Ongoing support</h3><p>Assistance, maintenance and updates help the system remain reliable and useful.</p></div></li>
+        </ol>
+      </div>
+      <div class="shell care-block" id="assistenza">
+        <div class="care-head" data-reveal>
+          <div><p class="kicker">Continuous Support</p><h3>After installation, the system continues to be followed.</h3></div>
+          <p>An integrated system works well over time when someone manages it, updates it, and grows it alongside your needs.</p>
+        </div>
+        <div class="care-grid" data-stagger>
+          <article class="care-card spot" data-reveal><span class="care-icon"><svg class="ico"><use href="#i-monitor"/></svg></span><b>Technical Monitoring</b><p>Network status control, server, storage, and supported devices.</p></article>
+          <article class="care-card spot" data-reveal><span class="care-icon"><svg class="ico"><use href="#i-backup"/></svg></span><b>Backup and Continuity</b><p>Copies, versions, and recovery procedures sized to the information to be protected.</p></article>
+          <article class="care-card spot" data-reveal><span class="care-icon"><svg class="ico"><use href="#i-grow"/></svg></span><b>Evolutionary Maintenance</b><p>The system can grow in phases with new areas, automations, and integrations.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="clienti">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="kicker">For whom</p><h2>Different spaces. <em>One coordinated system.</em></h2></div>
+          <p>EAC solutions are designed for those who want a capable interlocutor to connect plants, networks, and digital tools coherently.</p>
+        </div>
+        <div class="audience-grid" data-stagger>
+          <article class="audience-card spot" data-reveal><span class="aud-icon"><svg class="ico"><use href="#i-house"/></svg></span><span class="number">01 / HOME</span><h3>Residences and villas</h3><p>Comfort, security, network coverage, and energy consumption control without fragmenting everything into separate apps.</p></article>
+          <article class="audience-card spot" data-reveal><span class="aud-icon"><svg class="ico"><use href="#i-office"/></svg></span><span class="number">02 / BUSINESS</span><h3>Offices, shops, and studios</h3><p>Reliable networks, access points, security, backups, and automations that simplify daily management.</p></article>
+          <article class="audience-card spot" data-reveal><span class="aud-icon"><svg class="ico"><use href="#i-factory"/></svg></span><span class="number">03 / FACILITIES</span><h3>Hotel, B&amp;B and warehouses</h3><p>Covering, monitoring and coordinated control also on extended environments or multiple operational areas.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="chi-siamo" aria-labelledby="chi-siamo-title">
+      <div class="shell identity-card" data-reveal>
+        <div class="brand-stage">
+          <span class="orbit" aria-hidden="true"></span>
+          <img src="../media/eac-hero-logo.png" alt="EAC Electronic Ascione Company" width="680" height="340" loading="lazy" decoding="async">
+          <p class="stage-tag"><svg class="ico fill"><use href="#bolt"/></svg>Building the impossible</p>
+        </div>
+        <div class="identity-copy">
+          <p class="kicker">About us</p>
+          <h2 id="chi-siamo-title">Electronic Ascione <em>Company</em></h2>
+          <p>EAC combines plant engineering and digital expertise in a single point of contact: from the network connecting environments to the systems that make them safer, more efficient and easier to manage.</p>
+          <ul class="identity-points">
+            <li><svg class="ico"><use href="#i-house"/></svg>Plants and home automation</li>
+            <li><svg class="ico"><use href="#i-net"/></svg>Networks and security</li>
+            <li><svg class="ico"><use href="#i-web"/></svg>Web, apps and automations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contatti">
+      <div class="shell contact-wrap" data-reveal>
+        <div class="contact-intro">
+          <p class="kicker">Start here</p>
+          <h2>Tell us about your <em>project.</em></h2>
+          <p>Tell us what you want to create: we will get back to you to understand together needs, spaces and priorities. If you prefer, call or write to us directly.</p>
+          <div class="contact-links">
+            <a class="contact-link" href="tel:+393391749658"><i aria-hidden="true"><svg class="ico"><use href="#i-phone"/></svg></i><div><span>Phone</span><strong>339 174 9658</strong></div></a>
+            <a class="contact-link" href="mailto:info@eactechnologies.it?subject=Richiesta%20informazioni%20EAC"><i aria-hidden="true"><svg class="ico"><use href="#i-mail"/></svg></i><div><span>Email</span><strong>info@eactechnologies.it</strong></div></a>
+          </div>
+        </div>
+        <form class="project-form" id="project-form" action="../invia.php" method="post" novalidate>
+          <div class="field"><label for="nome">Name and surname</label><input id="nome" name="nome" type="text" autocomplete="name" placeholder="Your name" maxlength="120" required></div>
+          <div class="field"><label for="azienda">Company <span>(optional)</span></label><input id="azienda" name="azienda" type="text" autocomplete="organization" placeholder="Company name" maxlength="160"></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nome@azienda.it" maxlength="200" required></div>
+          <div class="field"><label for="telefono">Phone <span>(optional)</span></label><input id="telefono" name="telefono" type="tel" autocomplete="tel" placeholder="To be contacted again" maxlength="60"></div>
+          <div class="field"><label for="tipo">Project type</label><select id="tipo" name="tipo" required><option value="" selected disabled>Select a service</option><option>Website or e-commerce</option><option>Web application or portal</option><option>Corporate automation</option><option>Machine automation</option><option>Home automation or smart building</option><option>Networks and infrastructure</option><option>Surveillance and Security</option><option>Other project</option></select></div>
+          <div class="field"><label for="macchina">CNC machine type <span>(if applicable)</span></label><select id="macchina" name="macchina"><option value="" selected>Select the technology</option><option>Pantograph or machining center</option><option>Laser cutting</option><option>Plasma cutting</option><option>CNC lathe</option><option>Stone and marble</option><option>Other machinery</option></select></div>
+          <div class="field"><label for="modello">Brand, model and control <span>(if applicable)</span></label><input id="modello" name="modello" type="text" placeholder="e.g., brand, model, control" maxlength="160"></div>
+          <div class="field"><label for="budget">Estimated budget</label><select id="budget" name="budget" required><option value="" selected disabled>Select a range</option><option>To be defined</option><option>Up to 2.500 €</option><option>From 2.500 € to 5.000 €</option><option>From 5.000 € to 10.000 €</option><option>Over 10.000 €</option></select></div>
+          <div class="field full"><label for="descrizione">Project description</label><textarea id="descrizione" name="descrizione" placeholder="Tell us what you want to create, the problem to solve, and the most important functions." maxlength="5000" required></textarea></div>
+          <div class="field consent"><input id="privacy" name="privacy" type="checkbox" value="si" required><label for="privacy">I have read the<a href="privacy.html" target="_blank">privacy notice</a> and agree to be contacted regarding this request.</label></div>
+          <input type="text" name="sito" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="form-footer">
+            <p class="form-note">We will respond via email or phone.</p>
+            <div class="form-buttons">
+              <button class="form-submit" type="submit" value="email">Send request <svg class="ico"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="shell">
+      <div class="footer-main">
+        <div>
+          <span class="footer-brand"><img src="../media/eac-mark.png" alt="" width="30" height="28" loading="lazy"> EAC Technologies</span>
+          <p>Electronic Ascione Company · Integrated technological solutions for homes and businesses: home automation, networks, security, data, automations, web and apps.</p>
+        </div>
+        <nav class="footer-col" aria-label="Useful links">
+          <b>Site</b>
+          <a href="#servizi">Services</a>
+          <a href="#metodo">How we work</a>
+          <a href="#chi-siamo">About us</a>
+          <a href="#contatti">Contact Us</a>
+        </nav>
+        <div class="footer-col">
+          <b>Contact Us</b>
+          <a href="tel:+393391749658">339 174 9658</a>
+          <a href="mailto:info@eactechnologies.it">info@eactechnologies.it</a>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <!-- P.IVA: quando ci sarà, aggiungere qui dopo "Electronic Ascione Company" il testo " · P.IVA 00000000000" -->
+        <span>© <span id="year">2026</span> EAC – Electronic Ascione Company</span>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+    <div class="ftr-giant" aria-hidden="true">EAC</div>
+  </footer>
+
+  <a class="to-top" id="toTop" href="#inizio" aria-label="Back to top"><svg class="ico"><use href="#arrow-up"/></svg></a>
+
+  <nav class="mobile-cta" aria-label="Quick contact">
+    <a href="tel:+393391749658"><svg class="ico"><use href="#i-phone"/></svg>Call</a>
+    <a href="mailto:info@eactechnologies.it"><svg class="ico"><use href="#i-mail"/></svg>Email</a>
+    <a class="primary" href="#contatti">Quote</a>
+  </nav>
+
+  <div class="cnc-transition" id="cnc-transition" aria-hidden="true">
+    <div class="cnc-transition-inner">
+      <img src="../media/eac-mark.png" alt="" width="74" height="69">
+      <span>EAC TECHNOLOGIES</span>
+      <strong>EAC CNC</strong>
+      <i></i>
+    </div>
+  </div>
+
+  <script src="assets/app.js?v=4"></script>
+</body>
+</html>
