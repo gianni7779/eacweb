@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/invia.php", "destination": "/api/contact?form=main" },
+    { "source": "/cnc/invia.php", "destination": "/api/contact?form=cnc" }
+  ]
+}
