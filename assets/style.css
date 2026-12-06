@@ -679,3 +679,7 @@ html:not(.js) .home-score::before, .panel.live .home-score::before { --p: var(--
   html.js [data-reveal] { opacity: 1; transform: none; }
   .mq-track { animation: none; }
 }
+
+/* anteprima EAC Vision nella home */
+.cnc-preview .room { display: block; }
+.cnc-preview .home-panel { padding: 22px 26px 6px; }

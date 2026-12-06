@@ -26,7 +26,7 @@
   <link rel="preload" href="../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../assets/fonts.css?v=1">
-  <link rel="stylesheet" href="../assets/style.css?v=4">
+  <link rel="stylesheet" href="../assets/style.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -194,12 +194,12 @@
             <ul><li>Wi-Fi &amp; mesh</li><li>VLAN</li><li>VPN</li></ul>
             <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot" data-code="SEC / 03" href="#videosorveglianza" data-reveal>
+          <a class="service-card spot" data-code="SEC / 03" href="vision/" data-vision-link data-reveal>
             <span class="service-icon"><svg class="ico"><use href="#i-cam"/></svg></span>
-            <h3>Surveillance and Security</h3>
-            <p>IP Cameras, recording, access control and notifications integrated with the network and configured according to site needs.</p>
-            <ul><li>IP Cameras</li><li>NVR</li><li>Access control</li></ul>
-            <span class="more">Discover <svg class="ico"><use href="#arrow"/></svg></span>
+            <h3>Surveillance and EAC Vision</h3>
+            <p>Our EAC NVR recorder with local AI: it recognises people, vehicles and animals, alerts you with a photo and records 24/7. No cloud, no subscriptions.</p>
+            <ul><li>Local AI</li><li>Notifications</li><li>EAC NVR</li></ul>
+            <span class="more">Explore EAC Vision <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
           <a class="service-card spot" data-code="DAT / 04" href="#server-backup" data-reveal>
             <span class="service-icon"><svg class="ico"><use href="#i-server"/></svg></span>
@@ -354,28 +354,29 @@
     <section class="focus-section" id="videosorveglianza">
       <div class="shell focus-grid reverse">
         <div class="focus-copy" data-reveal>
-          <p class="kicker">SEC / 03 · Video surveillance and security</p>
-          <h2>See better. <em>Act sooner.</em></h2>
-          <p>We integrate IP cameras, recording, access control, and notifications into a clear, consistent system that aligns with the building network.</p>
+          <p class="kicker">SEC / 03 · Video surveillance · EAC Vision</p>
+          <h2>It sees. It understands. <em>It alerts you.</em></h2>
+          <p>EAC Vision is the video surveillance system designed by EAC: a dedicated, ready-to-use mini PC that records around the clock and recognises people, vehicles and animals with an AI that works inside your home, with no cloud.</p>
           <div class="focus-list">
-            <div class="focus-item"><span>01</span><div><h3>Cameras and NVR</h3><p>Framing, recording, and storage tailored to location and monitoring needs.</p></div></div>
-            <div class="focus-item"><span>02</span><div><h3>Accesses and permissions</h3><p>Doorway, passage, and area control with profiles and notifications designed for the right people.</p></div></div>
-            <div class="focus-item"><span>03</span><div><h3>Integrated notifications</h3><p>Important events reported quickly, with remote access and organized alarm management.</p></div></div>
+            <div class="focus-item"><span>01</span><div><h3>Local AI</h3><p>People, vehicles and animals recognised on the recorder, with fewer false alarms.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Photo notifications</h3><p>On phone, TV and PC: tap the alert and the live view of the camera opens.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Ready to use</h3><p>EAC NVR arrives set up: plug it in, add the cameras and it records.</p></div></div>
           </div>
+          <a class="button lg magnetic cnc-focus-cta" href="vision/" data-vision-link>Discover EAC Vision <svg class="ico"><use href="#arrow"/></svg></a>
         </div>
-        <div class="focus-visual panel" role="img" aria-label="EAC safety panel example" data-reveal>
-          <div class="panel-bar"><b>EAC / SECURITY CONTROL</b><span class="panel-state">PROTECTED PERIMETER</span></div>
-          <div class="home-panel">
-            <div class="home-status"><div><small>Safety status</small><strong>All active points</strong></div><div class="home-score" style="--to:100">04</div></div>
-            <div class="room-grid">
-              <div class="room"><div class="room-top"><b>Input</b><span class="toggle"></span></div><span class="room-value">Active</span><small>Access control</small></div>
-              <div class="room"><div class="room-top"><b>External area</b><span class="toggle"></span></div><span class="room-value">Online</span><small>IP Cameras</small></div>
-              <div class="room"><div class="room-top"><b>Registration</b><span class="toggle"></span></div><span class="room-value">NVR</span><small>Archive available</small></div>
-              <div class="room"><div class="room-top"><b>Notifications</b><span class="toggle"></span></div><span class="room-value">Ready</span><small>Important events</small></div>
-            </div>
-            <div class="scene-row"><span class="live-dot">Live</span><span>Events</span><span>Accesses</span></div>
-          </div>
-        </div>
+        <a class="focus-visual panel cnc-preview" href="vision/" data-vision-link data-reveal aria-label="Open EAC Vision">
+          <span class="panel-bar"><b>EAC / VISION NVR</b><span class="panel-state">AI ACTIVE</span></span>
+          <span class="home-panel" style="display:block">
+            <span class="home-status"><span><small>Last detection</small><strong>Person · Entrance</strong></span><span class="home-score" style="--to:94">94%</span></span>
+            <span class="room-grid">
+              <span class="room"><span class="room-top"><b>People</b><span class="toggle"></span></span><span class="room-value">AI</span><small>Entrance · Back</small></span>
+              <span class="room"><span class="room-top"><b>Vehicles</b><span class="toggle"></span></span><span class="room-value">AI</span><small>Gate</small></span>
+              <span class="room"><span class="room-top"><b>Animals</b><span class="toggle"></span></span><span class="room-value">AI</span><small>Garden</small></span>
+              <span class="room"><span class="room-top"><b>Recording</b><span class="toggle"></span></span><span class="room-value">24/7</span><small>No cloud</small></span>
+            </span>
+          </span>
+          <span class="cnc-preview-action">Explore EAC Vision <svg class="ico"><use href="#arrow"/></svg></span>
+        </a>
       </div>
     </section>
 
@@ -573,6 +574,7 @@
           <a href="#metodo">How we work</a>
           <a href="#chi-siamo">About us</a>
           <a href="#contatti">Contact Us</a>
+          <a href="vision/">EAC Vision</a>
         </nav>
         <div class="footer-col">
           <b>Contact Us</b>
@@ -606,6 +608,6 @@
     </div>
   </div>
 
-  <script src="assets/app.js?v=4"></script>
+  <script src="assets/app.js?v=5"></script>
 </body>
 </html>

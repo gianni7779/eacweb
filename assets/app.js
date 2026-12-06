@@ -345,12 +345,15 @@
   // passaggio alla pagina CNC, con navigazione immediata per chi riduce le animazioni
   var cncTransition = document.getElementById('cnc-transition');
   if (cncTransition) {
-    each(document.querySelectorAll('a[data-cnc-link]'), function (link) {
+    var cncLabel = cncTransition.querySelector('strong');
+    each(document.querySelectorAll('a[data-cnc-link], a[data-vision-link]'), function (link) {
       link.addEventListener('click', function (event) {
         if (reduced || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target === '_blank') return;
         event.preventDefault();
         if (document.body.classList.contains('cnc-leaving')) return;
-        try { sessionStorage.setItem('eac-cnc-arriving', '1'); } catch (err) { /* navigazione privata */ }
+        var isVision = link.hasAttribute('data-vision-link');
+        if (cncLabel) cncLabel.textContent = isVision ? 'EAC VISION' : 'EAC CNC';
+        try { sessionStorage.setItem(isVision ? 'eac-vision-arriving' : 'eac-cnc-arriving', '1'); } catch (err) { /* navigazione privata */ }
         document.body.classList.add('cnc-leaving');
         window.setTimeout(function () { window.location.href = link.href; }, 690);
       });

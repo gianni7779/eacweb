@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('eac-vision-arriving')==='1'){sessionStorage.removeItem('eac-vision-arriving');document.documentElement.classList.add('vision-arriving')}}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050b14">
+  <title>EAC Vision – Videosorveglianza con AI locale | EAC Technologies</title>
+  <meta name="description" content="EAC Vision: il registratore EAC NVR pronto all'uso con AI locale. Riconosce persone, veicoli e animali, ti avvisa con la foto e registra 24/7. Niente cloud, niente abbonamenti.">
+  <link rel="canonical" href="https://eactechnologies.it/vision/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="EAC Technologies">
+  <meta property="og:title" content="EAC Vision | Vede. Capisce. Ti avvisa.">
+  <meta property="og:description" content="Videosorveglianza con AI locale: persone, veicoli e animali riconosciuti in casa tua, notifiche con foto, registrazione 24/7.">
+  <meta property="og:image" content="https://eactechnologies.it/media/og-eac.jpg">
+  <link rel="icon" type="image/png" sizes="192x192" href="../media/favicon.png">
+  <link rel="apple-touch-icon" href="../media/apple-touch-icon.png">
+  <link rel="preload" href="../assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/fonts.css?v=1">
+  <link rel="stylesheet" href="../assets/style.css?v=5">
+  <link rel="stylesheet" href="assets/vision.css?v=7">
+</head>
+<body class="has-cta">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4"/></symbol>
+    <symbol id="arrow-up" viewBox="0 0 16 16"><path d="M8 14V3M4 7l4-4 4 4"/></symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path class="solid" d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12z"/></symbol>
+    <symbol id="i-cam" viewBox="0 0 24 24"><path d="M3.5 7.8l12.6-3.4 1.7 6.2-12.6 3.4z"/><path d="M17.5 7.4l3-.8v4.6l-2.4.6"/><path d="M8.6 13l1 3.9H5"/><path d="M5 14.6v5"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="3"/><path d="M5.5 20.5a6.5 6.5 0 0113 0"/></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24"><circle cx="6.5" cy="10" r="1.8"/><circle cx="10" cy="6" r="1.8"/><circle cx="14" cy="6" r="1.8"/><circle cx="17.5" cy="10" r="1.8"/><path d="M12 11.5c-3 0-5.5 4-5.5 6.3 0 1.6 1.4 2.2 2.8 1.8 1-.3 1.8-.6 2.7-.6s1.7.3 2.7.6c1.4.4 2.8-.2 2.8-1.8 0-2.3-2.5-6.3-5.5-6.3z"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M4 16.5V12l2-5h12l2 5v4.5z"/><path d="M4 12h16"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/></symbol>
+    <symbol id="i-move" viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0112 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 004 0"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12l2.2 2.2 4.3-4.5"/></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 20.5h8"/></symbol>
+    <symbol id="i-app" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.6"/><path d="M10.5 18.4h3"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11L12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M9.3 15a3.8 3.8 0 015.4 0"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="7" rx="1.8"/><rect x="4" y="13.5" width="16" height="7" rx="1.8"/><path d="M7.8 7h.01M7.8 17h.01M11.5 7H16M11.5 17H16"/></symbol>
+    <symbol id="i-net" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.3"/><circle cx="5" cy="18.5" r="2.3"/><circle cx="19" cy="18.5" r="2.3"/><path d="M12 7.3v4.4M12 11.7l-5.3 5M12 11.7l5.3 5"/></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10.5v3M11.5 9l-2 3.2h3l-2 3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5l2.6.4 1.3 4-2 1.6a12 12 0 006 6l1.6-2 4 1.3.4 2.6a2 2 0 01-2 2.1A17.5 17.5 0 014.5 5.5a2 2 0 012.1-2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M4 7l8 6 8-6"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#inizio">Vai al contenuto</a>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+
+  <header class="topbar" id="topbar">
+    <div class="shell nav">
+      <a class="brand" href="#inizio" data-top aria-label="EAC Vision, torna all'inizio della pagina">
+        <img src="../media/eac-mark.png" alt="" width="42" height="39">
+        <span class="brand-copy"><strong>EAC</strong><span>Vision</span></span>
+      </a>
+      <nav class="nav-links" id="site-nav" aria-label="Navigazione EAC Vision">
+        <a href="#come-funziona">Come funziona</a>
+        <a href="#rilevamenti">AI locale</a>
+        <a href="#notifiche">Notifiche</a>
+        <a href="#funzioni">Funzioni</a>
+        <a href="#sistema">Il sistema</a>
+        <a href="#prezzi">Modelli</a>
+        <a href="#contatti">Contatti</a>
+        <span class="nav-ind" id="navInd" aria-hidden="true"></span>
+      </nav>
+      <a class="button sm magnetic nav-cta" href="#prezzi">Scegli il tuo NVR <svg class="ico"><use href="#arrow"/></svg></a>
+      <nav class="lang-switch" aria-label="Lingua"><a href="./" lang="it" aria-current="page">IT</a><a href="../en/vision/" lang="en">EN</a><a href="../es/vision/" lang="es">ES</a></nav>
+      <button class="burger" id="burger" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <div class="mnav" id="mnav" aria-hidden="true" inert>
+    <nav class="mnav-links" aria-label="Menu">
+      <a href="#come-funziona"><span>01</span>Come funziona</a>
+      <a href="#rilevamenti"><span>02</span>AI locale</a>
+      <a href="#notifiche"><span>03</span>Notifiche</a>
+      <a href="#funzioni"><span>04</span>Funzioni</a>
+      <a href="#sistema"><span>05</span>Il sistema</a>
+      <a href="#prezzi"><span>06</span>Modelli</a>
+      <a href="#faq"><span>07</span>FAQ</a>
+      <a href="#contatti"><span>08</span>Contatti</a>
+      <a href="../"><span>←</span>Home EAC</a>
+    </nav>
+    <div class="mnav-foot">
+      <a href="tel:+393391749658"><svg class="ico"><use href="#i-phone"/></svg>339 174 9658</a>
+      <a href="mailto:info@eactechnologies.it"><svg class="ico"><use href="#i-mail"/></svg>info@eactechnologies.it</a>
+    </div>
+  </div>
+
+  <main id="inizio">
+    <section class="hero">
+      <canvas class="hero-net" id="heroNet" aria-hidden="true"></canvas>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <a class="site-back" href="../"><svg class="ico"><use href="#arrow"/></svg> Torna a EAC Technologies</a>
+          <p class="kicker hero-k">SEC / 03 · EAC Vision · AI locale</p>
+          <h1 class="hero-t"><span class="ln"><span style="--d:0s">Vede. Capisce.</span></span><span class="ln"><span style="--d:.14s">Ti avvisa.</span></span></h1>
+          <p class="hero-lead">EAC Vision è la videosorveglianza progettata da EAC: un mini PC dedicato, pronto all'uso, che registra 24 ore su 24, riconosce <strong>persone, veicoli e animali</strong> con un'intelligenza artificiale che lavora dentro casa tua e ti manda la foto di quello che succede. Niente cloud, niente abbonamenti.</p>
+          <div class="hero-actions">
+            <a class="button lg magnetic" href="#prezzi">Scegli il tuo NVR <svg class="ico"><use href="#arrow"/></svg></a>
+            <a class="button ghost lg" href="#come-funziona">Come funziona</a>
+          </div>
+          <ul class="hero-notes" aria-label="Punti chiave">
+            <li>AI sul dispositivo</li>
+            <li>Notifiche con foto</li>
+            <li>Nessun abbonamento</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="system-card cam-card tilt" role="img" aria-label="Griglia di telecamere EAC Vision con rilevamenti di persona, veicolo e animale">
+            <div class="card-top"><i></i><i></i><i></i><b>EAC VISION / LIVE</b><span>● REC <em data-clock style="font-style:normal">00:00:00</em></span></div>
+            <div class="cam-grid">
+              <div class="cam s1 c-person" data-kind="person" data-scene="s1" data-label="Persona"><span class="cam-rec">REC</span><span class="box" style="left:42%;top:22%;width:16%;height:62%"><b>PERSONA 94%</b></span><span class="cam-name">Ingresso</span></div>
+              <div class="cam s2 c-vehicle" data-kind="vehicle" data-scene="s2" data-label="Veicolo"><span class="cam-rec">REC</span><span class="box" style="left:22%;top:44%;width:48%;height:38%"><b>VEICOLO 88%</b></span><span class="cam-name">Cancello</span></div>
+              <div class="cam s3 c-animal" data-kind="animal" data-scene="s3" data-label="Animale"><span class="cam-rec">REC</span><span class="box" style="left:58%;top:56%;width:20%;height:24%"><b>ANIMALE 81%</b></span><span class="cam-name">Giardino</span></div>
+              <div class="cam s4"><span class="cam-rec">REC</span><span class="cam-name">Garage</span></div>
+              <div class="cam s5 c-person" data-kind="person" data-scene="s5" data-label="Persona"><span class="cam-rec">REC</span><span class="box" style="left:20%;top:26%;width:14%;height:56%"><b>PERSONA 90%</b></span><span class="cam-name">Retro</span></div>
+              <div class="cam s6"><span class="cam-rec">REC</span><span class="cam-name">Balcone</span></div>
+            </div>
+            <div class="cam-foot c-person" id="camFoot" aria-live="off">
+              <span class="thumb s1"></span>
+              <div><b>Persona rilevata</b><small>Ingresso · adesso</small></div>
+              <span class="tag">PERSONA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#come-funziona" aria-label="Scorri a come funziona"><span>Scorri</span><i></i></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="mq-track">
+        <span>Registrazione 24/7</span><svg class="ico fill"><use href="#bolt"/></svg><span>AI locale</span><svg class="ico fill"><use href="#bolt"/></svg><span>Persone</span><svg class="ico fill"><use href="#bolt"/></svg><span>Veicoli</span><svg class="ico fill"><use href="#bolt"/></svg><span>Animali</span><svg class="ico fill"><use href="#bolt"/></svg><span>Notifiche con foto</span><svg class="ico fill"><use href="#bolt"/></svg><span>Mini PC dedicato</span><svg class="ico fill"><use href="#bolt"/></svg><span>TV · telefono · PC</span><svg class="ico fill"><use href="#bolt"/></svg><span>Niente cloud</span><svg class="ico fill"><use href="#bolt"/></svg>
+        <span>Registrazione 24/7</span><svg class="ico fill"><use href="#bolt"/></svg><span>AI locale</span><svg class="ico fill"><use href="#bolt"/></svg><span>Persone</span><svg class="ico fill"><use href="#bolt"/></svg><span>Veicoli</span><svg class="ico fill"><use href="#bolt"/></svg><span>Animali</span><svg class="ico fill"><use href="#bolt"/></svg><span>Notifiche con foto</span><svg class="ico fill"><use href="#bolt"/></svg><span>Mini PC dedicato</span><svg class="ico fill"><use href="#bolt"/></svg><span>TV · telefono · PC</span><svg class="ico fill"><use href="#bolt"/></svg><span>Niente cloud</span><svg class="ico fill"><use href="#bolt"/></svg>
+      </div>
+    </div>
+
+    <section class="method" id="come-funziona">
+      <div class="shell method-grid">
+        <div class="method-copy" data-reveal>
+          <p class="kicker">Come funziona</p>
+          <h2>Dalla telecamera <em>alla notifica.</em></h2>
+          <p>Tutto avviene dentro EAC NVR, il mini PC dedicato che resta acceso in casa tua. I video non passano da server esterni: l'AI guarda, decide e ti avvisa in pochi secondi.</p>
+        </div>
+        <ol class="timeline" id="timeline">
+          <li class="t-step" data-reveal><span class="t-dot">01</span><div><h3>Registra sempre</h3><p>Ogni telecamera viene registrata 24 ore su 24 così com'è, anche in H.265, senza ricodifica. Audio in AAC compatibile con tutti i dispositivi. Quando il disco è pieno, i file più vecchi si cancellano da soli.</p></div></li>
+          <li class="t-step" data-reveal><span class="t-dot">02</span><div><h3>Cerca il movimento</h3><p>Dal flusso leggero della telecamera l'NVR prende 5 fotogrammi al secondo e controlla dove qualcosa si muove. Costa pochissimo e scarta subito le scene ferme.</p></div></li>
+          <li class="t-step" data-reveal><span class="t-dot">03</span><div><h3>L'AI riconosce</h3><p>Solo dove c'è movimento entra in azione il modello YOLOX: persona, veicolo o animale. Gli oggetti piccoli o lontani vengono riguardati ingranditi (“secondo sguardo”) e l'evento è confermato da due analisi.</p></div></li>
+          <li class="t-step" data-reveal><span class="t-dot">04</span><div><h3>Evento con foto</h3><p>Nasce un evento con l'istantanea e il riquadro dell'oggetto. Lo apri e la registrazione parte qualche secondo prima, nel punto giusto.</p></div></li>
+          <li class="t-step" data-reveal><span class="t-dot">05</span><div><h3>Ti avvisa</h3><p>Notifica con la foto su telefono, TV e PC. La tocchi e si apre il live di quella telecamera.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="rilevamenti">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="kicker">AI locale</p><h2>Sa cosa sta guardando. <em>E cosa ignorare.</em></h2></div>
+          <p>L'intelligenza artificiale gira sul registratore, non in un cloud. Per ogni telecamera scegli cosa cercare e con quale sensibilità; la registrazione continua resta attiva anche dove l'AI è spenta.</p>
+        </div>
+        <div class="detect-grid" data-stagger>
+          <article class="service-card detect-card spot c-person" data-reveal><span class="service-icon"><svg class="ico"><use href="#i-person"/></svg></span><h3>Persone</h3><p>Chi entra dal cancello, chi si avvicina alla porta, chi gira nel retro. Le persone ferme non vengono “dimenticate”: se ripassano, l'evento scatta.</p></article>
+          <article class="service-card detect-card spot c-vehicle" data-reveal><span class="service-icon"><svg class="ico"><use href="#i-car"/></svg></span><h3>Veicoli</h3><p>Auto, moto e furgoni che arrivano o ripartono. Un'auto parcheggiata viene riconosciuta come ferma e non fa scattare allarmi a ripetizione.</p></article>
+          <article class="service-card detect-card spot c-animal" data-reveal><span class="service-icon"><svg class="ico"><use href="#i-paw"/></svg></span><h3>Animali</h3><p>Cani, gatti e animali selvatici. Un gatto sul muretto lontano viene riguardato da vicino: non diventa una “persona”.</p></article>
+          <article class="service-card detect-card spot c-motion" data-reveal><span class="service-icon"><svg class="ico"><use href="#i-move"/></svg></span><h3>Movimento</h3><p>Per le zone dove ti interessa sapere che qualcosa si è mosso, anche senza un oggetto riconosciuto.</p></article>
+        </div>
+        <div class="smart-row" data-stagger>
+          <article class="care-card spot" data-reveal><span class="care-icon"><svg class="ico"><use href="#i-shield"/></svg></span><b>Meno falsi allarmi</b><p>Rilevamenti incerti richiedono movimento reale e spostamento del riquadro: un ventilatore che gira nello stesso punto non genera eventi.</p></article>
+          <article class="care-card spot" data-reveal><span class="care-icon"><svg class="ico"><use href="#i-server"/></svg></span><b>Recupero degli eventi</b><p>L'AI può rianalizzare le registrazioni H24 già salvate, senza notifiche retroattive e senza duplicare gli eventi. Dopo un riavvio riprende da sola.</p></article>
+          <article class="care-card spot" data-reveal><span class="care-icon"><svg class="ico"><use href="#i-cam"/></svg></span><b>Il video non si tocca</b><p>L'analisi lavora su una copia leggera a 640×360: live e registrazione restano alla qualità piena della telecamera.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section alt" id="notifiche">
+      <div class="shell focus-grid">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">Notifiche</p>
+          <h2>Una foto, <em>non un allarme a caso.</em></h2>
+          <p>Ogni avviso arriva con l'istantanea del rilevamento e il tipo: persona, veicolo, animale o movimento. Capisci subito se è il corriere o il gatto del vicino.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Notifiche in app con foto</h3><p>Su telefono Android, iPhone, Fire TV e PC compare un avviso con la foto. Lo tocchi e si apre il live di quella telecamera.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Avvisi anche sul registratore</h3><p>Lo schermo collegato all'NVR mostra l'avviso a comparsa. Scegli tu quali tipi di evento ti interessano: persone, veicoli, animali.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Eventi con filtri</h3><p>Elenco degli eventi per data, telecamera e tipo, con la durata e il collegamento diretto alla registrazione.</p></div></div>
+          </div>
+        </div>
+        <div class="focus-visual panel" role="img" aria-label="Telefono che riceve notifiche EAC Vision con foto" data-reveal>
+          <div class="panel-bar"><b>EAC VISION / NOTIFICHE</b><span class="panel-state">IN ASCOLTO</span></div>
+          <div class="phone-stage">
+            <div class="phone">
+              <div class="phone-screen">
+                <span class="phone-notch"></span>
+                <div class="phone-top"><span data-clock>00:00</span><span>EAC</span></div>
+                <div class="notif c-person" id="notif"><span class="shot s1"></span><div><small>EAC Vision · adesso</small><b>Persona rilevata</b><span>Ingresso · tocca per il live</span></div></div>
+                <div class="phone-app">
+                  <h4>Eventi di oggi</h4>
+                  <div class="phone-live s1"><span class="cam-name">Ingresso · live</span></div>
+                  <div class="phone-list">
+                    <div class="c-person"><i class="s1"></i>Persona · Ingresso<span>08:42</span></div>
+                    <div class="c-animal"><i class="s3"></i>Animale · Giardino<span>07:15</span></div>
+                    <div class="c-vehicle"><i class="s2"></i>Veicolo · Cancello<span>06:58</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="phone-caption">ESEMPIO DIMOSTRATIVO</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section" id="registrazioni">
+      <div class="shell focus-grid reverse">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">Registrazioni</p>
+          <h2>Trovi il momento giusto <em>in un attimo.</em></h2>
+          <p>La barra della giornata mostra a colpo d'occhio cosa è successo e quando. Tocchi un segno e parte il video.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Eventi colorati</h3><p>Persone in arancione, animali in verde, veicoli in viola, picchi dell'audio in rosa.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Velocità e clip</h3><p>Riproduci a 1×, 2× o 4× e salva il tratto che ti serve in una clip da conservare.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Giorni protetti</h3><p>Proteggi una giornata importante: quei filmati non vengono cancellati finché non togli la protezione.</p></div></div>
+          </div>
+        </div>
+        <div class="focus-visual panel" role="img" aria-label="Riproduzione di una registrazione con la barra degli eventi" data-reveal>
+          <div class="panel-bar"><b>EAC VISION / REGISTRAZIONI</b><span class="panel-state">ARCHIVIO 24/7</span></div>
+          <div class="rec-panel">
+            <div class="rec-view s1"><span class="cam-name">Ingresso</span><span class="rec-time" data-clock>00:00:00</span><div class="ctrl"><span class="on">▶ 1×</span><span>2×</span><span>4×</span><span>Salva pezzo</span></div></div>
+            <div class="rec-bar">
+              <i class="c-vehicle" style="left:12%"></i><i class="peak" style="left:18%"></i><i class="c-person" style="left:27%"></i><i class="c-animal" style="left:41%"></i><i class="peak" style="left:47%"></i><i class="c-person" style="left:58%"></i><i class="c-vehicle" style="left:66%"></i><i class="peak" style="left:74%"></i><i class="c-animal" style="left:83%"></i><i class="c-person" style="left:91%"></i>
+              <span class="head"></span>
+            </div>
+            <div class="rec-hours"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span></div>
+            <div class="legend"><span class="tag c-person">Persone</span><span class="tag c-animal">Animali</span><span class="tag c-vehicle">Veicoli</span><span class="tag c-audio">Audio</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section alt" id="versioni">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="kicker">Due versioni</p><h2>Con l'AI vedi tutto. <em>Senza, registri e guardi.</em></h2></div>
+          <p>EAC Vision esiste in due versioni. Consigliamo quella con l'AI: è quella che ti avvisa davvero. Se ti serve solo registrare e guardare le telecamere, c'è anche la versione senza AI.</p>
+        </div>
+        <div class="ver-grid" data-stagger>
+          <article class="service-card price-card best ver-card spot" data-reveal>
+            <span class="badge">Consigliata</span>
+            <span class="service-icon"><svg class="ico"><use href="#i-shield"/></svg></span>
+            <h3>EAC Vision con AI</h3><p class="tier">Riconosce, avvisa, ti fa trovare tutto</p>
+            <ul class="feat">
+              <li>Tutto quello che fa la versione senza AI</li>
+              <li>Riconosce persone, veicoli e animali sul dispositivo</li>
+              <li>Eventi con foto e riquadro dell'oggetto</li>
+              <li>Notifiche con la foto su telefono, TV e PC</li>
+              <li>Barra della giornata colorata per tipo di evento</li>
+              <li>Meno falsi allarmi: secondo sguardo, doppia conferma, oggetti fermi ricordati</li>
+              <li>Rianalisi delle registrazioni già salvate</li>
+              <li>AI accesa o spenta e sensibilità per ogni telecamera</li>
+            </ul>
+            <a class="button magnetic" href="#prezzi">Vedi gli NVR con AI <svg class="ico"><use href="#arrow"/></svg></a>
+          </article>
+          <article class="service-card price-card ver-card spot" data-reveal>
+            <span class="service-icon"><svg class="ico"><use href="#i-cam"/></svg></span>
+            <h3>EAC Vision senza AI</h3><p class="tier">Registra e mostra, niente di più</p>
+            <ul class="feat">
+              <li>Registrazione continua 24/7 senza ricodifica</li>
+              <li>Live e registrazioni con la barra della giornata</li>
+              <li>App per telefono, iPhone, TV e PC</li>
+              <li>Vista composta per le TV</li>
+              <li>Accesso da fuori casa con Tailscale</li>
+              <li>Gira anche su hardware più leggero</li>
+              <li class="off">Nessun riconoscimento di persone, veicoli e animali</li>
+              <li class="off">Nessuna notifica con foto</li>
+            </ul>
+            <a class="button ghost" href="#prezzi">Vedi i modelli senza AI <svg class="ico"><use href="#arrow"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="funzioni">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="kicker">Tutte le funzioni</p><h2>Tutto quello che fa <em>EAC Vision.</em></h2></div>
+          <p>Le funzioni con il segno AI ci sono solo nella versione con intelligenza artificiale; tutte le altre sono in entrambe le versioni.</p>
+        </div>
+        <div class="feat-groups">
+          <div class="feat-group" data-reveal>
+            <h3><svg class="ico"><use href="#i-server"/></svg>Registrazione</h3>
+            <ul>
+              <li><b>24 ore su 24</b>Ogni telecamera salvata così com'è, anche in H.265: file piccoli e processore libero.</li>
+              <li><b>Audio AAC</b>Le registrazioni hanno l'audio compatibile con iPhone, Android, PC e TV.</li>
+              <li><b>Pulizia automatica</b>Scegli giorni e spazio massimo: i file più vecchi si cancellano da soli.</li>
+              <li><b>Giorni protetti</b>Proteggi una giornata importante: quei filmati restano finché non togli la protezione.</li>
+              <li><b>Salva un pezzo</b>Copi un tratto di registrazione in una clip da conservare o condividere.</li>
+              <li><b>Niente buchi</b>Se salta la corrente, al riavvio il pezzo in corso viene recuperato e l'NVR riparte da solo.</li>
+            </ul>
+          </div>
+          <div class="feat-group" data-reveal>
+            <h3><svg class="ico"><use href="#i-shield"/></svg>Intelligenza artificiale</h3>
+            <ul>
+              <li><b>Persone, veicoli, animali <i>AI</i></b>Modello YOLOX sul mini PC, solo dove c'è movimento.</li>
+              <li><b>Secondo sguardo <i>AI</i></b>Gli oggetti piccoli o lontani vengono riguardati ingranditi prima di decidere.</li>
+              <li><b>Doppia conferma <i>AI</i></b>Un evento nasce solo se due analisi sono d'accordo.</li>
+              <li><b>Oggetti fermi <i>AI</i></b>L'auto parcheggiata viene ricordata e non crea eventi a ripetizione.</li>
+              <li><b>Eventi con foto <i>AI</i></b>Istantanea con il riquadro; la registrazione parte 5 secondi prima.</li>
+              <li><b>Rianalisi <i>AI</i></b>Recupera gli eventi da registrazioni già salvate, senza notifiche retroattive.</li>
+              <li><b>Per telecamera <i>AI</i></b>Accesa o spenta, sensibilità bassa / normale / alta, cosa cercare.</li>
+            </ul>
+          </div>
+          <div class="feat-group" data-reveal>
+            <h3><svg class="ico"><use href="#i-tv"/></svg>Visione</h3>
+            <ul>
+              <li><b>Live ovunque</b>Telefono Android, iPhone, Fire TV, TV LG e Samsung, PC Windows e browser.</li>
+              <li><b>Vista composta</b>L'NVR prepara la griglia: fino a 16 telecamere fluide anche su una TV economica.</li>
+              <li><b>Viste e ronda</b>Gruppi di telecamere e passaggio automatico da una all'altra.</li>
+              <li><b>Conversione automatica</b>Se un dispositivo non legge l'H.265 o il 4K, l'NVR lo converte con la scheda video.</li>
+              <li><b>Schermo collegato</b>Un monitor sul mini PC mostra la griglia a tutto schermo, appena acceso.</li>
+              <li><b>Zoom e qualità</b>Zoom digitale e passaggio HD / leggera a schermo intero.</li>
+            </ul>
+          </div>
+          <div class="feat-group" data-reveal>
+            <h3><svg class="ico"><use href="#i-cam"/></svg>Controllo e gestione</h3>
+            <ul>
+              <li><b>PTZ con preset</b>Muovi le telecamere motorizzate dall'app, anche dalla TV.</li>
+              <li><b>Parla</b>Audio bidirezionale sulle telecamere che lo supportano.</li>
+              <li><b>Sirena EZVIZ</b>Fai suonare la sirena delle telecamere EZVIZ che ce l'hanno, con conferma.</li>
+              <li><b>Gestione dal browser</b>Telecamere, registrazione e impostazioni da qualsiasi PC di casa.</li>
+              <li><b>Codice di accesso</b>Le app trovano l'NVR da sole; cambiando il codice scolleghi tutti.</li>
+              <li><b>Fuori casa sicuro</b>Tailscale: nessuna porta aperta sul router, nessun video su server esterni.</li>
+              <li><b>Compatibile con Home Assistant</b>Se lo usi: telecamere, sensori, notifiche push e automazioni.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sistema">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="kicker">Il sistema</p><h2>Tre dispositivi. <em>Un impianto che non si ferma.</em></h2></div>
+          <p>Il cuore è EAC NVR, con EAC Vision già installato. EAC Link tiene in ordine la rete delle telecamere, EAC Power lo tiene acceso quando salta la corrente.</p>
+        </div>
+        <div class="audience-grid" data-stagger>
+          <article class="audience-card spot" data-reveal><span class="aud-icon"><svg class="ico"><use href="#i-server"/></svg></span><span class="number">01 / NVR</span><h3>EAC NVR</h3><p>Mini PC dedicato e silenzioso, con EAC Vision già installato e disco per videosorveglianza. Registra, analizza con l'AI e condivide con tutte le app. Dopo un blackout si riaccende e riprende da solo.</p></article>
+          <article class="audience-card spot" data-reveal><span class="aud-icon"><svg class="ico"><use href="#i-net"/></svg></span><span class="number">02 / LINK</span><h3>EAC Link</h3><p>Router DHCP e switch 8 porte PoE+: ogni telecamera ha sempre lo stesso indirizzo e prende corrente dal cavo di rete. Le telecamere restano isolate da internet.</p></article>
+          <article class="audience-card spot" data-reveal><span class="aud-icon"><svg class="ico"><use href="#i-battery"/></svg></span><span class="number">03 / POWER</span><h3>EAC Power</h3><p>Gruppo di continuità 850 VA per NVR, EAC Link e telecamere: se salta la corrente, l'impianto resta acceso e continua a registrare.</p></article>
+        </div>
+
+        <div class="care-block">
+          <div class="care-head" data-reveal>
+            <div><p class="kicker">App EAC Vision</p><h3>Guardi tutto da dove vuoi.</h3></div>
+            <p>Un'app per ogni schermo: telefono, iPhone, TV e PC. Tutte si collegano a EAC NVR, che passa loro live, registrazioni ed eventi; le telecamere ricevono un solo collegamento, quello dell'NVR.</p>
+          </div>
+          <div class="device-grid" data-stagger>
+            <article class="care-card spot" data-reveal><span class="care-icon"><svg class="ico"><use href="#i-app"/></svg></span><b>Telefono e tablet</b><p>Live, registrazioni, eventi con foto, notifiche, PTZ e “Parla”.</p><small>ANDROID · IPHONE</small></article>
+            <article class="care-card spot" data-reveal><span class="care-icon"><svg class="ico"><use href="#i-tv"/></svg></span><b>TV</b><p>Vista composta: fino a 16 telecamere fluide anche su una TV economica o una Fire TV Stick.</p><small>FIRE TV · ANDROID TV · LG · SAMSUNG</small></article>
+            <article class="care-card spot" data-reveal><span class="care-icon"><svg class="ico"><use href="#i-monitor"/></svg></span><b>PC e browser</b><p>Visore per Windows e accesso dal browser al registratore.</p><small>WINDOWS · WEB</small></article>
+            <article class="care-card spot" data-reveal><span class="care-icon"><svg class="ico"><use href="#i-home"/></svg></span><b>Home Assistant</b><p>Compatibile: se lo usi già, ricevi telecamere, sensori persona / veicolo / animale, notifiche push e automazioni. Non serve per usare EAC Vision.</p><small>COMPATIBILE · FACOLTATIVO</small></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section" id="telecamere">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="kicker">Telecamere</p><h2>Le tue telecamere. <em>O le nostre, da zero.</em></h2></div>
+          <p>EAC Vision funziona con quasi tutte le telecamere IP che hai già. Non hai ancora telecamere? Progettiamo e installiamo l'impianto completo.</p>
+        </div>
+        <div class="cam-split">
+          <div class="cam-compat" data-reveal>
+            <h3>Telecamere compatibili</h3>
+            <ul class="compat-list">
+              <li class="ok"><b>Telecamere IP ONVIF</b>Lo standard della maggior parte delle telecamere di rete: l'NVR le trova da solo con “Cerca in rete”.</li>
+              <li class="ok"><b>Telecamere RTSP</b>Qualsiasi telecamera che dà un flusso RTSP, anche senza ONVIF.</li>
+              <li class="ok"><b>Ogni forma</b>Bullet, dome, turret, motorizzate PTZ, con faretti o infrarossi, per interno ed esterno.</li>
+              <li class="ok"><b>Cavo o Wi-Fi</b>PoE dal cavo di rete (con EAC Link) oppure Wi-Fi.</li>
+              <li class="ok"><b>Fino al 4K</b>H.264 e H.265, da 2 a 8 MP, con o senza microfono.</li>
+              <li class="no"><b>Non compatibili</b>Telecamere solo cloud che non danno un flusso RTSP.</li>
+            </ul>
+            <div class="brands" aria-label="Marche provate"><span>Hikvision</span><span>Dahua</span><span>EZVIZ</span><span>Reolink</span><span>TP-Link Tapo</span><span>Imou</span><span>e altre</span></div>
+          </div>
+          <div class="cam-scratch" data-reveal>
+            <p class="kicker">Non hai telecamere?</p>
+            <h3>Impianto completo da zero.</h3>
+            <p>Pensiamo a tutto noi: scegliamo le telecamere giuste per ogni punto, le installiamo e consegniamo l'impianto funzionante.</p>
+            <ol class="scratch-steps">
+              <li><b>Sopralluogo</b>Guardiamo insieme cosa vuoi controllare: ingressi, cancello, giardino, garage.</li>
+              <li><b>Progetto</b>Telecamere adatte a giorno, notte e distanza, con il modello di NVR giusto.</li>
+              <li><b>Installazione</b>Montaggio, cavi di rete e corrente PoE con EAC Link, EAC Power se serve.</li>
+              <li><b>Consegna</b>NVR configurato, AI regolata per ogni telecamera, app installate sui tuoi dispositivi.</li>
+            </ol>
+            <a class="button magnetic" href="#contatti" data-order="Impianto completo da zero">Chiedi un impianto da zero <svg class="ico"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section alt" id="prezzi">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="kicker">Modelli</p><h2>Scegli il tuo NVR. <em>Nessun abbonamento.</em></h2></div>
+          <p>Ogni EAC NVR include il software EAC Vision, l'AI locale, le app per TV, telefono e PC, gli aggiornamenti e la configurazione da remoto. Prezzi su richiesta: scrivici e ti facciamo il preventivo.</p>
+        </div>
+        <div class="price-grid" data-stagger>
+          <article class="service-card price-card spot" data-reveal>
+            <h3>EAC NVR 4</h3><p class="tier">Appartamenti e piccole case</p>
+            <ul class="feat"><li>Fino a 4 telecamere</li><li>Disco videosorveglianza 2 TB</li><li>Circa 8 settimane in Full HD</li><li>Intel N100 · 16 GB · SSD 256 GB</li><li>AI, notifiche, app, vista composta</li><li>Garanzia 2 anni</li></ul>
+            <a class="button ghost" href="#contatti" data-order="EAC NVR 4">Chiedi il preventivo <svg class="ico"><use href="#arrow"/></svg></a>
+          </article>
+          <article class="service-card price-card best spot" data-reveal>
+            <span class="badge">Il più scelto</span>
+            <h3>EAC NVR 8</h3><p class="tier">Ville, negozi, uffici</p>
+            <ul class="feat"><li>Fino a 8 telecamere</li><li>Disco videosorveglianza 4 TB</li><li>Circa 8 settimane in Full HD</li><li>Intel Core i3-N305 · 16 GB · SSD 512 GB</li><li>AI su tutte le telecamere</li><li>Garanzia 2 anni · assistenza prioritaria</li></ul>
+            <a class="button magnetic" href="#contatti" data-order="EAC NVR 8">Chiedi il preventivo <svg class="ico"><use href="#arrow"/></svg></a>
+          </article>
+          <article class="service-card price-card spot" data-reveal>
+            <h3>EAC NVR 16</h3><p class="tier">Aziende, capannoni, condomini</p>
+            <ul class="feat"><li>Fino a 16 telecamere</li><li>Disco videosorveglianza 8 TB</li><li>Circa 8 settimane in Full HD</li><li>Intel Core i5 12ª gen. · 32 GB · SSD 512 GB</li><li>Vista composta su più TV insieme</li><li>Garanzia 2 anni · assistenza al telefono</li></ul>
+            <a class="button ghost" href="#contatti" data-order="EAC NVR 16">Chiedi il preventivo <svg class="ico"><use href="#arrow"/></svg></a>
+          </article>
+        </div>
+        <div class="base-block" data-reveal>
+          <div class="base-head"><div><p class="kicker">Versione senza AI</p><h3>Solo registrare e guardare.</h3></div><p>Stesse app, live e registrazioni 24/7, su un mini PC più semplice. Non riconosce persone, veicoli e animali e non manda notifiche con foto. Se un giorno vuoi l'AI, passi alla versione completa.</p></div>
+          <div class="extras base-grid">
+            <article class="care-card spot"><b>EAC NVR 4 Base</b><p>Fino a 4 telecamere · Intel N100 · 8 GB · disco 2 TB.</p><div class="row"><strong>su richiesta</strong><a href="#contatti" data-order="EAC NVR 4 Base">Richiedi →</a></div></article>
+            <article class="care-card spot"><b>EAC NVR 8 Base</b><p>Fino a 8 telecamere · Intel N100 · 16 GB · disco 4 TB.</p><div class="row"><strong>su richiesta</strong><a href="#contatti" data-order="EAC NVR 8 Base">Richiedi →</a></div></article>
+            <article class="care-card spot"><b>EAC NVR 16 Base</b><p>Fino a 16 telecamere · Intel Core i3-N305 · 16 GB · disco 8 TB.</p><div class="row"><strong>su richiesta</strong><a href="#contatti" data-order="EAC NVR 16 Base">Richiedi →</a></div></article>
+          </div>
+        </div>
+        <div class="kit" data-reveal>
+          <div><p class="kicker">Kit completo</p><h3>Kit Casa Sicura</h3><p>EAC NVR 4 + EAC Link + EAC Power: già collegati e provati insieme. Aggiungi solo le telecamere.</p></div>
+          <a class="button lg magnetic" href="#contatti" data-order="Kit Casa Sicura">Richiedi il kit <svg class="ico"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="extras" data-stagger>
+          <article class="care-card spot" data-reveal><b>EAC Link</b><p>Router DHCP con indirizzi fissi + switch 8 porte PoE+ (120 W).</p><div class="row"><strong>su richiesta</strong><a href="#contatti" data-order="EAC Link">Richiedi →</a></div></article>
+          <article class="care-card spot" data-reveal><b>EAC Power</b><p>Continuità per NVR, EAC Link e telecamere: da 30 a 90 minuti.</p><div class="row"><strong>su richiesta</strong><a href="#contatti" data-order="EAC Power">Richiedi →</a></div></article>
+          <article class="care-card spot" data-reveal><b>Installazione</b><p>Montaggio, cavi, configurazione di NVR, telecamere e app.</p><div class="row"><strong>su richiesta</strong><a href="#contatti" data-order="Installazione a domicilio">Richiedi →</a></div></article>
+          <article class="care-card spot" data-reveal><b>Telecamere</b><p>Telecamere IP già provate con EAC NVR, per interno ed esterno.</p><div class="row"><strong>su richiesta</strong><a href="#contatti" data-order="Telecamere">Chiedi →</a></div></article>
+        </div>
+        <p class="price-note">EAC NVR 4, 8 e 16 hanno l'AI inclusa; le versioni Base registrano e mostrano senza AI. Prezzi su richiesta.</p>
+      </div>
+    </section>
+
+    <section id="calcolatore">
+      <div class="shell focus-grid">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">Quale NVR fa per te?</p>
+          <h2>Dicci quante telecamere. <em>Al resto pensiamo noi.</em></h2>
+          <p>Stima con registrazione continua 24/7 e telecamere H.264. Con telecamere H.265 lo spazio dura circa il doppio.</p>
+        </div>
+        <div class="focus-visual panel" data-reveal style="min-height:0">
+          <div class="panel-bar"><b>EAC VISION / CALCOLO ARCHIVIO</b><span class="panel-state">STIMA</span></div>
+          <div class="calc" id="calc">
+            <label for="calcCams">Telecamere <output id="calcCamsOut">4</output></label>
+            <input id="calcCams" type="range" min="1" max="16" value="4">
+            <label for="calcDays">Giorni di registrazioni <output id="calcDaysOut">30</output></label>
+            <input id="calcDays" type="range" min="3" max="60" value="30">
+            <div class="seg" role="group" aria-label="Qualità"><button type="button" data-gb="8" aria-pressed="true">Full HD</button><button type="button" data-gb="13" aria-pressed="false">2K · 4 MP</button><button type="button" data-gb="25" aria-pressed="false">4K · 8 MP</button></div>
+            <div class="calc-out"><small>Ti consigliamo</small><strong id="calcRes">EAC NVR 4</strong><p>Spazio necessario: <b id="calcSpace">960 GB</b></p><a href="#contatti" id="calcLink" data-order="EAC NVR 4">Richiedi EAC NVR 4 <svg class="ico"><use href="#arrow"/></svg></a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="focus-section alt" id="specifiche">
+      <div class="shell">
+        <div class="section-head" data-reveal>
+          <div><p class="kicker">Specifiche</p><h2>Tutti i dettagli <em>tecnici.</em></h2></div>
+          <p>Il video viene salvato senza ricodifica; quando una TV o un PC non decodifica una telecamera, l'NVR la converte da solo con la scheda video.</p>
+        </div>
+        <div class="spec-wrap" data-reveal>
+          <table class="spec">
+            <thead><tr><th></th><th>NVR 4</th><th>NVR 8</th><th>NVR 16</th></tr></thead>
+            <tbody>
+              <tr><th>Telecamere</th><td>fino a 4</td><td>fino a 8</td><td>fino a 16</td></tr>
+              <tr><th>Processore</th><td>Intel N100</td><td>Intel Core i3-N305</td><td>Intel Core i5 12ª gen.</td></tr>
+              <tr><th>RAM / sistema</th><td>16 GB · SSD 256 GB</td><td>16 GB · SSD 512 GB</td><td>32 GB · SSD 512 GB</td></tr>
+              <tr><th>Disco registrazioni</th><td>2 TB</td><td>4 TB</td><td>8 TB</td></tr>
+              <tr><th>Consumo</th><td>6–15 W</td><td>10–25 W</td><td>15–35 W</td></tr>
+              <tr><th>AI</th><td colspan="3">YOLOX sul dispositivo · persone, veicoli, animali, movimento · sensibilità e categorie per telecamera</td></tr>
+              <tr><th>Versioni</th><td colspan="3">Con AI (NVR 4 / 8 / 16) · Base senza AI: registrazione, live e app, senza riconoscimento</td></tr>
+              <tr><th>Integrazioni</th><td colspan="3">Funziona da solo · compatibile con Home Assistant (telecamere, sensori, eventi, notifiche push) · account EZVIZ per PTZ e sirena</td></tr>
+              <tr><th>Video</th><td colspan="3">H.264 e H.265 fino a 4K · audio AAC · conversione automatica per TV e PC</td></tr>
+              <tr><th>Rete</th><td colspan="3">Ethernet · EAC Link o router di casa · accesso esterno con Tailscale</td></tr>
+              <tr><th>App</th><td colspan="3">Android 5.1+, iPhone, Fire TV / Android TV, LG webOS 4+, Samsung Tizen 2017+, Windows 10/11</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="shell faq-grid">
+        <div class="section-head" data-reveal>
+          <p class="kicker">Domande frequenti</p>
+          <h2>Le risposte <em>prima di chiedere.</em></h2>
+          <p>Non trovi quello che cerchi? Scrivici modello e numero delle tue telecamere.</p>
+        </div>
+        <div class="faq" data-reveal>
+          <details><summary>L'AI manda i video su internet?</summary><p>No. Il riconoscimento avviene dentro EAC NVR, in casa tua. I video e le foto degli eventi restano sul disco del registratore.</p></details>
+          <details><summary>Devo installare qualcosa?</summary><p>No. EAC NVR arriva con EAC Vision già installato e configurato. Lo colleghi a corrente e rete, aggiungi le telecamere e funziona. Su telefono e TV installi solo l'app.</p></details>
+          <details><summary>Come arrivano le notifiche?</summary><p>Nelle app EAC Vision per telefono, iPhone, TV e PC compare un avviso con la foto del rilevamento; lo tocchi e si apre il live di quella telecamera. Anche lo schermo collegato all'NVR mostra l'avviso.</p></details>
+          <details><summary>Serve Home Assistant?</summary><p>No. EAC Vision gira su un mini PC dedicato e funziona da solo. È però compatibile con Home Assistant: se lo usi già, ricevi telecamere, sensori, notifiche push anche con l'app chiusa e puoi creare automazioni.</p></details>
+          <details><summary>C'è una versione senza AI?</summary><p>Sì: registra 24/7, mostra live e registrazioni su tutte le app, ma non riconosce persone, veicoli e animali e non manda notifiche con foto. Consigliamo comunque quella con l'AI, e si può passare all'AI in seguito.</p></details>
+          <details><summary>Un gatto o un ventilatore fanno scattare allarmi?</summary><p>L'AI distingue persone, veicoli e animali e riguarda ingranditi gli oggetti lontani. I rilevamenti incerti richiedono movimento reale, e le auto parcheggiate vengono riconosciute come ferme.</p></details>
+          <details><summary>Funziona con le mie telecamere?</summary><p>Con quasi tutte le telecamere IP ONVIF o RTSP. Scrivici il modello e te lo confermiamo.</p></details>
+          <details><summary>Non ho ancora telecamere: potete fare tutto voi?</summary><p>Sì. Facciamo il sopralluogo, scegliamo le telecamere, le installiamo con cavi e PoE e ti consegniamo l'impianto con NVR e app già configurati.</p></details>
+          <details><summary>Posso vedere le telecamere fuori casa?</summary><p>Sì, con un collegamento sicuro Tailscale che configuriamo noi: niente porte aperte sul router.</p></details>
+          <details><summary>Ci sono abbonamenti?</summary><p>No. Paghi il dispositivo una volta: software, AI, app e aggiornamenti sono inclusi.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contatti">
+      <div class="shell contact-wrap" data-reveal>
+        <div class="contact-intro">
+          <p class="kicker">Richiedi EAC Vision</p>
+          <h2>Progettiamo insieme <em>il tuo impianto.</em></h2>
+          <p>Dicci quante telecamere hai o vuoi e dove: ti consigliamo l'NVR giusto, prepariamo e proviamo il dispositivo e lo ricevi pronto da collegare, oppure lo installiamo noi.</p>
+          <div class="contact-links">
+            <a class="contact-link" href="tel:+393391749658"><i aria-hidden="true"><svg class="ico"><use href="#i-phone"/></svg></i><div><span>Telefono</span><strong>339 174 9658</strong></div></a>
+            <a class="contact-link" href="mailto:info@eactechnologies.it?subject=Richiesta%20EAC%20Vision"><i aria-hidden="true"><svg class="ico"><use href="#i-mail"/></svg></i><div><span>Email</span><strong>info@eactechnologies.it</strong></div></a>
+          </div>
+        </div>
+        <form class="project-form" id="project-form" action="/api/contact?source=vision" method="post" novalidate>
+          <div class="field"><label for="nome">Nome e cognome</label><input id="nome" name="nome" type="text" autocomplete="name" placeholder="Il tuo nome" maxlength="120" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nome@email.it" maxlength="200" required></div>
+          <div class="field"><label for="telefono">Telefono <span>(facoltativo)</span></label><input id="telefono" name="telefono" type="tel" autocomplete="tel" placeholder="Per essere ricontattato" maxlength="60"></div>
+          <div class="field"><label for="prodotto">Prodotto</label><select id="prodotto" name="tipo" required><option value="" selected disabled>Scegli</option><option>EAC NVR 4</option><option>EAC NVR 8</option><option>EAC NVR 16</option><option>Kit Casa Sicura</option><option>EAC Link</option><option>EAC Power</option><option>Installazione a domicilio</option><option>Telecamere</option><option>EAC NVR 4 Base</option><option>EAC NVR 8 Base</option><option>EAC NVR 16 Base</option><option>Impianto completo da zero</option><option>Impianto su misura</option></select></div>
+          <div class="field full"><label for="descrizione">Il tuo impianto</label><textarea id="descrizione" name="descrizione" placeholder="Quante telecamere hai o vuoi, dove si trovano, se ti serve l'installazione." maxlength="5000" required></textarea></div>
+          <div class="field consent"><input id="privacy" name="privacy" type="checkbox" value="si" required><label for="privacy">Ho letto l'<a href="../privacy.html" target="_blank">informativa privacy</a> e acconsento a essere ricontattato per questa richiesta.</label></div>
+          <input type="text" name="sito" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="form-footer">
+            <p class="form-note">Ti rispondiamo via email o al telefono.</p>
+            <div class="form-buttons"><button class="form-submit" type="submit" value="email">Invia richiesta <svg class="ico"><use href="#arrow"/></svg></button></div>
+          </div>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="shell">
+      <div class="footer-main">
+        <div>
+          <span class="footer-brand"><img src="../media/eac-mark.png" alt="" width="30" height="28" loading="lazy"> EAC Technologies · Vision</span>
+          <p>EAC NVR, EAC Link, EAC Power ed EAC Vision sono prodotti di EAC – Electronic Ascione Company. Il software usa go2rtc (MIT), FFmpeg (LGPL) e YOLOX (Apache 2.0).</p>
+        </div>
+        <nav class="footer-col" aria-label="Link utili">
+          <b>EAC Vision</b>
+          <a href="#come-funziona">Come funziona</a>
+          <a href="#funzioni">Funzioni</a>
+          <a href="#prezzi">Modelli</a>
+          <a href="#faq">FAQ</a>
+          <a href="../">Home EAC</a>
+        </nav>
+        <div class="footer-col">
+          <b>Contatti</b>
+          <a href="tel:+393391749658">339 174 9658</a>
+          <a href="mailto:info@eactechnologies.it">info@eactechnologies.it</a>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>© <span id="year">2026</span> EAC – Electronic Ascione Company</span>
+        <a href="../privacy.html">Privacy</a>
+      </div>
+    </div>
+    <div class="ftr-giant" aria-hidden="true">EAC</div>
+  </footer>
+
+  <a class="to-top" id="toTop" href="#inizio" aria-label="Torna su"><svg class="ico"><use href="#arrow-up"/></svg></a>
+  <nav class="mobile-cta" aria-label="Contatto rapido">
+    <a href="tel:+393391749658"><svg class="ico"><use href="#i-phone"/></svg>Chiama</a>
+    <a href="mailto:info@eactechnologies.it"><svg class="ico"><use href="#i-mail"/></svg>Email</a>
+    <a class="primary" href="#prezzi">Modelli</a>
+  </nav>
+
+  <script src="../assets/app.js?v=5"></script>
+  <script src="assets/vision.js?v=7"></script>
+</body>
+</html>

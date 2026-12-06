@@ -553,3 +553,13 @@ html.cnc-arriving .win { animation: cncPanelIn .9s var(--ez) .08s both; }
   .js .reveal { opacity: 1; transform: none; }
   .js .compare:not(.in) .bar i { transform: none; }
 }
+
+/* AlphaPilot Pro: 9 schede, 3 per riga sul PC; sul tablet l'ultima occupa tutta la riga */
+.cards.pro-cards { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1080px) {
+  .cards.pro-cards { grid-template-columns: repeat(2, 1fr); }
+  .cards.pro-cards > .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .cards.pro-cards { grid-template-columns: 1fr; }
+}

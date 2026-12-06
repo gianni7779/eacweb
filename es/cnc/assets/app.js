@@ -68,7 +68,7 @@
     'Fresas: D20 · D16 · D12 · D10 repasos R5 · D6',
     '436 trayectorias creadas, ninguna fresa supera su alcance',
     'Simulación del tablero: sin muescas',
-    '<i class="ok">✓</i> Part3_08.xxl generado para SCM Maestro + hoja de trabajo'
+    '<i class="ok">✓</i> Part3_08.xxl generado para la máquina SCM + tarjeta de trabajo'
   ];
   if (log && !calma) {
     var i = 1;

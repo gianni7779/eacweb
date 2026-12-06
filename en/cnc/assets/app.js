@@ -68,7 +68,7 @@
     'Cutters: D20 · D16 · D12 · D10 corner finishing R5 · D6',
     '436 toolpaths created, no cutter beyond its reach',
     'Board simulation: no gouging',
-    '<i class="ok">✓</i> Part3_08.xxl written for SCM Maestro + job sheet'
+    '<i class="ok">✓</i> Part3_08.xxl written for the SCM machine + job card'
   ];
   if (log && !calma) {
     var i = 1;

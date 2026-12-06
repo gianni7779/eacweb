@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://eactechnologies.it/cnc/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://eactechnologies.it/cnc/privacy.html</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://eactechnologies.it/en/cnc/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://eactechnologies.it/en/cnc/privacy.html</loc>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://eactechnologies.it/es/cnc/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://eactechnologies.it/es/cnc/privacy.html</loc>
@@ -90,4 +90,7 @@
   <url><loc>https://eactechnologies.it/es/cnc/tecnologie/manuale-torni.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://eactechnologies.it/es/cnc/tecnologie/pietra-marmo.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://eactechnologies.it/es/cnc/tecnologie/manuale-pietra-marmo.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://eactechnologies.it/vision/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://eactechnologies.it/en/vision/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://eactechnologies.it/es/vision/</loc><lastmod>2026-12-06</lastmod></url>
 </urlset>

@@ -30,7 +30,7 @@ function json(body, status = 200) {
 export async function POST(request) {
   const url = new URL(request.url);
   const source = url.searchParams.get('source');
-  if (source !== 'site' && source !== 'cnc') return json({ ok: false }, 400);
+  if (source !== 'site' && source !== 'cnc' && source !== 'vision') return json({ ok: false }, 400);
 
   const origin = request.headers.get('origin');
   if (origin) {
@@ -62,6 +62,7 @@ export async function POST(request) {
     return json({ ok: false }, 400);
   }
   if (source === 'cnc' && !data.macchina) return json({ ok: false }, 400);
+  if (source === 'vision' && !data.tipo) return json({ ok: false }, 400);
   if (source === 'site' && (!data.tipo || !data.budget)) return json({ ok: false }, 400);
   if (!process.env.EAC_SMTP_PASSWORD) return json({ ok: false }, 503);
 
@@ -80,7 +81,7 @@ export async function POST(request) {
     budget: 'Budget indicativo', descrizione: 'Descrizione',
   };
   const text = [
-    `Nuova richiesta dal sito EAC (${source === 'cnc' ? 'CNC' : 'home'}).`,
+    `Nuova richiesta dal sito EAC (${source === 'cnc' ? 'CNC' : source === 'vision' ? 'EAC Vision' : 'home'}).`,
     '',
     ...Object.entries(labels).filter(([key]) => data[key]).map(([key, label]) => `${label}: ${data[key]}`),
   ].join('\n');
@@ -90,7 +91,7 @@ export async function POST(request) {
       from: `EAC Technologies <${MAILBOX}>`,
       to: MAILBOX,
       replyTo: { name: data.nome, address: data.email },
-      subject: `Nuova richiesta EAC ${source === 'cnc' ? 'CNC' : 'sito'}`,
+      subject: `Nuova richiesta EAC ${source === 'cnc' ? 'CNC' : source === 'vision' ? 'Vision' : 'sito'}`,
       text,
     });
     return json({ ok: true });

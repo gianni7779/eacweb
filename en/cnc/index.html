@@ -25,7 +25,7 @@
   <link rel="preload" href="../../cnc/assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../../cnc/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../cnc/assets/fonts.css?v=1">
-  <link rel="stylesheet" href="../../cnc/assets/style.css?v=4">
+  <link rel="stylesheet" href="../../cnc/assets/style.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -95,7 +95,7 @@
           <a class="site-back" href="../"><svg class="ico"><use href="#i-arrow"/></svg> Back to EAC Technologies</a>
           <p class="kicker"><span class="dot"></span>CNC Software · EAC Technologies</p>
           <h1><span class="hero-title-line"><span style="--d:0s">From drawing to program </span></span><span class="hero-title-line"><span style="--d:.14s"><em>for CNC routers, laser, plasma, waterjet, wire EDM, lathes and stone and marble machines.</em></span></span></h1>
-          <p class="lead">At startup, select your machine. AlphaPilot Pro loads the appropriate machining operations, parameters, postprocessor and manual for the selected machine.</p>
+          <p class="lead">At startup, select your machine. AlphaPilot Pro loads the appropriate machining operations, parameters, postprocessor and manual for the selected machine. And if you don’t know how, ask the Assistant.</p>
           <div class="cta-row">
             <a class="btn" href="#video"><svg class="ico fill"><use href="#i-play"/></svg> Watch the video</a>
             <a class="btn btn-ghost" href="#prezzi">Products and prices</a>
@@ -258,16 +258,24 @@
           <article class="card reveal">
             <svg class="ico big"><use href="#i-sim"/></svg>
             <h3>3D simulation</h3>
-            <p>Every real move simulated in 3D, for milling, cutting and lathe: no rapids in the material, no cuts deeper than allowed, leftover material and unmachined areas. The simulated piece is measured.</p>
+            <p>Every real move simulated in 3D, for every machine: sides, edge banding and the 4th axis in milling, 5-axis bevels and freed parts in cutting, tapered wire, the lathe with the insert nose, threads, collisions and the section view. The simulated part can be measured to the thousandth, and one click on a hole gives you its diameter.</p>
           </article>
           <article class="card reveal">
             <svg class="ico big"><use href="#i-doc"/></svg>
             <h3>Job card</h3>
             <p>Plate, zero, cutters to be assembled, processes, times and notices, also in PDF, with the estimate. Plus the finished drawing and the one worked in ARD or DXF, for the CAM software you use.</p>
           </article>
+          <article class="card reveal">
+            <svg class="ico big"><use href="#i-chat"/></svg>
+            <h3>Assistant</h3>
+            <p>Ask how to do something or write what to do, in your own words: at the bottom left or with the F2 key. Questions get the right parts of the guide; things to do, like the programs for all the drawings in a folder, it prepares and does only after your yes. In all five languages, without internet.</p>
+          </article>
         </div>
 
         <p class="tech-flow-note">AlphaPilot Pro's automatic flow changes with the selected technology: milling, cutting, wire EDM, turning or stoneworking.</p>
+
+        <figure class="shot reveal"><img src="../../cnc/media/guida-alphapilot/assistente.webp" alt="The assistant: a question with the parts of the guide that answer it, and something to do with the «Understood» card." width="1920" height="1080" loading="lazy"><figcaption>The assistant: a question with the parts of the guide that answer it, and something to do with the «Understood» card.</figcaption></figure>
+
 
         <figure class="shot reveal sim">
           <img src="../../cnc/media/shot-simulazione.jpg" alt="Simulation of machined sheet: darker means deeper" width="1400" height="305" loading="lazy">
@@ -402,7 +410,10 @@
               <tr><th>Finished drawing and automatic machining operations</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">in your CAM</td><td class="t-n">—</td><td class="t-y">✓</td></tr>
               <tr><th>Complete CAD/CAM, manual drawing and machining</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
               <tr><th>Machine program (post-processor)</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-m">from your CAM</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
-              <tr><th>Nesting, monitored folder, simulation</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td></tr>
+              <tr><th>3D simulation</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
+              <tr><th>Nesting on sheets</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">true-shape</td><td class="t-y">✓</td></tr>
+              <tr><th>Monitored folder and automations</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td></tr>
+              <tr><th>Assistant: ask how to do something or write what to do</th><td class="t-y">✓</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
               <tr><th>Need another CAM software</th><td class="t-n">no</td><td class="t-n">no</td><td class="t-m">yes, any one</td><td class="t-n">no</td><td class="t-n">no</td></tr>
             </tbody>
           </table>
@@ -590,6 +601,7 @@
           </details>
           <details><summary>Can I continue to use my CAM software?</summary><p>Yes. With AlphaPilot Start the finished design and processes go into your CAM. With AlphaPilot Pro and ForgeCAM, if at the first opening you choose the software you already use, in addition to the program for the machine you receive the finished drawing and the one with the processes in its format (ARD or DXF).</p></details>
           <details><summary>Which languages are available?</summary><p>Italian, English, Spanish, French and German for screens, messages, work sheets and the guide. Change language at the bottom left.</p></details>
+          <details><summary>Is there help inside the program?</summary><p>Yes. In AlphaPilot Pro, ForgeCAM and Transform the user guide, with screenshots, opens with the F1 key right at the part you are using. And there is the Assistant (F2 key): write a question or what to do in your own words, and it answers with the guide or does it after your yes. It also works without internet.</p></details>
         </div>
       </div>
     </section>
@@ -680,6 +692,6 @@
     <a class="primary" href="#contatti">Try for free</a>
   </nav>
 
-  <script src="assets/app.js?v=4"></script>
+  <script src="assets/app.js?v=5"></script>
 </body>
 </html>

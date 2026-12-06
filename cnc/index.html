@@ -25,7 +25,7 @@
   <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css?v=1">
-  <link rel="stylesheet" href="assets/style.css?v=4">
+  <link rel="stylesheet" href="assets/style.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -95,7 +95,7 @@
           <a class="site-back" href="../"><svg class="ico"><use href="#i-arrow"/></svg> Torna a EAC Technologies</a>
           <p class="kicker"><span class="dot"></span>Software CNC · EAC Technologies</p>
           <h1><span class="hero-title-line"><span style="--d:0s">Dal disegno al programma per </span></span><span class="hero-title-line"><span style="--d:.14s"><em>pantografi, laser, plasma, waterjet, elettroerosione a filo, torni e macchine per pietra e marmo.</em></span></span></h1>
-          <p class="lead">All’avvio scegli il tuo macchinario. AlphaPilot Pro carica le lavorazioni, i parametri, il postprocessor e il manuale adatti alla macchina selezionata.</p>
+          <p class="lead">All’avvio scegli il tuo macchinario. AlphaPilot Pro carica le lavorazioni, i parametri, il postprocessor e il manuale adatti alla macchina selezionata. E se non sai come si fa, chiedilo all’Assistente.</p>
           <div class="cta-row">
             <a class="btn" href="#video"><svg class="ico fill"><use href="#i-play"/></svg> Guarda il video</a>
             <a class="btn btn-ghost" href="#prezzi">Prodotti e prezzi</a>
@@ -258,16 +258,24 @@
           <article class="card reveal">
             <svg class="ico big"><use href="#i-sim"/></svg>
             <h3>Simulazione 3D</h3>
-            <p>Ogni mossa vera simulata in 3D, per la fresa, il taglio e il tornio: nessun rapido nel materiale, nessun taglio più profondo del permesso, materiale rimasto e zone non lavorate. Il pezzo simulato si misura.</p>
+            <p>Ogni mossa vera simulata in 3D, per tutte le macchine: i fianchi, i bordi e il 4° asse nella fresatura, gli smussi a 5 assi e i pezzi staccati nel taglio, il filo conico, il tornio con la punta dell’inserto, i filetti, gli urti e la vista in sezione. Il pezzo simulato si misura al millesimo, e un clic su un foro ti dà il diametro.</p>
           </article>
           <article class="card reveal">
             <svg class="ico big"><use href="#i-doc"/></svg>
             <h3>Scheda di lavoro</h3>
             <p>Lastra, zero, frese da montare, lavorazioni, tempi e avvisi, anche in PDF, con il preventivo. In più il disegno finito e quello lavorato in ARD o DXF, per il software CAM che usi.</p>
           </article>
+          <article class="card reveal">
+            <svg class="ico big"><use href="#i-chat"/></svg>
+            <h3>Assistente</h3>
+            <p>Chiedi come si fa o scrivi cosa fare, con parole tue: in basso a sinistra o col tasto F2. Alle domande risponde con le parti giuste della guida; le cose da fare, come i programmi di tutti i disegni di una cartella, le prepara e le fa solo col tuo sì. In tutte e cinque le lingue, senza internet.</p>
+          </article>
         </div>
 
         <p class="tech-flow-note">Il flusso automatico di AlphaPilot Pro cambia con la tecnologia selezionata: fresatura, taglio, elettroerosione a filo, tornitura o lavorazione della pietra.</p>
+
+        <figure class="shot reveal"><img src="media/guida-alphapilot/assistente.webp" alt="L’assistente: una domanda con le parti della guida che rispondono, e una cosa da fare con la scheda «Ho capito»." width="1920" height="1080" loading="lazy"><figcaption>L’assistente: una domanda con le parti della guida che rispondono, e una cosa da fare con la scheda «Ho capito».</figcaption></figure>
+
 
         <figure class="shot reveal sim">
           <img src="media/shot-simulazione.jpg" alt="Simulazione della lastra lavorata: più scuro è più profondo" width="1400" height="305" loading="lazy">
@@ -402,7 +410,10 @@
               <tr><th>Disegno finito e lavorazioni in automatico</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">nel tuo CAM</td><td class="t-n">—</td><td class="t-y">✓</td></tr>
               <tr><th>CAD/CAM completo, disegno e lavorazioni a mano</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
               <tr><th>Programma per la macchina (post-processor)</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-m">dal tuo CAM</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
-              <tr><th>Nesting, cartella sorvegliata, simulazione</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td></tr>
+              <tr><th>Simulazione 3D</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
+              <tr><th>Nesting sulle lastre</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">a forma vera</td><td class="t-y">✓</td></tr>
+              <tr><th>Cartella sorvegliata e automazioni</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td></tr>
+              <tr><th>Assistente: chiedi come si fa o scrivi cosa fare</th><td class="t-y">✓</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
               <tr><th>Serve un altro software CAM</th><td class="t-n">no</td><td class="t-n">no</td><td class="t-m">sì, uno qualsiasi</td><td class="t-n">no</td><td class="t-n">no</td></tr>
             </tbody>
           </table>
@@ -590,6 +601,7 @@
           </details>
           <details><summary>Posso continuare a usare il mio software CAM?</summary><p>Sì. Con AlphaPilot Start il disegno finito e le lavorazioni vanno nel tuo CAM. Con AlphaPilot Pro e ForgeCAM, se alla prima apertura scegli il software che usi già, oltre al programma per la macchina ricevi il disegno finito e quello con le lavorazioni nel suo formato (ARD o DXF).</p></details>
           <details><summary>In che lingue è?</summary><p>Italiano, inglese, spagnolo, francese e tedesco: schermate, messaggi, schede di lavoro e guida. Si cambia in basso a sinistra.</p></details>
+          <details><summary>C’è un aiuto dentro il programma?</summary><p>Sì. In AlphaPilot Pro, ForgeCAM e Transform la guida all’uso, con le schermate, si apre col tasto F1 proprio nella parte che stai usando. E c’è l’Assistente (tasto F2): gli scrivi una domanda o cosa fare, con parole tue, e risponde con la guida o lo fa dopo il tuo sì. Funziona anche senza internet.</p></details>
         </div>
       </div>
     </section>
@@ -680,6 +692,6 @@
     <a class="primary" href="#contatti">Prova gratis</a>
   </nav>
 
-  <script src="assets/app.js?v=4"></script>
+  <script src="assets/app.js?v=5"></script>
 </body>
 </html>

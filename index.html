@@ -26,7 +26,7 @@
   <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css?v=1">
-  <link rel="stylesheet" href="assets/style.css?v=4">
+  <link rel="stylesheet" href="assets/style.css?v=5">
 
   <script type="application/ld+json">
   {
@@ -203,12 +203,12 @@
             <ul><li>Wi-Fi &amp; mesh</li><li>VLAN</li><li>VPN</li></ul>
             <span class="more">Scopri <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot" data-code="SEC / 03" href="#videosorveglianza" data-reveal>
+          <a class="service-card spot" data-code="SEC / 03" href="vision/" data-vision-link data-reveal>
             <span class="service-icon"><svg class="ico"><use href="#i-cam"/></svg></span>
-            <h3>Videosorveglianza e sicurezza</h3>
-            <p>Telecamere IP, registrazione, controllo accessi e notifiche integrate con la rete e configurate sulle esigenze del luogo.</p>
-            <ul><li>Telecamere IP</li><li>NVR</li><li>Controllo accessi</li></ul>
-            <span class="more">Scopri <svg class="ico"><use href="#arrow"/></svg></span>
+            <h3>Videosorveglianza ed EAC Vision</h3>
+            <p>Il nostro registratore EAC NVR con AI locale: riconosce persone, veicoli e animali, ti avvisa con la foto e registra 24/7. Niente cloud, niente abbonamenti.</p>
+            <ul><li>AI locale</li><li>Notifiche</li><li>EAC NVR</li></ul>
+            <span class="more">Esplora EAC Vision <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
           <a class="service-card spot" data-code="DAT / 04" href="#server-backup" data-reveal>
             <span class="service-icon"><svg class="ico"><use href="#i-server"/></svg></span>
@@ -363,28 +363,29 @@
     <section class="focus-section" id="videosorveglianza">
       <div class="shell focus-grid reverse">
         <div class="focus-copy" data-reveal>
-          <p class="kicker">SEC / 03 · Videosorveglianza e sicurezza</p>
-          <h2>Vedere meglio. <em>Intervenire prima.</em></h2>
-          <p>Integriamo telecamere IP, registrazione, controllo accessi e notifiche in un sistema chiaro da consultare e coerente con la rete dell’edificio.</p>
+          <p class="kicker">SEC / 03 · Videosorveglianza · EAC Vision</p>
+          <h2>Vede. Capisce. <em>Ti avvisa.</em></h2>
+          <p>EAC Vision è la videosorveglianza progettata da EAC: un mini PC dedicato, pronto all'uso, che registra 24 ore su 24 e riconosce persone, veicoli e animali con un'AI che lavora dentro casa tua, senza cloud.</p>
           <div class="focus-list">
-            <div class="focus-item"><span>01</span><div><h3>Telecamere e NVR</h3><p>Inquadrature, registrazione e conservazione dimensionate sul luogo e sulle esigenze di controllo.</p></div></div>
-            <div class="focus-item"><span>02</span><div><h3>Accessi e autorizzazioni</h3><p>Controllo di porte, varchi e aree con profili e notifiche pensati per le persone giuste.</p></div></div>
-            <div class="focus-item"><span>03</span><div><h3>Notifiche integrate</h3><p>Eventi importanti segnalati rapidamente, con accesso remoto e una gestione ordinata degli allarmi.</p></div></div>
+            <div class="focus-item"><span>01</span><div><h3>AI locale</h3><p>Persone, veicoli e animali riconosciuti sul registratore, con meno falsi allarmi.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Notifiche con foto</h3><p>Su telefono, TV e PC: tocchi l'avviso e si apre il live della telecamera.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Pronto all'uso</h3><p>EAC NVR arriva configurato: lo colleghi, aggiungi le telecamere e registra.</p></div></div>
           </div>
+          <a class="button lg magnetic cnc-focus-cta" href="vision/" data-vision-link>Scopri EAC Vision <svg class="ico"><use href="#arrow"/></svg></a>
         </div>
-        <div class="focus-visual panel" role="img" aria-label="Esempio di pannello sicurezza EAC" data-reveal>
-          <div class="panel-bar"><b>EAC / SECURITY CONTROL</b><span class="panel-state">PERIMETRO PROTETTO</span></div>
-          <div class="home-panel">
-            <div class="home-status"><div><small>Stato sicurezza</small><strong>Tutti i punti attivi</strong></div><div class="home-score" style="--to:100">04</div></div>
-            <div class="room-grid">
-              <div class="room"><div class="room-top"><b>Ingresso</b><span class="toggle"></span></div><span class="room-value">Attivo</span><small>Controllo accessi</small></div>
-              <div class="room"><div class="room-top"><b>Area esterna</b><span class="toggle"></span></div><span class="room-value">Online</span><small>Telecamere IP</small></div>
-              <div class="room"><div class="room-top"><b>Registrazione</b><span class="toggle"></span></div><span class="room-value">NVR</span><small>Archivio disponibile</small></div>
-              <div class="room"><div class="room-top"><b>Notifiche</b><span class="toggle"></span></div><span class="room-value">Pronte</span><small>Eventi importanti</small></div>
-            </div>
-            <div class="scene-row"><span class="live-dot">Live</span><span>Eventi</span><span>Accessi</span></div>
-          </div>
-        </div>
+        <a class="focus-visual panel cnc-preview" href="vision/" data-vision-link data-reveal aria-label="Apri EAC Vision">
+          <span class="panel-bar"><b>EAC / VISION NVR</b><span class="panel-state">AI ATTIVA</span></span>
+          <span class="home-panel" style="display:block">
+            <span class="home-status"><span><small>Ultimo rilevamento</small><strong>Persona · Ingresso</strong></span><span class="home-score" style="--to:94">94%</span></span>
+            <span class="room-grid">
+              <span class="room"><span class="room-top"><b>Persone</b><span class="toggle"></span></span><span class="room-value">AI</span><small>Ingresso · Retro</small></span>
+              <span class="room"><span class="room-top"><b>Veicoli</b><span class="toggle"></span></span><span class="room-value">AI</span><small>Cancello</small></span>
+              <span class="room"><span class="room-top"><b>Animali</b><span class="toggle"></span></span><span class="room-value">AI</span><small>Giardino</small></span>
+              <span class="room"><span class="room-top"><b>Registrazione</b><span class="toggle"></span></span><span class="room-value">24/7</span><small>Niente cloud</small></span>
+            </span>
+          </span>
+          <span class="cnc-preview-action">Esplora EAC Vision <svg class="ico"><use href="#arrow"/></svg></span>
+        </a>
       </div>
     </section>
 
@@ -550,7 +551,7 @@
           <div class="field"><label for="azienda">Azienda <span>(facoltativa)</span></label><input id="azienda" name="azienda" type="text" autocomplete="organization" placeholder="Nome azienda" maxlength="160"></div>
           <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nome@azienda.it" maxlength="200" required></div>
           <div class="field"><label for="telefono">Telefono <span>(facoltativo)</span></label><input id="telefono" name="telefono" type="tel" autocomplete="tel" placeholder="Per essere ricontattato" maxlength="60"></div>
-          <div class="field"><label for="tipo">Tipo di progetto</label><select id="tipo" name="tipo" required><option value="" selected disabled>Seleziona un servizio</option><option>Sito web o e-commerce</option><option>Applicazione web o portale</option><option>Automazione aziendale</option><option>Automazione di macchinari</option><option>Domotica o smart building</option><option>Reti e infrastruttura</option><option>Videosorveglianza e sicurezza</option><option>Altro progetto</option></select></div>
+          <div class="field"><label for="tipo">Tipo di progetto</label><select id="tipo" name="tipo" required><option value="" selected disabled>Seleziona un servizio</option><option>Sito web o e-commerce</option><option>Applicazione web o portale</option><option>Automazione aziendale</option><option>Automazione di macchinari</option><option>Domotica o smart building</option><option>Reti e infrastruttura</option><option>Videosorveglianza ed EAC Vision</option><option>Altro progetto</option></select></div>
           <div class="field"><label for="macchina">Tipo di macchina CNC <span>(se pertinente)</span></label><select id="macchina" name="macchina"><option value="" selected>Seleziona la tecnologia</option><option>Pantografo o centro di lavoro</option><option>Taglio laser</option><option>Taglio plasma</option><option>Taglio ad acqua (waterjet)</option><option>Elettroerosione a filo</option><option>Tornio CNC</option><option>Pietra e marmo</option><option>Altro macchinario</option></select></div>
           <div class="field"><label for="modello">Marca, modello e controllo <span>(se pertinente)</span></label><input id="modello" name="modello" type="text" placeholder="Es. marca, modello, controllo" maxlength="160"></div>
           <div class="field"><label for="budget">Budget indicativo</label><select id="budget" name="budget" required><option value="" selected disabled>Seleziona una fascia</option><option>Da definire</option><option>Fino a 2.500 €</option><option>Da 2.500 € a 5.000 €</option><option>Da 5.000 € a 10.000 €</option><option>Oltre 10.000 €</option></select></div>
@@ -579,6 +580,7 @@
         <nav class="footer-col" aria-label="Link utili">
           <b>Sito</b>
           <a href="#servizi">Servizi</a>
+          <a href="vision/">EAC Vision</a>
           <a href="#metodo">Come lavoriamo</a>
           <a href="#chi-siamo">Chi siamo</a>
           <a href="#contatti">Contatti</a>
@@ -615,6 +617,6 @@
     </div>
   </div>
 
-  <script src="assets/app.js?v=4"></script>
+  <script src="assets/app.js?v=5"></script>
 </body>
 </html>

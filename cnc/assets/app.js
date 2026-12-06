@@ -68,7 +68,7 @@
     'Frese: D20 · D16 · D12 · D10 riprese R5 · D6',
     '436 percorsi creati, nessuna fresa oltre il suo "Arriva"',
     'Simulazione della lastra: nessuna sgorbiatura',
-    '<i class="ok">✓</i> Scritto Part3_08.xxl per SCM Maestro + scheda di lavoro'
+    '<i class="ok">✓</i> Scritto Part3_08.xxl per la macchina SCM + scheda di lavoro'
   ];
   if (log && !calma) {
     var i = 1;
