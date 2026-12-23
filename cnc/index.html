@@ -5,17 +5,17 @@
   <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('eac-cnc-arriving')==='1'){sessionStorage.removeItem('eac-cnc-arriving');document.documentElement.classList.add('cnc-arriving')}}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050b14">
-  <title>Software CNC EAC | AlphaPilot, ForgeCAM, Render, Transform</title>
-  <meta name="description" content="EAC AlphaPilot Pro e ForgeCAM per pantografi e centri di lavoro, laser, plasma, waterjet, elettroerosione a filo, torni CNC e macchine per pietra e marmo. Scegli la macchina e prepara disegno, lavorazioni e programma con il suo post-processor.">
+  <title>AlphaPilot Enterprise, Pro e Start | Software CNC EAC Technologies</title>
+  <meta name="description" content="AlphaPilot Enterprise gestisce tutta l’officina: preventivi, CAD/CAM, piano, macchine, operatori, magazzino, qualità e costi. AlphaPilot Pro e Start preparano disegni e programmi CNC per pantografi, laser, plasma, waterjet, filo, torni e macchine per marmo.">
   <link rel="canonical" href="https://eactechnologies.it/cnc/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EAC Technologies">
   <meta property="og:locale" content="it_IT">
   <meta property="og:url" content="https://eactechnologies.it/cnc/">
-  <meta property="og:title" content="Software CNC EAC | Dal file del cliente al programma per la macchina">
-  <meta property="og:description" content="EAC AlphaPilot Pro, Start, ForgeCAM, Render e Transform: disegni, lavorazioni e programmi CNC in automatico.">
-  <meta property="og:image" content="https://eactechnologies.it/cnc/media/og-alphapilot.png">
+  <meta property="og:title" content="AlphaPilot Enterprise | Tutta l’officina in un programma">
+  <meta property="og:description" content="Dal disegno alla spedizione: preventivi, CAD/CAM, piano, macchine, operatori, magazzino e costi. Con AlphaPilot Pro e Start.">
+  <meta property="og:image" content="https://eactechnologies.it/cnc/media/og-enterprise.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
@@ -25,24 +25,23 @@
   <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css?v=1">
-  <link rel="stylesheet" href="assets/style.css?v=5">
+  <link rel="stylesheet" href="assets/style.css?v=6">
+  <link rel="stylesheet" href="assets/enterprise.css?v=1">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "Organization", "@id": "https://eactechnologies.it/#organization", "name": "EAC Technologies", "alternateName": "Electronic Ascione Company", "url": "https://eactechnologies.it/", "logo": "https://eactechnologies.it/media/eac-mark.png", "email": "info@eactechnologies.it", "telephone": "+39 339 174 9658" },
-      { "@type": "SoftwareApplication", "name": "EAC AlphaPilot Pro", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11", "publisher": { "@id": "https://eactechnologies.it/#organization" }, "offers": { "@type": "Offer", "price": "11990", "priceCurrency": "EUR" } },
-      { "@type": "SoftwareApplication", "name": "EAC AlphaPilot Start", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11", "publisher": { "@id": "https://eactechnologies.it/#organization" }, "offers": { "@type": "Offer", "price": "5490", "priceCurrency": "EUR" } },
-      { "@type": "SoftwareApplication", "name": "EAC ForgeCAM", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11", "publisher": { "@id": "https://eactechnologies.it/#organization" }, "offers": { "@type": "Offer", "price": "6990", "priceCurrency": "EUR" } },
-      { "@type": "SoftwareApplication", "name": "EAC Render", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11", "publisher": { "@id": "https://eactechnologies.it/#organization" }, "offers": { "@type": "Offer", "price": "1490", "priceCurrency": "EUR" } },
-      { "@type": "SoftwareApplication", "name": "EAC Transform", "applicationCategory": "DesignApplication", "operatingSystem": "Windows 10, Windows 11", "publisher": { "@id": "https://eactechnologies.it/#organization" }, "offers": { "@type": "Offer", "price": "990", "priceCurrency": "EUR" } }
+      { "@type": "SoftwareApplication", "name": "AlphaPilot Enterprise", "description": "Sistema di gestione della produzione con CAD/CAM, per officine fino a 10 macchine", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "publisher": { "@id": "https://eactechnologies.it/#organization" }, "offers": { "@type": "Offer", "price": "69000", "priceCurrency": "EUR" } },
+      { "@type": "SoftwareApplication", "name": "AlphaPilot Pro", "description": "Dal file del cliente al programma per la macchina CNC", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "publisher": { "@id": "https://eactechnologies.it/#organization" }, "offers": { "@type": "Offer", "price": "18900", "priceCurrency": "EUR" } },
+      { "@type": "SoftwareApplication", "name": "AlphaPilot Start", "description": "Disegno finito e lavorazioni dentro il CAM che usi", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows 10, Windows 11", "publisher": { "@id": "https://eactechnologies.it/#organization" }, "offers": { "@type": "Offer", "price": "7900", "priceCurrency": "EUR" } }
     ]
   }
   </script>
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
     <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></symbol>
     <symbol id="i-up" viewBox="0 0 16 16"><path d="M8 13V3M4 7l4-4 4 4"/></symbol>
     <symbol id="i-check" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></symbol>
@@ -60,6 +59,14 @@
     <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></symbol>
     <symbol id="i-sim" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 15l3-4 3 3 4-6"/></symbol>
     <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5"/><path d="M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L14.5 21 11 13 3 9.5z"/><path d="M21 3L11 13"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></symbol>
+    <symbol id="i-pc" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M8 9v6M12 9v6M16 9v6"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+    <symbol id="i-nas" viewBox="0 0 24 24"><path d="M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.600 3-8 3-8-1.300-8-3zM4 7v10c0 1.700 3.600 3 8 3s8-1.300 8-3V7M4 12c0 1.700 3.600 3 8 3s8-1.300 8-3"/></symbol>
+    <symbol id="i-stella" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+    <symbol id="i-chiudi" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
   </svg>
 
   <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -72,14 +79,13 @@
         <span><strong>EAC CNC</strong><small>Software EAC Technologies</small></span>
       </a>
       <nav class="links" id="links" aria-label="Sezioni">
-        <a href="#prodotti">Prodotti</a>
-        <a href="#pro">AlphaPilot Pro</a>
-        <a href="#tecnologie">Tecnologie</a>
+        <a href="#enterprise">Enterprise</a>
+        <a href="#pro">Pro</a>
+        <a href="#start">Start</a>
         <a href="#video">Video</a>
         <a href="#prezzi">Prezzi</a>
-        <a href="#caso-reale">Caso reale</a>
         <a href="#faq">Domande</a>
-        <a class="btn btn-sm" href="#contatti">Richiedi una demo</a>
+        <a class="btn btn-sm" href="#contatti" data-tipo="AlphaPilot Enterprise">Richiedi una demo</a>
       </nav>
       <nav class="lang-switch" aria-label="Lingua"><a href="index.html" lang="it" aria-current="page">IT</a><a href="../en/cnc/" lang="en">EN</a><a href="../es/cnc/" lang="es">ES</a></nav>
       <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
@@ -87,238 +93,43 @@
   </header>
 
   <main id="contenuto">
-    <!-- HERO -->
-    <section class="hero" id="inizio">
+    <!-- APERTURA -->
+    <section class="hero hero-ent" id="inizio">
       <div class="grid-bg" aria-hidden="true"></div>
       <div class="shell hero-in">
         <div class="hero-copy">
           <a class="site-back" href="../"><svg class="ico"><use href="#i-arrow"/></svg> Torna a EAC Technologies</a>
-          <p class="kicker"><span class="dot"></span>Software CNC · EAC Technologies</p>
-          <h1><span class="hero-title-line"><span style="--d:0s">Dal disegno al programma per </span></span><span class="hero-title-line"><span style="--d:.14s"><em>pantografi, laser, plasma, waterjet, elettroerosione a filo, torni e macchine per pietra e marmo.</em></span></span></h1>
-          <p class="lead">All’avvio scegli il tuo macchinario. AlphaPilot Pro carica le lavorazioni, i parametri, il postprocessor e il manuale adatti alla macchina selezionata. E se non sai come si fa, chiedilo all’Assistente.</p>
+          <p class="kicker"><span class="dot"></span>AlphaPilot Enterprise</p>
+          <h1><span class="hero-title-line"><span style="--d:0s">Dal disegno alla spedizione, </span></span><span class="hero-title-line"><span style="--d:.14s"><em>tutta l’officina in un programma.</em></span></span></h1>
+          <p class="lead">Preventivi, CAD/CAM, piano, macchine, operatori, magazzino, qualità e costi. Ufficio e reparto lavorano sugli stessi dati, sul server della tua azienda.</p>
           <div class="cta-row">
             <a class="btn" href="#video"><svg class="ico fill"><use href="#i-play"/></svg> Guarda il video</a>
-            <a class="btn btn-ghost" href="#prezzi">Prodotti e prezzi</a>
+            <a class="btn btn-ghost" href="#enterprise">Scopri Enterprise</a>
           </div>
-          <ul class="hero-icons" aria-label="I software EAC">
-            <li><img src="media/ico-pro-128.png" alt="" width="64" height="64"><span>AlphaPilot Pro</span></li>
-            <li><img src="media/ico-start-128.png" alt="" width="64" height="64"><span>AlphaPilot Start</span></li>
-            <li><img src="media/ico-forgecam-128.png" alt="" width="64" height="64"><span>ForgeCAM</span></li>
-            <li><img src="media/ico-render-128.png" alt="" width="64" height="64"><span>Render</span></li>
-            <li><img src="media/ico-transform-128.png" alt="" width="64" height="64"><span>Transform</span></li>
+          <ul class="tre" aria-label="I tre prodotti">
+            <li><a href="#enterprise"><img src="media/ico-enterprise.svg" alt="" width="40" height="44"><span><b>Enterprise</b>tutta l’azienda</span></a></li>
+            <li><a href="#pro"><img src="media/ico-pro-128.png" alt="" width="44" height="44"><span><b>Pro</b>CAD/CAM completo</span></a></li>
+            <li><a href="#start"><img src="media/ico-start-128.png" alt="" width="44" height="44"><span><b>Start</b>dentro il tuo CAM</span></a></li>
           </ul>
         </div>
 
-        <div class="hero-vis" aria-label="Esempio: i file del pezzo entrano in AlphaPilot Pro ed escono disegno lavorato, programma per la macchina e scheda di lavoro">
-          <div class="win">
-            <div class="win-bar"><i></i><i></i><i></i><span>AlphaPilot Pro · Prepara il disegno</span></div>
-            <div class="flow">
-              <div class="flow-in">
-                <span class="chip c-step">STEP</span>
-                <span class="chip c-ard">ARD / DXF</span>
-                <span class="chip c-pdf">PDF</span>
-              </div>
-              <svg class="flow-lines" viewBox="0 0 120 180" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 30 C60 30 60 90 120 90"/><path d="M0 90 H120"/><path d="M0 150 C60 150 60 90 120 90"/>
-                <path class="pulse" d="M0 30 C60 30 60 90 120 90"/><path class="pulse p2" d="M0 90 H120"/><path class="pulse p3" d="M0 150 C60 150 60 90 120 90"/>
-              </svg>
-              <div class="core"><img src="media/ico-pro-128.png" alt="" width="52" height="52"><b>AlphaPilot Pro</b><span class="spin" aria-hidden="true"></span></div>
-              <svg class="flow-lines" viewBox="0 0 120 180" preserveAspectRatio="none" aria-hidden="true">
-                <path d="M0 90 C60 90 60 30 120 30"/><path d="M0 90 H120"/><path d="M0 90 C60 90 60 150 120 150"/>
-                <path class="pulse p4" d="M0 90 C60 90 60 30 120 30"/><path class="pulse p5" d="M0 90 H120"/><path class="pulse p6" d="M0 90 C60 90 60 150 120 150"/>
-              </svg>
-              <div class="flow-out">
-                <span class="file">Part3.xxl</span>
-                <span class="file">_LAVORATO.ard</span>
-                <span class="file">_SCHEDA.txt</span>
-              </div>
+        <div class="isola" data-isola aria-label="Isola cucina in 3D, di 143 pezzi. Si può girare e aprire.">
+          <img class="isola-foto" src="media/enterprise/isola.webp" alt="Isola cucina in rovere, marmo e acciaio: è l’esempio usato in questa pagina" width="1500" height="1000" fetchpriority="high">
+          <div class="isola-sopra">
+            <p class="isola-pezzo" hidden></p>
+            <div class="isola-barra">
+              <label for="apri1">Chiusa</label><input id="apri1" type="range" min="0" max="100" value="0" data-apri disabled aria-label="Apri l’isola nei suoi pezzi"><span>Aperta</span>
             </div>
-            <div class="log" id="log" aria-live="off">
-              <p><span>›</span> Lettura STEP… pezzo 2725 × 447 × 40 mm</p>
-            </div>
+            <p class="isola-nota">Trascina per girarla. Tocca un pezzo per sapere cos’è.</p>
           </div>
         </div>
       </div>
 
       <div class="shell stats">
-        <div><b>~1 min</b><span>per un pezzo grande, dal file al disegno finito</span></div>
-        <div><b>50+</b><span>post-processor pronti: SCM, Homag, Biesse, OSAI, NUM, Fanuc, Siemens, Heidenhain, laser, plasma, waterjet, filo e torni…</span></div>
-        <div><b>263</b><span>lavorazioni rifatte senza altri programmi: nessuna sgorbiatura</span></div>
-        <div><b>0</b><span>avvii della macchina: la prima prova la decidi tu</span></div>
-      </div>
-    </section>
-
-    <!-- I PROGRAMMI -->
-    <section class="sec sec-alt" id="prodotti">
-      <div class="shell">
-        <div class="head">
-          <p class="kicker">I programmi</p>
-          <h2>Quattro programmi. <em>Un unico flusso.</em></h2>
-          <p class="sub">Disegno, CAM e 3D che parlano tra loro. Si comprano da soli o insieme, nei pacchetti AlphaPilot Start e AlphaPilot Pro.</p>
-        </div>
-
-        <article class="prod reveal">
-          <div class="prod-copy">
-            <div class="prod-name"><img src="media/ico-alphapilot-128.png" alt="" width="64" height="64"><div><h3>EAC AlphaPilot</h3><p>Tutto in automatico</p></div></div>
-            <p>Legge i file del pezzo e fa da solo il disegno finito con le regole di chi lavora al pantografo: tasche chiuse per ogni profondità, fori e asole, retro, fori sui fianchi e smussi. Poi sceglie le frese, calcola i percorsi e li controlla.</p>
-            <ul class="ticks">
-              <li><svg class="ico"><use href="#i-check"/></svg>Da STEP, ARD, DXF o anche solo dal PDF quotato</li>
-              <li><svg class="ico"><use href="#i-check"/></svg>Quello che non è sicuro non lo indovina: te lo chiede</li>
-              <li><svg class="ico"><use href="#i-check"/></svg>Anteprima e rapporto prima di creare il disegno</li>
-            </ul>
-          </div>
-          <figure class="shot"><img src="media/part3-finito.png" alt="Disegno finito di un pezzo: tasche su quattro profondità, fori passanti e frecce dei fori laterali" width="1395" height="404" loading="lazy"><figcaption>Disegno finito preparato da AlphaPilot</figcaption></figure>
-        </article>
-
-        <article class="prod rev reveal">
-          <div class="prod-copy">
-            <div class="prod-name"><img src="media/ico-forgecam-128.png" alt="" width="64" height="64"><div><h3>EAC ForgeCAM</h3><p>CAD/CAM completo, non serve nessun altro programma</p></div></div>
-            <p>Per vedere un disegno, ritoccarlo o farlo da zero e lavorarlo, con i menu e i comandi che conosci: layer, geometria veloce, spline, testi incisi anche a V, lavorazioni a mano, modelli 3D, morsetti e ventose, fori sui fianchi a 5 assi. Le operazioni di disegno e CAM per ciascuna tecnologia sono riepilogate nella sezione dedicata.</p>
-            <ul class="ticks">
-              <li><svg class="ico"><use href="#i-check"/></svg>Apre ARD, DXF, DWG, SVG e HPGL</li>
-              <li><svg class="ico"><use href="#i-check"/></svg>Rilegge i programmi CNC (ISO, Heidenhain, .xxl, .mpr, .cix) e li simula</li>
-              <li><svg class="ico"><use href="#i-check"/></svg>Macro, modelli di partenza, stampa del disegno</li>
-            </ul>
-          </div>
-          <figure class="shot"><img src="media/shot-forgecam-cam.jpg" alt="Percorsi utensile calcolati: svuotature delle tasche, contorni e fori" width="1400" height="483" loading="lazy"><figcaption>Percorsi della fresa: tasche, contorni, fori</figcaption></figure>
-        </article>
-
-        <article class="prod reveal">
-          <div class="prod-copy">
-            <div class="prod-name"><img src="media/ico-render-128.png" alt="" width="64" height="64"><div><h3>EAC Render</h3><p>Disegno 2D e vista 3D, anche i DWG</p></div></div>
-            <p>Un CAD 2D con i comandi del disegno tecnico, con il pezzo in 3D: lo giri, lo sezioni, controlli geometrie e lavorazioni prima di andare in macchina. Apre i DWG e gli STEP dei clienti senza altri programmi.</p>
-            <ul class="ticks">
-              <li><svg class="ico"><use href="#i-check"/></svg>DWG dalla versione R13 alla 2018</li>
-              <li><svg class="ico"><use href="#i-check"/></svg>Sezioni, misure, viste fronte, lato e isometrica</li>
-              <li><svg class="ico"><use href="#i-check"/></svg>Esporta STL, OBJ, STEP e immagini</li>
-            </ul>
-          </div>
-          <figure class="shot"><img src="media/shot-render-3d.jpg" alt="Il pezzo in 3D visto in prospettiva" width="1400" height="476" loading="lazy"><figcaption>Il pezzo in 3D, 2725 × 447 × 40 mm</figcaption></figure>
-        </article>
-
-        <article class="prod rev reveal">
-          <div class="prod-copy">
-            <div class="prod-name"><img src="media/ico-transform-128.png" alt="" width="64" height="64"><div><h3>EAC Transform</h3><p>Da un formato a qualsiasi altro</p></div></div>
-            <p>Il convertitore: disegni (PDF, SCDOC, DXF, ARD, SVG, HPGL) in disegni puliti pronti da lavorare o nei file del software delle macchine (SCM .xcs e .pgmx, Homag e Weeke .mpr, Biesse .cix), modelli 3D da un formato all'altro (STEP, IGES, BREP, STL, OBJ), immagini in rilievi 3D da fresare e programmi CNC riscritti per un'altra macchina. Anche cartelle intere, con l'anteprima di ogni file. L'originale non viene mai toccato.</p>
-            <ul class="ticks">
-              <li><svg class="ico"><use href="#i-check"/></svg>PDF del CAD → disegno con le misure vere</li>
-              <li><svg class="ico"><use href="#i-check"/></svg>Legge gli ARD senza altri programmi installati</li>
-              <li><svg class="ico"><use href="#i-check"/></svg>Programmi CNC riscritti per un'altra macchina</li>
-            </ul>
-          </div>
-          <figure class="shot"><img src="media/shot-disegno.jpg" alt="Disegno del pezzo pronto, con i layer colorati" width="560" height="410" loading="lazy"><figcaption>Dal file del cliente al disegno pronto</figcaption></figure>
-        </article>
-      </div>
-    </section>
-
-    <!-- ALPHAPILOT PRO -->
-    <section class="sec" id="pro">
-      <div class="shell">
-        <div class="head">
-          <p class="kicker">AlphaPilot Pro</p>
-          <h2>Tutti e quattro i programmi. <em>Nessun altro software.</em></h2>
-          <p class="sub">AlphaPilot Pro fa tutto da solo: dal pezzo al programma per la tua macchina, un pezzo alla volta o in nesting sulle lastre. Questa è la sua finestra.</p>
-        </div>
-        <figure class="shot big reveal">
-          <img src="media/shot-alphapilot-pro.jpg" alt="Finestra di AlphaPilot Pro: barra a sinistra con EAC AlphaPilot, Transform, ForgeCAM e Render; in mezzo la scelta dei file STEP, ARD/DXF e PDF e le schede Macchina, Frese, Impostazioni, Post-processor, Nesting e Automazioni" width="1600" height="841" loading="lazy">
-          <figcaption>AlphaPilot Pro: la pagina da cui parte ogni pezzo</figcaption>
-        </figure>
-
-        <div class="cards pro-cards">
-          <article class="card reveal">
-            <svg class="ico big"><use href="#i-machine"/></svg>
-            <h3>Le macchine che hai</h3>
-            <p>Pantografi e centri di lavoro, pietra e marmo, taglio laser, plasma e ad acqua, elettroerosione a filo e torni CNC. Alla prima apertura scegli il tipo e la tua macchina: lavorazioni, post-processor, simulazione e guida si adattano.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="ico big"><use href="#i-code"/></svg>
-            <h3>Post-processor senza programmare</h3>
-            <p>Più di 50 post pronti, anche a 5 assi. Li cambi riga per riga con l'anteprima del programma accanto, li provi in aria col collaudo guidato, oppure ci allineiamo a un programma fatto sulla tua macchina.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="ico big"><use href="#i-grid"/></svg>
-            <h3>Nesting sulle lastre</h3>
-            <p>Più pezzi sulla lastra, ognuno quante volte serve: un programma per lastra, fresa per fresa, con i contorni alla fine dai pezzi più piccoli.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="ico big"><use href="#i-folder"/></svg>
-            <h3>Cartella sorvegliata</h3>
-            <p>Metti un disegno nella cartella e diventa da solo disegno finito, programma, disegno lavorato e scheda. Le regole per i layer leggono i disegni dei clienti e quelli fatti col software delle macchine SCM.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="ico big"><use href="#i-side"/></svg>
-            <h3>Fori sui fianchi e 5 assi</h3>
-            <p>I fori sui fianchi presi dallo STEP li fa la macchina: col gruppo a forare o con la testa a 5 assi (piano inclinato Fanuc, Siemens, Heidenhain).</p>
-          </article>
-          <article class="card reveal">
-            <svg class="ico big"><use href="#i-cube"/></svg>
-            <h3>Superfici 3D</h3>
-            <p>Rampe, conche e cupole dagli STEP: sgrossatura a livelli e finitura con la fresa a sfera, senza entrare nelle pareti.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="ico big"><use href="#i-sim"/></svg>
-            <h3>Simulazione 3D</h3>
-            <p>Ogni mossa vera simulata in 3D, per tutte le macchine: i fianchi, i bordi e il 4° asse nella fresatura, gli smussi a 5 assi e i pezzi staccati nel taglio, il filo conico, il tornio con la punta dell’inserto, i filetti, gli urti e la vista in sezione. Il pezzo simulato si misura al millesimo, e un clic su un foro ti dà il diametro.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="ico big"><use href="#i-doc"/></svg>
-            <h3>Scheda di lavoro</h3>
-            <p>Lastra, zero, frese da montare, lavorazioni, tempi e avvisi, anche in PDF, con il preventivo. In più il disegno finito e quello lavorato in ARD o DXF, per il software CAM che usi.</p>
-          </article>
-          <article class="card reveal">
-            <svg class="ico big"><use href="#i-chat"/></svg>
-            <h3>Assistente</h3>
-            <p>Chiedi come si fa o scrivi cosa fare, con parole tue: in basso a sinistra o col tasto F2. Alle domande risponde con le parti giuste della guida; le cose da fare, come i programmi di tutti i disegni di una cartella, le prepara e le fa solo col tuo sì. In tutte e cinque le lingue, senza internet.</p>
-          </article>
-        </div>
-
-        <p class="tech-flow-note">Il flusso automatico di AlphaPilot Pro cambia con la tecnologia selezionata: fresatura, taglio, elettroerosione a filo, tornitura o lavorazione della pietra.</p>
-
-        <figure class="shot reveal"><img src="media/guida-alphapilot/assistente.webp" alt="L’assistente: una domanda con le parti della guida che rispondono, e una cosa da fare con la scheda «Ho capito»." width="1920" height="1080" loading="lazy"><figcaption>L’assistente: una domanda con le parti della guida che rispondono, e una cosa da fare con la scheda «Ho capito».</figcaption></figure>
-
-
-        <figure class="shot reveal sim">
-          <img src="media/shot-simulazione.jpg" alt="Simulazione della lastra lavorata: più scuro è più profondo" width="1400" height="305" loading="lazy">
-          <figcaption>Simulazione della lastra lavorata fatta da AlphaPilot Pro (più scuro = più profondo)</figcaption>
-        </figure>
-      </div>
-    </section>
-    <section class="sec sec-alt" id="tecnologie">
-      <div class="shell">
-        <div class="head">
-          <p class="kicker">Le macchine che hai</p>
-          <h2>Funziona con la tua <em>tecnologia di lavorazione.</em></h2>
-          <p class="sub">EAC CNC supporta pantografi e centri di lavoro, taglio laser, plasma e ad acqua, elettroerosione a filo, torni CNC e macchine per pietra e marmo. Selezioni la tua macchina all’inizio: il software presenta le lavorazioni compatibili e genera il programma tramite il postprocessor configurato per il suo controllo. Puoi salvare più macchine e scegliere quale usare per ogni lavoro.</p>
-          <p class="tech-caution">Per ogni macchina c'è il suo post-processor: in installazione lo adattiamo al tuo controllo e facciamo con te la prima prova in aria.</p>
-        </div>
-        <div class="tech-grid">
-          <a class="tech-card" href="tecnologie/pantografi.html"><span>01</span><h3>Pantografi e centri di lavoro</h3><p>Tasche, contorni, fori anche coi cicli, incisioni a V, 3D, 4° asse e fianchi a 5 assi.</p><b>Vedi la scheda →</b></a>
-          <a class="tech-card" href="tecnologie/laser.html"><span>02</span><h3>Taglio laser</h3><p>Fibra, CO2 e diodo: attacchi, micro-giunzioni, solco, marcatura e tabella di taglio, anche a 5 assi.</p><b>Vedi la scheda →</b></a>
-          <a class="tech-card" href="tecnologie/plasma.html"><span>03</span><h3>Taglio plasma</h3><p>Perforazione e altezza della torcia, anelli e partenza sugli spigoli, cianfrini e ossitaglio.</p><b>Vedi la scheda →</b></a>
-          <a class="tech-card" href="tecnologie/acqua.html"><span>04</span><h3>Taglio ad acqua (waterjet)</h3><p>Con l'abrasivo o ad acqua pura: qualità del bordo da Q1 a Q5, spigoli rallentati, perforazione a bassa pressione, 5 assi.</p><b>Vedi la scheda →</b></a>
-          <a class="tech-card" href="tecnologie/filo.html"><span>05</span><h3>Elettroerosione a filo</h3><p>Matrici e punzoni, passate di finitura, conicità e 4 assi con profili diversi sopra e sotto.</p><b>Vedi la scheda →</b></a>
-          <a class="tech-card" href="tecnologie/torni.html"><span>06</span><h3>Torni CNC</h3><p>Sfacciatura, sgrossatura e finitura anche interne, gole e filetti in automatico, foratura e troncatura.</p><b>Vedi la scheda →</b></a>
-          <a class="tech-card" href="tecnologie/pietra-marmo.html"><span>07</span><h3>Pietra e marmo</h3><p>Taglio col disco anche inclinato, fresatura, lucidatura dei bordi, gocciolatoio; centri di lavoro, frese a ponte e waterjet.</p><b>Vedi la scheda →</b></a>
-        </div>
-        <div class="head tech-price-head">
-          <p class="kicker">EAC ForgeCAM</p>
-          <h3>Disegno e CAM per ogni tecnologia</h3>
-          <p class="sub">Tutte queste lavorazioni sono in AlphaPilot Pro e in EAC ForgeCAM, con la simulazione 3D.</p>
-        </div>
-        <div class="table-wrap cmp reveal">
-          <table>
-            <thead><tr><th>Tecnologia</th><th>Operazioni di disegno e CAM</th></tr></thead>
-            <tbody>
-              <tr><th>Pantografi e centri di lavoro</th><td>Disegno 2D e 3D, tasche, contorni, fori anche coi cicli, incisioni a V, nesting, 4° asse e fianchi a 5 assi.</td></tr>
-              <tr><th>Taglio laser</th><td>Taglio delle forme chiuse, marcatura, attacchi, micro-giunzioni, solco, smusso a 5 assi e tabella di taglio.</td></tr>
-              <tr><th>Taglio plasma</th><td>Taglio, marcatura, perforazione e altezza della torcia, anelli e partenza sugli spigoli, cianfrini e ossitaglio.</td></tr>
-              <tr><th>Taglio ad acqua (waterjet)</th><td>Taglio e marcatura, qualità del bordo da Q1 a Q5, rallentamento negli spigoli, perforazione ferma, in movimento o a bassa pressione, acqua pura, 5 assi.</td></tr>
-              <tr><th>Elettroerosione a filo</th><td>Matrici e punzoni, passate e sovrametalli, conicità, 4 assi (U V), foro di partenza.</td></tr>
-              <tr><th>Torni CNC</th><td>Sfacciatura, sgrossatura e finitura esterne e interne, gole e filetti in automatico, foratura e troncatura.</td></tr>
-              <tr><th>Pietra e marmo</th><td>Taglio con il disco, fresatura, lucidatura dei bordi, gocciolatoio e lavorazioni 3D.</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <div><b>3</b><span>prodotti, dal singolo ufficio tecnico all’azienda intera</span></div>
+        <div><b>7</b><span>tecnologie: pantografi, laser, plasma, waterjet, filo, torni, pietra e marmo</span></div>
+        <div><b>50+</b><span>post-processor pronti: SCM, Homag, Biesse, OSAI, NUM, Fanuc, Siemens, Heidenhain e altri</span></div>
+        <div><b>100%</b><span>in azienda: disegni e dati restano sui tuoi computer e sul tuo server</span></div>
       </div>
     </section>
 
@@ -327,13 +138,330 @@
       <div class="shell">
         <div class="head center-head">
           <p class="kicker">Video</p>
-          <h2>AlphaPilot Pro <em>in 40 secondi.</em></h2>
+          <h2>Enterprise <em>in cento secondi.</em></h2>
+          <p class="sub">Un prodotto intero, dal disegno alla spedizione. L’officina, i clienti e i numeri del video sono inventati.</p>
         </div>
         <div class="video reveal">
-          <video controls playsinline preload="none" poster="media/video-poster.jpg" width="1280" height="720">
-            <source src="media/alphapilot-pro.mp4" type="video/mp4">
-            Il tuo browser non riproduce il video: <a href="media/alphapilot-pro.mp4">scaricalo qui</a>.
+          <video controls playsinline preload="none" poster="media/video-enterprise.jpg" width="1920" height="1080">
+            <source src="media/alphapilot-enterprise-720.mp4" type="video/mp4" media="(max-width: 900px)">
+            <source src="media/alphapilot-enterprise.mp4" type="video/mp4">
+            Il tuo browser non riproduce il video: <a href="media/alphapilot-enterprise.mp4">scaricalo qui</a>.
           </video>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENTERPRISE -->
+    <section class="sec" id="enterprise">
+      <div class="shell">
+        <div class="head">
+          <div class="prod-name"><img src="media/ico-enterprise.svg" alt="" width="64" height="70"><p>AlphaPilot Enterprise</p></div>
+          <h2>Ogni reparto fa il suo lavoro. <em>Enterprise tiene insieme tutto.</em></h2>
+          <p class="sub">Oggi in molte officine il preventivo sta in un foglio di calcolo, il piano sulla lavagna, i programmi su una chiavetta e le ore su un foglio di carta. Enterprise mette tutto in un posto solo, e quello che succede in reparto si vede subito in ufficio.</p>
+        </div>
+        <div class="vive reveal"><figure class="shot"><video class="clip" muted loop playsinline preload="none" poster="media/enterprise/officina-3d-p.webp" width="936" height="512" data-src="media/enterprise/officina-3d.mp4" aria-label="Officina in 3D con le macchine al lavoro"></video><figcaption>L’officina in 3D: ogni macchina, chi ci lavora e su quale commessa. Officina d’esempio con 31 macchine.</figcaption></figure></div>
+        <div class="cards tre-col">
+          <article class="card reveal"><svg class="ico big"><use href="#i-pc"/></svg><h3>Per chi decide</h3><p>Sai cosa è in ritardo, quali macchine sono ferme e quanto rende ogni commessa, senza chiedere in giro.</p></article>
+          <article class="card reveal"><svg class="ico big"><use href="#i-doc"/></svg><h3>Per l’ufficio tecnico</h3><p>Il preventivo parte dal disegno. Il programma nasce dentro la commessa, con la revisione giusta.</p></article>
+          <article class="card reveal"><svg class="ico big"><use href="#i-scan"/></svg><h3>Per chi sta in macchina</h3><p>Legge un codice e trova disegno, programma e frese. Niente fogli da compilare a fine turno.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- L'ISOLA, FASE PER FASE -->
+    <section class="sec sec-alt" id="esempio">
+      <div class="shell">
+        <div class="head">
+          <p class="kicker">Un esempio in 3D</p>
+          <h2>Un prodotto, 143 pezzi, <em>sette lavori diversi.</em></h2>
+          <p class="sub">Questa isola cucina l’abbiamo inventata noi. Pesa 471 kg e ha 33 tipi di pezzi in acciaio, rovere, marmo e ottone. Tocca un passo per vedere l’isola a quel punto del lavoro, con i pezzi nuovi in evidenza.</p>
+        </div>
+        <div class="fabbrica reveal">
+          <div class="isola grande" data-isola data-passi>
+            <img class="isola-foto" src="media/enterprise/isola.webp" alt="Isola cucina d’esempio" width="1500" height="1000" loading="lazy">
+            <div class="isola-sopra">
+              <p class="isola-pezzo" hidden></p>
+              <div class="isola-barra">
+                <label for="apri2">Chiusa</label><input id="apri2" type="range" min="0" max="100" value="0" data-apri disabled aria-label="Apri l’isola nei suoi pezzi"><span>Aperta</span>
+                <button type="button" data-costruisci disabled><svg class="ico fill"><use href="#i-play"/></svg>Costruiscila</button>
+              </div>
+            </div>
+          </div>
+          <div class="fabbrica-t">
+            <div class="isola-passi" id="isola-passi" role="group" aria-label="Passi di lavorazione"></div>
+            <div class="isola-info" id="isola-info" aria-live="polite"></div>
+          </div>
+        </div>
+        <p class="note center">In Enterprise ogni passo ha la sua macchina, la sua squadra, il materiale da prelevare e il controllo da fare.</p>
+      </div>
+    </section>
+
+    <!-- UN LAVORO DALL'INIZIO ALLA FINE -->
+    <section class="sec" id="flusso">
+      <div class="shell">
+        <div class="head">
+          <p class="kicker">Come funziona</p>
+          <h2>Segui un lavoro <em>dal disegno al margine.</em></h2>
+          <p class="sub">Sono schermate vere del programma, con un’azienda e dei clienti inventati. Tocca un’immagine per ingrandirla.</p>
+        </div>
+        <ol class="passi">
+          <li class="passo reveal">
+            <div class="passo-t"><span class="passo-n">01</span><p class="passo-k">Preventivo</p><h3>Arriva un disegno, esce un prezzo</h3><p>Trascini lo STEP, il DXF o il DWG del cliente. Enterprise misura il pezzo, sceglie le frese, calcola il tempo di macchina e fa il prezzo per ogni quantità.</p><p class="passo-es">Nell’esempio il coperchio costa 46,96 € se ne fai uno e 16,54 € a pezzo se ne fai 40.</p></div>
+            <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Preventivo del coperchio: tempo per pezzo, frese e prezzo per 1, 10, 40 e 50 pezzi"><img src="media/enterprise/f1-preventivo.webp" alt="Preventivo del coperchio: tempo per pezzo, frese e prezzo per 1, 10, 40 e 50 pezzi" width="1400" height="875" loading="lazy"></button></figure>
+          </li>
+          <li class="passo reveal">
+            <div class="passo-t"><span class="passo-n">02</span><p class="passo-k">Commessa</p><h3>Il preventivo diventa lavoro</h3><p>Salvi il preventivo ed è già una commessa, con cliente, quantità, consegna, macchine e disegni. Tutti vedono lo stesso avanzamento: pezzi buoni, scarti, ritardi.</p></div>
+            <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Elenco delle commesse con cliente, stato, macchina, pezzi buoni e consegna"><img src="media/enterprise/f2-commessa.webp" alt="Elenco delle commesse con cliente, stato, macchina, pezzi buoni e consegna" width="1400" height="875" loading="lazy"></button></figure>
+          </li>
+          <li class="passo reveal">
+            <div class="passo-t"><span class="passo-n">03</span><p class="passo-k">Programma</p><h3>Il CAD/CAM è già dentro</h3><p>AlphaPilot prepara il disegno e le lavorazioni, ForgeCAM le mostra e le ritocchi, Render simula il pezzo in 3D. Il programma si aggancia alla commessa e aspetta la tua approvazione.</p></div>
+            <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Percorsi delle frese sul coperchio: tasche, sede della guarnizione, fori e contorno"><img src="media/enterprise/f3-programma.webp" alt="Percorsi delle frese sul coperchio: tasche, sede della guarnizione, fori e contorno" width="1400" height="875" loading="lazy"></button></figure>
+          </li>
+          <li class="passo reveal">
+            <div class="passo-t"><span class="passo-n">04</span><p class="passo-k">Piano</p><h3>I lavori si mettono in fila</h3><p>Il piano sa chi c’è, quali macchine sono libere, le manutenzioni e le consegne. Se una macchina si ferma o entra un’urgenza, lo ricalcola. Puoi anche trascinare i lavori a mano.</p></div>
+            <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Calendario settimanale con le commesse sulle macchine e le manutenzioni"><img src="media/enterprise/f4-piano.webp" alt="Calendario settimanale con le commesse sulle macchine e le manutenzioni" width="1400" height="875" loading="lazy"></button></figure>
+          </li>
+          <li class="passo reveal">
+            <div class="passo-t"><span class="passo-n">05</span><p class="passo-k">Postazione</p><h3>Un codice, e parte il lavoro</h3><p>L’operatore legge il codice sul pezzo col lettore o con la fotocamera. Sullo schermo trova disegno, programma e scheda. Preme «Fatto» e pezzi, tempi e fresa consumata si segnano da soli.</p><p class="passo-es">Ogni operatore vede solo le macchine che gli hai assegnato, una o più di una.</p></div>
+            <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Postazione dell’operatore: pezzo in lavorazione, avanzamento e pulsanti Fatto, Pausa, Scarto, Problema"><img src="media/enterprise/f5-postazione.webp" alt="Postazione dell’operatore: pezzo in lavorazione, avanzamento e pulsanti Fatto, Pausa, Scarto, Problema" width="1400" height="875" loading="lazy"></button></figure>
+          </li>
+          <li class="passo reveal">
+            <div class="passo-t"><span class="passo-n">06</span><p class="passo-k">Qualità</p><h3>Le misure restano attaccate al pezzo</h3><p>Quota, tolleranza, valore misurato, esito. Se una misura è fuori, il pezzo si ferma e si apre una non conformità. Il rapporto per il cliente si stampa da lì.</p></div>
+            <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Controlli di qualità con quota nominale, valore rilevato ed esito"><img src="media/enterprise/f6-qualita.webp" alt="Controlli di qualità con quota nominale, valore rilevato ed esito" width="1400" height="875" loading="lazy"></button></figure>
+          </li>
+          <li class="passo reveal">
+            <div class="passo-t"><span class="passo-n">07</span><p class="passo-k">Consegna e margine</p><h3>Sai quanto hai guadagnato</h3><p>Registri la consegna con il riferimento del DDT, i colli e il peso. Enterprise confronta il previsto con il vero: ore, materiale, costo e margine di ogni commessa.</p></div>
+            <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Costi e margini per commessa: ricavo, preventivato, maturato, tempi e margine"><img src="media/enterprise/f7-risultato.webp" alt="Costi e margini per commessa: ricavo, preventivato, maturato, tempi e margine" width="1400" height="875" loading="lazy"></button></figure>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- TUTTE LE SEZIONI -->
+    <section class="sec sec-alt" id="funzioni">
+      <div class="shell">
+        <div class="head">
+          <p class="kicker">Dentro Enterprise</p>
+          <h2>Quattordici sezioni, <em>una sola finestra.</em></h2>
+          <p class="sub">Ogni persona vede quelle che le servono. Le altre restano nascoste.</p>
+        </div>
+        <div class="esplora reveal">
+          <div class="esp-nav" role="tablist" aria-label="Sezioni di Enterprise"><p>Ogni giorno</p><button type="button" role="tab" id="t-oggi" aria-controls="p-oggi" aria-selected="true">Oggi</button><button type="button" role="tab" id="t-officina" aria-controls="p-officina" aria-selected="false" tabindex=-1>Officina 3D</button><button type="button" role="tab" id="t-sala" aria-controls="p-sala" aria-selected="false" tabindex=-1>Sala controllo</button><button type="button" role="tab" id="t-panoramica" aria-controls="p-panoramica" aria-selected="false" tabindex=-1>Panoramica</button><p>Ufficio</p><button type="button" role="tab" id="t-commesse" aria-controls="p-commesse" aria-selected="false" tabindex=-1>Commesse e linee</button><button type="button" role="tab" id="t-piano" aria-controls="p-piano" aria-selected="false" tabindex=-1>Pianificazione</button><button type="button" role="tab" id="t-costi" aria-controls="p-costi" aria-selected="false" tabindex=-1>Costi e margini</button><p>Reparto</p><button type="button" role="tab" id="t-postazione" aria-controls="p-postazione" aria-selected="false" tabindex=-1>Postazione</button><button type="button" role="tab" id="t-monitoraggio" aria-controls="p-monitoraggio" aria-selected="false" tabindex=-1>Monitoraggio</button><button type="button" role="tab" id="t-frese" aria-controls="p-frese" aria-selected="false" tabindex=-1>Frese</button><button type="button" role="tab" id="t-manutenzioni" aria-controls="p-manutenzioni" aria-selected="false" tabindex=-1>Manutenzioni</button><p>Materiali, qualità, persone</p><button type="button" role="tab" id="t-magazzino" aria-controls="p-magazzino" aria-selected="false" tabindex=-1>Magazzino</button><button type="button" role="tab" id="t-qualita" aria-controls="p-qualita" aria-selected="false" tabindex=-1>Controllo qualità</button><button type="button" role="tab" id="t-timbrature" aria-controls="p-timbrature" aria-selected="false" tabindex=-1>Timbrature</button></div>
+          <div class="esp-box">
+            <div class="esp-p" role="tabpanel" id="p-oggi" aria-labelledby="t-oggi">
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Oggi"><img src="media/enterprise/oggi.webp" alt="Enterprise, Oggi" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Oggi</h3><p>La prima pagina della mattina: cosa fare subito, cosa può aspettare, chi lavora su cosa.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Avvisi in ordine di importanza: ritardi, fermi, frese finite</li><li><svg class="ico"><use href="#i-check"/></svg>Si ascolta a voce o si stampa</li><li><svg class="ico"><use href="#i-check"/></svg>Titolare, responsabile e operatore vedono cose diverse</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-officina" aria-labelledby="t-officina" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Officina 3D"><img src="media/enterprise/officina.webp" alt="Enterprise, Officina 3D" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Officina 3D</h3><p>Il tuo capannone in 3D, con le tue macchine al loro posto. Clicchi una macchina e vedi chi c’è e cosa sta facendo.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Pianta del capannone anche da DXF</li><li><svg class="ico"><use href="#i-check"/></svg>Il modello 3D della tua macchina da STEP, IGES o STL</li><li><svg class="ico"><use href="#i-check"/></svg>Sposti macchine e arredi col mouse</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-sala" aria-labelledby="t-sala" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Sala controllo"><img src="media/enterprise/sala.webp" alt="Enterprise, Sala controllo" width="1600" height="988" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Sala controllo</h3><p>La pagina da tenere accesa sul monitor grande del reparto.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Macchine, pezzi per ora, scarti, ritardi e presenti</li><li><svg class="ico"><use href="#i-check"/></svg>Il lavoro in corso su ogni macchina, in 3D</li><li><svg class="ico"><use href="#i-check"/></svg>Avvisi scritti e letti a voce</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-panoramica" aria-labelledby="t-panoramica" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Panoramica"><img src="media/enterprise/panoramica.webp" alt="Enterprise, Panoramica" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Panoramica</h3><p>Il carico dei reparti in un colpo d’occhio.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Ore previste, registrate e che restano</li><li><svg class="ico"><use href="#i-check"/></svg>Scorte basse e avanzamento</li><li><svg class="ico"><use href="#i-check"/></svg>Da ogni riquadro apri il dettaglio</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-commesse" aria-labelledby="t-commesse" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Commesse e linee"><img src="media/enterprise/commesse.webp" alt="Enterprise, Commesse e linee" width="1600" height="970" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Commesse e linee</h3><p>Dal preventivo alla consegna. Per i prodotti fatti di tanti pezzi ci sono le linee, con fasi, squadre e matricole.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Fasi in sequenza o in parallelo</li><li><svg class="ico"><use href="#i-check"/></svg>Etichette con codice a barre o QR per ogni pezzo</li><li><svg class="ico"><use href="#i-check"/></svg>Revisioni dei disegni e approvazione dei programmi</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-piano" aria-labelledby="t-piano" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Pianificazione"><img src="media/enterprise/piano.webp" alt="Enterprise, Pianificazione" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Pianificazione</h3><p>Il calendario delle macchine, anche a ore.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Piano automatico che si ricalcola</li><li><svg class="ico"><use href="#i-check"/></svg>«Simula» fa vedere cosa cambia prima di deciderlo</li><li><svg class="ico"><use href="#i-check"/></svg>Turni, manutenzioni e persone compresi</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-costi" aria-labelledby="t-costi" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Costi e margini"><img src="media/enterprise/costi.webp" alt="Enterprise, Costi e margini" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Costi e margini</h3><p>Il previsto contro il vero, commessa per commessa.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Tariffe per macchina e per persona</li><li><svg class="ico"><use href="#i-check"/></svg>Materiale, ore e altri costi</li><li><svg class="ico"><use href="#i-check"/></svg>Analisi da esportare</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-postazione" aria-labelledby="t-postazione" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Postazione"><img src="media/enterprise/postazione.webp" alt="Enterprise, Postazione" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Postazione</h3><p>Lo schermo accanto alla macchina.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Lettore di codici o fotocamera</li><li><svg class="ico"><use href="#i-check"/></svg>Fatto, pausa e scarto. «Problema» avvisa subito il responsabile</li><li><svg class="ico"><use href="#i-check"/></svg>Disegno 2D, pezzo in 3D e scheda di lavoro a portata di mano</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-monitoraggio" aria-labelledby="t-monitoraggio" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Monitoraggio"><img src="media/enterprise/monitoraggio.webp" alt="Enterprise, Monitoraggio" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Monitoraggio</h3><p>I segnali delle macchine, letti dal controllo.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Stato, programma, contapezzi e ciclo in corso</li><li><svg class="ico"><use href="#i-check"/></svg>OEE stimato e ore di lavoro</li><li><svg class="ico"><use href="#i-check"/></svg>Le macchine senza rete si collegano con un modulo sulle luci</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-frese" aria-labelledby="t-frese" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Frese"><img src="media/enterprise/frese.webp" alt="Enterprise, Frese" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Frese</h3><p>Quanti metri ha fatto ogni fresa e quando va cambiata.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Numero T, correttore, giri e avanzamento</li><li><svg class="ico"><use href="#i-check"/></svg>Fotografi la tabella o le frese: Orion la legge e tu confermi</li><li><svg class="ico"><use href="#i-check"/></svg>Avviso prima che la fresa sia finita</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-manutenzioni" aria-labelledby="t-manutenzioni" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Manutenzioni"><img src="media/enterprise/manutenzioni.webp" alt="Enterprise, Manutenzioni" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Manutenzioni</h3><p>Scadenze e interventi di ogni macchina.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Programmate o segnalate dall’operatore</li><li><svg class="ico"><use href="#i-check"/></svg>Il piano ne tiene conto</li><li><svg class="ico"><use href="#i-check"/></svg>Storico per macchina</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-magazzino" aria-labelledby="t-magazzino" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Magazzino"><img src="media/enterprise/magazzino.webp" alt="Enterprise, Magazzino" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Magazzino</h3><p>Lotti, scorte, sfridi e ordini ai fornitori.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Fabbisogno calcolato dalle commesse</li><li><svg class="ico"><use href="#i-check"/></svg>Proposta di acquisto quando una scorta scende</li><li><svg class="ico"><use href="#i-check"/></svg>Gli sfridi buoni si riusano nel nesting</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-qualita" aria-labelledby="t-qualita" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Controllo qualità"><img src="media/enterprise/qualita.webp" alt="Enterprise, Controllo qualità" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Controllo qualità</h3><p>Misure, tolleranze e tracciabilità.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Rapporto di controllo per pezzo</li><li><svg class="ico"><use href="#i-check"/></svg>Non conformità con ripristino e nuova prova</li><li><svg class="ico"><use href="#i-check"/></svg>Lotto del materiale legato alla matricola</li></ul></div>
+            </div>
+            <div class="esp-p" role="tabpanel" id="p-timbrature" aria-labelledby="t-timbrature" hidden>
+              <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Enterprise, Timbrature"><img src="media/enterprise/timbrature.webp" alt="Enterprise, Timbrature" width="1600" height="1000" loading="lazy"></button></figure>
+              <div class="esp-t"><div><h3>Timbrature</h3><p>Chi c’è, da quando e quante ore ha fatto.</p></div><ul class="ticks"><li><svg class="ico"><use href="#i-check"/></svg>Orologi in rete, badge, file o schermo per timbrare</li><li><svg class="ico"><use href="#i-check"/></svg>Le timbrature che non tornano sono segnalate</li><li><svg class="ico"><use href="#i-check"/></svg>File pronto per le paghe</li></ul></div>
+            </div>
+          </div>
+        </div>
+        <details class="tutte reveal">
+          <summary>Vedi l’elenco delle funzioni</summary>
+          <div class="tutte-in"><div><h4>Vendita e commesse</h4><ul><li>Preventivo da STEP, DXF e DWG</li><li>Prezzi per quantità</li><li>Ricarico, attrezzaggio e sfrido</li><li>Commesse con revisioni</li><li>Linee di produzione con fasi e squadre</li><li>Matricole</li><li>Etichette e codici QR</li><li>Consegne, DDT, colli e peso</li></ul></div><div><h4>Disegno e programmi</h4><ul><li>AlphaPilot: disegno finito in automatico</li><li>ForgeCAM: CAD/CAM completo</li><li>Render: 3D, sezioni e simulazione</li><li>Transform: conversione dei file</li><li>Nesting sulle lastre</li><li>Più di 50 post-processor</li><li>Approvazione dei programmi</li><li>Invio alla macchina in rete, FTP o seriale</li></ul></div><div><h4>Produzione</h4><ul><li>Piano automatico</li><li>Calendario e Gantt orario</li><li>Simulazione del piano</li><li>Postazione con lettore di codici</li><li>Operatori assegnati alle macchine</li><li>Passaggio alla macchina successiva</li><li>Scarti, pause e problemi</li><li>Officina 3D e sala controllo</li></ul></div><div><h4>Macchine</h4><ul><li>Lettura dello stato dal controllo</li><li>OPC UA, MTConnect, MQTT, Modbus</li><li>Heidenhain, Haas e Fanuc</li><li>Contapezzi e OEE stimato</li><li>Vita delle frese in metri e minuti</li><li>Frese dalla foto</li><li>Manutenzioni</li><li>Parco macchine e licenze</li></ul></div><div><h4>Materiali e qualità</h4><ul><li>Magazzino per lotto e posizione</li><li>Fabbisogno delle commesse</li><li>Sfridi con etichetta</li><li>Ordini ai fornitori</li><li>Proposta di acquisto</li><li>Controlli con tolleranze</li><li>Non conformità</li><li>Rapporti di controllo</li></ul></div><div><h4>Persone e azienda</h4><ul><li>Timbrature e ore</li><li>File per le paghe</li><li>Ruoli e permessi</li><li>Registro delle attività</li><li>File aziendali e NAS</li><li>Costi e margini</li><li>Scambio con il gestionale (CSV, JSON, API)</li><li>Italiano, inglese, spagnolo, francese e tedesco</li></ul></div></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ORION -->
+    <section class="sec" id="orion">
+      <div class="shell orion">
+        <div class="orion-t">
+          <p class="kicker">Orion, l’assistente</p>
+          <h2>Chiedi, <em>anche a voce.</em></h2>
+          <p class="sub">Orion conosce le tue commesse, le macchine, il magazzino e il piano. Gli scrivi o gli parli come faresti con un collega.</p>
+          <ul class="chiedi">
+            <li>«A che punto è la 26-301?»</li>
+            <li>«Che cosa manca per la commessa dell’isola?»</li>
+            <li>«Sposta questo lavoro sull’altra fresa»</li>
+            <li>«Quali frese sono da cambiare?»</li>
+          </ul>
+          <ul class="ticks">
+            <li><svg class="ico"><use href="#i-check"/></svg>Gira sul server in azienda, anche senza internet</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Prima di cambiare qualcosa chiede conferma</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Rispetta i permessi di chi gli parla</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Non avvia le macchine</li>
+          </ul>
+        </div>
+        <div class="orion-i reveal"><figure class="shot zoom alta"><button type="button" class="ingr" aria-label="Ingrandisci: Conversazione con Orion: stato della commessa 26-301 e fine prevista"><img src="media/enterprise/orion.webp" alt="Conversazione con Orion: stato della commessa 26-301 e fine prevista" width="940" height="1760" loading="lazy"></button></figure></div>
+      </div>
+    </section>
+
+    <!-- COME E' FATTO -->
+    <section class="sec sec-alt" id="sistema">
+      <div class="shell">
+        <div class="head">
+          <p class="kicker">Come è fatto</p>
+          <h2>Un server in azienda, <em>tutto il resto si collega.</em></h2>
+          <p class="sub">Basta un mini PC sempre acceso. Se cade internet, il reparto continua a lavorare.</p>
+        </div>
+        <div class="mappa reveal">
+          <div class="lato">
+            <div><svg class="ico"><use href="#i-pc"/></svg><b>Ufficio</b><span>Preventivi, disegni, piano, costi</span></div>
+            <div><svg class="ico"><use href="#i-scan"/></svg><b>Postazioni</b><span>Lettore di codici, disegni, programmi</span></div>
+            <div><svg class="ico"><use href="#i-sim"/></svg><b>Schermo in reparto</b><span>Sala controllo e disegni approvati</span></div>
+          </div>
+          <div class="cuore">
+            <img src="media/ico-enterprise.svg" alt="" width="54" height="59">
+            <b>Server Enterprise</b><span>Linux o Windows, nella tua rete</span>
+            <ul><li>Dati e archivio</li><li>Permessi</li><li>Orion</li><li>Copie di sicurezza</li></ul>
+          </div>
+          <div class="lato">
+            <div><svg class="ico"><use href="#i-machine"/></svg><b>Macchine</b><span>Stato, contapezzi, invio dei programmi</span></div>
+            <div><svg class="ico"><use href="#i-nas"/></svg><b>NAS e gestionale</b><span>File aziendali, CSV, JSON, API</span></div>
+            <div><svg class="ico"><use href="#i-tel"/></svg><b>Telefono del titolare</b><span>In sola lettura, anche da fuori</span></div>
+          </div>
+        </div>
+        <div class="proto reveal">
+          <div><h3>Legge le macchine con</h3><p class="chips"><span>OPC UA</span><span>MTConnect</span><span>MQTT</span><span>Modbus TCP</span><span>Heidenhain</span><span>Haas</span><span>Fanuc FOCAS</span><span>File e pagine JSON</span></p></div>
+          <div><h3>Manda i programmi con</h3><p class="chips"><span>Cartella di rete</span><span>FTP</span><span>Heidenhain LSV-2</span><span>Seriale RS-232</span><span>Chiavetta USB</span></p></div>
+          <p>Il collegamento dipende dal modello e dalle opzioni del controllo. Lo verifichiamo in sede, macchina per macchina. L’avvio resta sempre all’operatore.</p>
+        </div>
+        <div class="telefoni reveal">
+          <div class="tel-t"><h3>L’officina in tasca</h3><p>Il titolare apre una pagina protetta e vede le macchine, le commesse aperte e i disegni approvati. Da lì non si può cambiare niente, quindi puoi guardarla ovunque senza pensieri.</p></div>
+          <img src="media/enterprise/tel_vista.webp" alt="Telefono: elenco delle macchine e del loro stato" width="640" height="1385" loading="lazy">
+          <img src="media/enterprise/tel_commesse.webp" alt="Telefono: commesse aperte con avanzamento e consegna" width="640" height="1385" loading="lazy">
+          <img src="media/enterprise/tel_disegno.webp" alt="Telefono: disegno approvato di un pezzo" width="640" height="1385" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ALPHAPILOT PRO -->
+    <section class="sec" id="pro">
+      <div class="shell">
+        <div class="head">
+          <div class="prod-name"><img src="media/ico-pro-128.png" alt="" width="64" height="64"><p>AlphaPilot Pro</p></div>
+          <h2>Dal file del cliente <em>al programma per la macchina.</em></h2>
+          <p class="sub">Legge STEP, ARD, DXF, DWG e PDF quotati. Prepara il disegno, sceglie le frese, calcola i percorsi, li simula e scrive il programma. Non serve nessun altro CAM. È anche il motore CAD/CAM di Enterprise.</p>
+        </div>
+
+        <div class="pezzi reveal">
+          <div class="pezzi-h"><h3>Tre pezzi fatti da Pro, dall’inizio alla fine</h3><p>I pezzi li abbiamo disegnati noi per questa pagina. I numeri li ha dati il programma.</p></div>
+          <div class="tabs" role="tablist" aria-label="Pezzi d’esempio"><button type="button" role="tab" id="e-traforato" aria-controls="q-traforato" aria-selected="true">Pannello traforato</button><button type="button" role="tab" id="e-coperchio" aria-controls="q-coperchio" aria-selected="false" tabindex=-1>Coperchio per pompa</button><button type="button" role="tab" id="e-onde" aria-controls="q-onde" aria-selected="false" tabindex=-1>Pannello a onde</button></div>
+          <div class="pezzo" role="tabpanel" id="q-traforato" aria-labelledby="e-traforato">
+            <div class="pezzo-t"><h3>Pannello traforato</h3><p class="mis">900 × 600 × 12 mm</p><p>Tre rosoni con 103 forme e petali che finiscono a punta. AlphaPilot sceglie una fresa grande per svuotare e una piccola per le punte.</p>
+              <dl><div><dt>geometrie lette</dt><dd>103</dd></div><div><dt>lavorazioni</dt><dd>7</dd></div><div><dt>per avere il programma</dt><dd>25 s</dd></div><div><dt>di lavorazione stimata</dt><dd>6 min 11 s</dd></div></dl></div>
+            <div class="pezzo-i"><figure class="shot"><video class="clip" muted loop playsinline preload="none" poster="media/enterprise/traforato-sim-p.webp" width="1042" height="618" data-src="media/enterprise/traforato-sim.mp4" aria-label="Simulazione 3D: Pannello traforato"></video><figcaption>La simulazione 3D della lavorazione</figcaption></figure>
+            <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Percorsi delle frese: Pannello traforato"><img src="media/enterprise/traforato-programma.webp" alt="Percorsi delle frese: Pannello traforato" width="1700" height="829" loading="lazy"></button><figcaption>I percorsi calcolati dal programma</figcaption></figure></div>
+          </div>
+          <div class="pezzo" role="tabpanel" id="q-coperchio" aria-labelledby="e-coperchio" hidden>
+            <div class="pezzo-t"><h3>Coperchio per pompa</h3><p class="mis">240 × 160 × 26 mm</p><p>Quattro tasche, la sede della guarnizione, lamature e fori su cinque profondità diverse. Ogni colore è una profondità.</p>
+              <dl><div><dt>geometrie lette</dt><dd>28</dd></div><div><dt>lavorazioni</dt><dd>9</dd></div><div><dt>per avere il programma</dt><dd>6 s</dd></div><div><dt>di lavorazione stimata</dt><dd>1 min 38 s</dd></div></dl></div>
+            <div class="pezzo-i"><figure class="shot"><video class="clip" muted loop playsinline preload="none" poster="media/enterprise/coperchio-sim-p.webp" width="1042" height="618" data-src="media/enterprise/coperchio-sim.mp4" aria-label="Simulazione 3D: Coperchio per pompa"></video><figcaption>La simulazione 3D della lavorazione</figcaption></figure>
+            <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Percorsi delle frese: Coperchio per pompa"><img src="media/enterprise/coperchio-programma.webp" alt="Percorsi delle frese: Coperchio per pompa" width="1700" height="829" loading="lazy"></button><figcaption>I percorsi calcolati dal programma</figcaption></figure></div>
+          </div>
+          <div class="pezzo" role="tabpanel" id="q-onde" aria-labelledby="e-onde" hidden>
+            <div class="pezzo-t"><h3>Pannello a onde</h3><p class="mis">500 × 320 mm</p><p>Una superficie curva da un file STL. Sgrossatura a livelli con la fresa da 20 e finitura con la sfera da 10.</p>
+              <dl><div><dt>triangoli nel modello</dt><dd>53.168</dd></div><div><dt>lavorazioni</dt><dd>3</dd></div><div><dt>per avere il programma</dt><dd>64 s</dd></div><div><dt>di lavorazione stimata</dt><dd>12 min 28 s</dd></div></dl></div>
+            <div class="pezzo-i"><figure class="shot"><video class="clip" muted loop playsinline preload="none" poster="media/enterprise/onde-sim-p.webp" width="1042" height="618" data-src="media/enterprise/onde-sim.mp4" aria-label="Simulazione 3D: Pannello a onde"></video><figcaption>La simulazione 3D della lavorazione</figcaption></figure>
+            <figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: Percorsi delle frese: Pannello a onde"><img src="media/enterprise/onde-programma.webp" alt="Percorsi delle frese: Pannello a onde" width="1700" height="829" loading="lazy"></button><figcaption>I percorsi calcolati dal programma</figcaption></figure></div>
+          </div>
+        </div>
+
+        <div class="cards pro-cards">
+          <article class="card reveal"><svg class="ico big"><use href="#i-cube"/></svg><h3>Quattro strumenti in uno</h3><p>AlphaPilot fa il lavoro in automatico. ForgeCAM è il CAD/CAM per lavorare a mano. Render mostra e modella in 3D. Transform converte i file.</p></article>
+          <article class="card reveal"><svg class="ico big"><use href="#i-machine"/></svg><h3>La tua macchina</h3><p>Alla prima apertura scegli il tipo di macchina. Lavorazioni, post-processor, simulazione e guida si adattano.</p></article>
+          <article class="card reveal"><svg class="ico big"><use href="#i-code"/></svg><h3>Post-processor che si modificano</h3><p>Più di 50 pronti, anche a 5 assi. Li cambi riga per riga e vedi accanto il programma che ne esce.</p></article>
+          <article class="card reveal"><svg class="ico big"><use href="#i-grid"/></svg><h3>Nesting sulle lastre</h3><p>Più pezzi sulla stessa lastra, a forma vera, anche sugli avanzi del magazzino. Con etichette e codice a barre.</p></article>
+          <article class="card reveal"><svg class="ico big"><use href="#i-sim"/></svg><h3>Simulazione 3D</h3><p>Guardi ogni passata, controlli gli urti col portautensile e misuri il pezzo finito prima di tagliare.</p></article>
+          <article class="card reveal"><svg class="ico big"><use href="#i-side"/></svg><h3>Fianchi, 5 assi e superfici</h3><p>Fori sui fianchi presi dallo STEP, piani inclinati, rampe, conche e cupole con la fresa a sfera.</p></article>
+          <article class="card reveal"><svg class="ico big"><use href="#i-folder"/></svg><h3>Cartella sorvegliata</h3><p>Metti un disegno nella cartella e ne esce il programma, con il disegno lavorato e la scheda.</p></article>
+          <article class="card reveal"><svg class="ico big"><use href="#i-doc"/></svg><h3>Scheda e preventivo</h3><p>Zero, frese da montare, tempi e avvisi in PDF. Il preventivo esce dai tuoi costi.</p></article>
+          <article class="card reveal"><svg class="ico big"><use href="#i-send"/></svg><h3>Diretto alla macchina</h3><p>Il programma va in rete, via FTP, col cavo seriale o su chiavetta. La macchina la avvii sempre tu.</p></article>
+        </div>
+        <div class="reveal"><figure class="shot zoom "><button type="button" class="ingr" aria-label="Ingrandisci: L’isola cucina aperta in Render: 143 pezzi in 3D con misure e materiali"><img src="media/enterprise/render.webp" alt="L’isola cucina aperta in Render: 143 pezzi in 3D con misure e materiali" width="1700" height="797" loading="lazy"></button><figcaption>Render, compreso in Pro e in Enterprise: l’isola intera, 143 pezzi</figcaption></figure></div>
+      </div>
+    </section>
+
+    <!-- ALPHAPILOT START -->
+    <section class="sec sec-alt" id="start">
+      <div class="shell start">
+        <div>
+          <div class="prod-name"><img src="media/ico-start-128.png" alt="" width="64" height="64"><p>AlphaPilot Start</p></div>
+          <h2>Hai già un CAM? <em>Start gli prepara il lavoro.</em></h2>
+          <p class="sub">Start legge i file del cliente e porta nel tuo software il disegno pulito, con le tasche chiuse per profondità e le lavorazioni già messe. Il programma per la macchina lo scrivi tu, come fai oggi.</p>
+          <ul class="ticks">
+            <li><svg class="ico"><use href="#i-check"/></svg>Da STEP, ARD, DXF o PDF quotato</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Fori, asole, retro e smussi riconosciuti</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Quello che non è sicuro te lo chiede</li>
+            <li><svg class="ico"><use href="#i-check"/></svg>Transform compreso, per convertire i file</li>
+          </ul>
+        </div>
+        <ol class="strada reveal" aria-label="Il percorso con Start">
+          <li><span>1</span><div><b>File del cliente</b><small>STEP, ARD, DXF, PDF</small></div></li>
+          <li class="ora"><span>2</span><div><b>AlphaPilot Start</b><small>Disegno finito e lavorazioni</small></div></li>
+          <li><span>3</span><div><b>Il tuo CAM</b><small>Controlli e scrivi il programma</small></div></li>
+          <li><span>4</span><div><b>La tua macchina</b><small>Come sempre</small></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec sec-alt" id="tecnologie">
+      <div class="shell">
+        <div class="head">
+          <p class="kicker">Le macchine che hai</p>
+          <h2>Funziona con la tua <em>tecnologia di lavorazione.</em></h2>
+          <p class="sub">AlphaPilot lavora con pantografi e centri di lavoro, taglio laser, plasma e ad acqua, elettroerosione a filo, torni CNC e macchine per pietra e marmo. Selezioni la tua macchina all’inizio: il software presenta le lavorazioni compatibili e genera il programma tramite il postprocessor configurato per il suo controllo. Puoi salvare più macchine, scegliere quale usare per ogni lavoro e, se vuoi, mandarle il programma direttamente dal PC.</p>
+          <p class="tech-caution">Per ogni macchina c'è il suo post-processor: in installazione lo adattiamo al tuo controllo e facciamo con te la prima prova in aria.</p>
+        </div>
+        <div class="tech-grid">
+          <a class="tech-card" href="tecnologie/pantografi.html"><span>01</span><h3>Pantografi e centri di lavoro</h3><p>Tasche anche con la sgrossatura trocoidale, contorni, fori anche coi cicli, incisioni a V, 3D, 4° asse, fianchi a 5 assi e cicli di tastatura.</p><b>Vedi la scheda →</b></a>
+          <a class="tech-card" href="tecnologie/laser.html"><span>02</span><h3>Taglio laser</h3><p>Fibra, CO2 e diodo: attacchi, micro-giunzioni, solco, marcatura e tabella di taglio, anche a 5 assi.</p><b>Vedi la scheda →</b></a>
+          <a class="tech-card" href="tecnologie/plasma.html"><span>03</span><h3>Taglio plasma</h3><p>Perforazione e altezza della torcia, anelli e partenza sugli spigoli, cianfrini e ossitaglio.</p><b>Vedi la scheda →</b></a>
+          <a class="tech-card" href="tecnologie/acqua.html"><span>04</span><h3>Taglio ad acqua (waterjet)</h3><p>Con l'abrasivo o ad acqua pura: qualità del bordo da Q1 a Q5, spigoli rallentati, perforazione a bassa pressione, 5 assi.</p><b>Vedi la scheda →</b></a>
+          <a class="tech-card" href="tecnologie/filo.html"><span>05</span><h3>Elettroerosione a filo</h3><p>Matrici e punzoni, passate di finitura, conicità e 4 assi con profili diversi sopra e sotto.</p><b>Vedi la scheda →</b></a>
+          <a class="tech-card" href="tecnologie/torni.html"><span>06</span><h3>Torni CNC</h3><p>Sfacciatura, sgrossatura e finitura anche interne, gole e filetti in automatico, foratura e troncatura; con l'asse C anche gli utensili motorizzati.</p><b>Vedi la scheda →</b></a>
+          <a class="tech-card" href="tecnologie/pietra-marmo.html"><span>07</span><h3>Pietra e marmo</h3><p>Taglio col disco anche inclinato, fresatura, lucidatura dei bordi, gocciolatoio; centri di lavoro, frese a ponte e waterjet.</p><b>Vedi la scheda →</b></a>
         </div>
       </div>
     </section>
@@ -342,178 +470,79 @@
     <section class="sec" id="prezzi">
       <div class="shell">
         <div class="head">
-          <p class="kicker">Prodotti e prezzi</p>
-          <h2>Scegli quello che ti serve. <em>Prezzi di lancio.</em></h2>
-          <p class="sub">Licenza da acquistare una volta, più il canone mensile. Il prezzo di lancio vale per i primi clienti.</p>
+          <p class="kicker">Prezzi</p>
+          <h2>Tre prodotti, <em>prezzi chiari.</em></h2>
+          <p class="sub">Una licenza che acquisti una volta e un canone mensile che comprende aggiornamenti e assistenza.</p>
         </div>
 
-        <div class="price-grid">
+        <div class="listino">
           <article class="pcard reveal">
-            <img src="media/ico-transform-128.png" alt="" width="72" height="72">
-            <h3>EAC Transform</h3>
-            <p class="pdesc">Trasformi STEP, ARD e PDF in disegni pronti.</p>
-            <p class="pnow">990 €<small>al lancio</small></p>
-            <p class="pafter">poi 1.490 €</p>
-            <p class="pfee">+ 19 €/mese</p>
-            <ul class="incl"><li>EAC Transform</li></ul>
-            <a class="btn btn-ghost" href="#contatti" data-tipo="EAC Transform">Richiedi</a>
-          </article>
-          <article class="pcard reveal">
-            <img src="media/ico-render-128.png" alt="" width="72" height="72">
-            <h3>EAC Render</h3>
-            <p class="pdesc">Disegno 2D con vista 3D, apre i DWG.</p>
-            <p class="pnow">1.490 €<small>al lancio</small></p>
-            <p class="pafter">poi 1.990 €</p>
-            <p class="pfee">+ 29 €/mese</p>
-            <ul class="incl"><li>EAC Render</li></ul>
-            <a class="btn btn-ghost" href="#contatti" data-tipo="EAC Render">Richiedi</a>
-          </article>
-          <article class="pcard reveal">
-            <img src="media/ico-start-128.png" alt="" width="72" height="72">
+            <img src="media/ico-start-128.png" alt="" width="64" height="64">
             <h3>AlphaPilot Start</h3>
-            <p class="pdesc">Il disegno pronto e le lavorazioni dentro il tuo software CAM.</p>
-            <p class="pnow">5.490 €<small>al lancio</small></p>
-            <p class="pafter">poi 7.490 €</p>
-            <p class="pfee">+ 129 €/mese</p>
-            <ul class="incl"><li>EAC AlphaPilot</li><li>EAC Transform</li></ul>
-            <a class="btn btn-ghost" href="#contatti" data-tipo="AlphaPilot Start">Richiedi</a>
+            <p class="pdesc">Il disegno finito e le lavorazioni, dentro il CAM che hai già.</p>
+            <p class="pnow">7.900 €</p>
+            <p class="pfee">+ 149 €/mese</p>
+            <ul class="incl"><li>Per una postazione</li><li>AlphaPilot e Transform</li><li>Installazione e prima formazione</li></ul>
+            <a class="btn btn-ghost" href="#contatti" data-tipo="AlphaPilot Start">Richiedi Start</a>
           </article>
           <article class="pcard reveal">
-            <img src="media/ico-forgecam-128.png" alt="" width="72" height="72">
-            <h3>EAC ForgeCAM</h3>
-            <p class="pdesc">Un CAD/CAM completo: non serve nessun altro programma.</p>
-            <p class="pnow">6.990 €<small>al lancio</small></p>
-            <p class="pafter">poi 8.990 €</p>
-            <p class="pfee">+ 149 €/mese</p>
-            <ul class="incl"><li>EAC ForgeCAM</li></ul>
-            <a class="btn btn-ghost" href="#contatti" data-tipo="EAC ForgeCAM">Richiedi</a>
+            <img src="media/ico-pro-128.png" alt="" width="64" height="64">
+            <h3>AlphaPilot Pro</h3>
+            <p class="pdesc">CAD/CAM completo, dal file del cliente al programma per la macchina.</p>
+            <p class="pnow">18.900 €</p>
+            <p class="pfee">+ 290 €/mese</p>
+            <ul class="incl"><li>Per una postazione</li><li>AlphaPilot, ForgeCAM, Render e Transform</li><li>Post-processor adattato alla tua macchina</li><li>Installazione e formazione</li></ul>
+            <a class="btn btn-ghost" href="#contatti" data-tipo="AlphaPilot Pro">Richiedi Pro</a>
           </article>
           <article class="pcard featured reveal">
-            <span class="badge">Tutto compreso</span>
-            <img src="media/ico-pro-128.png" alt="" width="72" height="72">
-            <h3>AlphaPilot Pro</h3>
-            <p class="pdesc">Dal pezzo al programma per la macchina, senza altri software.</p>
-            <p class="pnow">11.990 €<small>al lancio</small></p>
-            <p class="pafter">poi 14.990 €</p>
-            <p class="pfee">+ 249 €/mese</p>
-            <ul class="incl"><li>EAC AlphaPilot</li><li>EAC ForgeCAM</li><li>EAC Render</li><li>EAC Transform</li></ul>
-            <a class="btn" href="#contatti" data-tipo="AlphaPilot Pro">Richiedi</a>
+            <span class="badge">Tutta l’azienda</span>
+            <img src="media/ico-enterprise.svg" alt="" width="64" height="70">
+            <h3>AlphaPilot Enterprise</h3>
+            <p class="pdesc">Il sistema intero: ufficio, reparto, macchine e persone.</p>
+            <p class="pnow"><small class="da">da</small> 69.000 €</p>
+            <p class="pfee">+ 990 €/mese</p>
+            <ul class="incl"><li>Server, postazioni e collegamento alle macchine</li><li>Il CAD/CAM di AlphaPilot Pro compreso</li><li>Orion sul server dell’azienda</li><li>Configurazione in sede e formazione dei reparti</li></ul>
+            <a class="btn" href="#contatti" data-tipo="AlphaPilot Enterprise">Parliamo di Enterprise</a>
           </article>
         </div>
 
-        <div class="table-wrap cmp reveal">
-          <table>
-            <thead><tr><th>Cosa c'è dentro</th><th>Transform</th><th>Render</th><th>AlphaPilot Start</th><th>ForgeCAM</th><th>AlphaPilot Pro</th></tr></thead>
-            <tbody>
-              <tr><th>Conversione STEP, ARD, DXF, PDF in disegni pronti</th><td class="t-y">✓</td><td class="t-n">—</td><td class="t-y">✓</td><td class="t-n">—</td><td class="t-y">✓</td></tr>
-              <tr><th>Disegno 2D e vista 3D, apre i DWG</th><td class="t-n">—</td><td class="t-y">✓</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td></tr>
-              <tr><th>Disegno finito e lavorazioni in automatico</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">nel tuo CAM</td><td class="t-n">—</td><td class="t-y">✓</td></tr>
-              <tr><th>CAD/CAM completo, disegno e lavorazioni a mano</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
-              <tr><th>Programma per la macchina (post-processor)</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-m">dal tuo CAM</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
-              <tr><th>Simulazione 3D</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
-              <tr><th>Nesting sulle lastre</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">a forma vera</td><td class="t-y">✓</td></tr>
-              <tr><th>Cartella sorvegliata e automazioni</th><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td></tr>
-              <tr><th>Assistente: chiedi come si fa o scrivi cosa fare</th><td class="t-y">✓</td><td class="t-n">—</td><td class="t-n">—</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
-              <tr><th>Serve un altro software CAM</th><td class="t-n">no</td><td class="t-n">no</td><td class="t-m">sì, uno qualsiasi</td><td class="t-n">no</td><td class="t-n">no</td></tr>
-            </tbody>
-          </table>
+        <div class="taglie reveal" id="taglie">
+          <h3>Enterprise in base alla tua officina</h3>
+          <div class="taglie-in">
+            <div><h4>Officina</h4><p>Fino a 10 macchine, una sede</p><b>69.000 €</b><span>+ 990 €/mese</span></div>
+            <div><h4>Stabilimento</h4><p>Fino a 30 macchine, più reparti</p><b>119.000 €</b><span>+ 1.790 €/mese</span></div>
+            <div><h4>Gruppo</h4><p>Più di 30 macchine o più sedi</p><b>Su progetto</b><span>Dopo un sopralluogo</span></div>
+          </div>
         </div>
 
-        <div class="head tech-price-head">
-          <p class="kicker">Tecnologie e moduli</p>
-          <h3>Che cosa comprende ogni prodotto</h3>
-          <p class="sub">In AlphaPilot Pro e in ForgeCAM ci sono tutte le tecnologie: alla prima apertura scegli il tipo della tua macchina e il programma si adatta. La licenza resta per quel tipo; per cambiarlo ti diamo un codice. AlphaPilot Start prepara i disegni per il software che usi già.</p>
-        </div>
         <div class="table-wrap cmp reveal">
           <table>
-            <thead><tr><th>Tecnologia</th><th>AlphaPilot Pro</th><th>AlphaPilot Start</th><th>ForgeCAM</th></tr></thead>
+            <thead><tr><th>Cosa c’è dentro</th><th>Start</th><th>Pro</th><th>Enterprise</th></tr></thead>
             <tbody>
-              <tr><th>Pantografi e centri di lavoro</th><td class="t-y">✓</td><td class="t-m">nel tuo CAM</td><td class="t-y">✓</td></tr>
-              <tr><th>Taglio laser</th><td class="t-y">✓</td><td class="t-m">disegni pronti per il software della macchina</td><td class="t-y">✓</td></tr>
-              <tr><th>Taglio plasma</th><td class="t-y">✓</td><td class="t-m">disegni pronti per il software della macchina</td><td class="t-y">✓</td></tr>
-              <tr><th>Taglio ad acqua (waterjet)</th><td class="t-y">✓</td><td class="t-m">disegni pronti per il software della macchina</td><td class="t-y">✓</td></tr>
-              <tr><th>Elettroerosione a filo</th><td class="t-y">✓</td><td class="t-m">disegni pronti per il software della macchina</td><td class="t-y">✓</td></tr>
-              <tr><th>Torni CNC</th><td class="t-y">✓</td><td class="t-m">—</td><td class="t-y">✓</td></tr>
-              <tr><th>Pietra e marmo</th><td class="t-y">✓</td><td class="t-m">—</td><td class="t-y">✓</td></tr>
+              <tr><th>Disegno finito e lavorazioni in automatico</th><td class="t-m">nel tuo CAM</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
+              <tr><th>Conversione di STEP, ARD, DXF e PDF</th><td class="t-y">✓</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
+              <tr><th>CAD/CAM completo e post-processor</th><td class="t-n">no</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
+              <tr><th>3D, simulazione e nesting</th><td class="t-n">no</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
+              <tr><th>Invio del programma alla macchina</th><td class="t-n">no</td><td class="t-y">✓</td><td class="t-y">✓</td></tr>
+              <tr><th>Preventivi, commesse e costi</th><td class="t-n">no</td><td class="t-m">solo il preventivo</td><td class="t-y">✓</td></tr>
+              <tr><th>Piano automatico delle macchine</th><td class="t-n">no</td><td class="t-n">no</td><td class="t-y">✓</td></tr>
+              <tr><th>Postazioni operatore con lettura dei codici</th><td class="t-n">no</td><td class="t-n">no</td><td class="t-y">✓</td></tr>
+              <tr><th>Stato delle macchine, officina 3D e sala controllo</th><td class="t-n">no</td><td class="t-n">no</td><td class="t-y">✓</td></tr>
+              <tr><th>Magazzino, qualità, manutenzioni e timbrature</th><td class="t-n">no</td><td class="t-n">no</td><td class="t-y">✓</td></tr>
+              <tr><th>Assistente</th><td class="t-n">no</td><td class="t-m">guida e comandi</td><td class="t-y">Orion, sui dati dell’azienda</td></tr>
+              <tr><th>Più utenti con permessi diversi</th><td class="t-n">no</td><td class="t-n">no</td><td class="t-y">✓</td></tr>
             </tbody>
           </table>
         </div>
 
         <div class="trial reveal">
-          <div><b>Prova gratis su un tuo pezzo.</b><span>Ci mandi un pezzo vero della tua officina e ti mostriamo il risultato, dal vivo o a distanza, prima di spendere.</span></div>
+          <div><b>Prova su un tuo pezzo.</b><span>Ci mandi un disegno della tua officina e ti mostriamo il risultato, dal vivo o a distanza, prima di decidere.</span></div>
           <a class="btn" href="#contatti" data-tipo="Prova gratuita">Chiedi la prova <svg class="ico"><use href="#i-arrow"/></svg></a>
         </div>
-        <p class="note center">Prezzi IVA esclusa, per una postazione. Installazione e configurazione sulla tua macchina comprese.</p>
+        <p class="note center">Prezzi IVA esclusa. Computer, server, lettori di codici e opzioni dei costruttori delle macchine non sono compresi. Per più postazioni di Start e Pro chiedici il prezzo.</p>
       </div>
     </section>
 
-    <!-- CASO REALE -->
-    <section class="sec sec-alt" id="caso-reale">
-      <div class="shell">
-        <div class="head">
-          <p class="kicker">Caso reale</p>
-          <h2>Un pezzo da 2,7 metri. <em>Giorni a mano, un minuto con AlphaPilot.</em></h2>
-          <p class="sub">Pezzo industriale da STEP, preparato in una commessa da 22 pezzi. Le immagini sono l'anteprima che il programma mostra prima di creare il disegno.</p>
-        </div>
-
-        <div class="case">
-          <div class="viewer reveal">
-            <div class="tabs" role="tablist" aria-label="Anteprima del pezzo">
-              <button role="tab" aria-selected="true" aria-controls="v-finito" id="t-finito">Disegno finito</button>
-              <button role="tab" aria-selected="false" aria-controls="v-lav" id="t-lav" tabindex="-1">Lavorazioni</button>
-            </div>
-            <figure id="v-finito" role="tabpanel" aria-labelledby="t-finito">
-              <img src="media/part3-finito.png" alt="Disegno finito del pezzo: contorno, tasche su quattro profondità colorate per layer, fori passanti e frecce dei fori laterali" width="1395" height="404" loading="lazy">
-            </figure>
-            <figure id="v-lav" role="tabpanel" aria-labelledby="t-lav" hidden>
-              <img src="media/part3-lavorazioni.png" alt="Lavorazioni del pezzo: fresa usata per ogni zona, riprese degli angoli e profondità raggiunta" width="1360" height="881" loading="lazy">
-            </figure>
-          </div>
-
-          <div class="case-data">
-            <ul class="facts reveal">
-              <li><b>2725 × 447 × 40</b><span>mm, tre settori con dentature a pettine</span></li>
-              <li><b>51</b><span>tasche chiuse su 4 profondità</span></li>
-              <li><b>15 + 3</b><span>fori passanti di 7 diametri, più 3 asole</span></li>
-              <li><b>12</b><span>fori sui fianchi, 4 inclinati</span></li>
-              <li><b>2</b><span>tasche sul retro con raccordo R15</span></li>
-              <li><b>436</b><span>percorsi, 5 frese, circa 120 min di macchina</span></li>
-            </ul>
-            <div class="compare reveal">
-              <div class="bar-row"><span>Operatore medio</span><div class="bar"><i style="--w:100%"></i></div><b>4–7 giorni</b></div>
-              <div class="bar-row"><span>Operatore esperto</span><div class="bar"><i style="--w:45%"></i></div><b>2–3 giorni</b></div>
-              <div class="bar-row hl"><span>AlphaPilot</span><div class="bar"><i style="--w:2%"></i></div><b>~1 min + controllo</b></div>
-              <p class="note">Tempi a mano stimati partendo dal solo PDF. Il tempo di AlphaPilot è misurato; il controllo dell'operatore resta sempre.</p>
-            </div>
-          </div>
-        </div>
-
-        <blockquote class="quote reveal">
-          <p>«Sei disegni pronti in pochi minuti. A mano, per uno solo ci avremmo messo settimane.»</p>
-          <!-- Testimonianza: chiedere al cliente il permesso di citarlo per nome prima di mettere azienda e nome qui sotto -->
-          <cite>Officina di lavorazione materiali tecnici, primo cliente</cite>
-        </blockquote>
-      </div>
-    </section>
-
-    <!-- SICUREZZA -->
-    <section class="sec" id="controllo">
-      <div class="shell split">
-        <div>
-          <p class="kicker">Tu resti al comando</p>
-          <h2>Ti toglie le ore di disegno, <em>non il controllo.</em></h2>
-          <p class="sub">I programmi EAC preparano, tu decidi. Ogni passaggio pericoloso resta nelle mani dell'operatore.</p>
-        </div>
-        <ul class="safe">
-          <li class="reveal"><svg class="ico"><use href="#i-shield"/></svg><div><b>Non avviano mai la macchina</b><span>il programma lo carichi tu. La prima volta con ogni macchina si controllano zero, frese e intestazione e si fa la prova in aria.</span></div></li>
-          <li class="reveal"><svg class="ico"><use href="#i-shield"/></svg><div><b>Non sovrascrivono mai niente</b><span>se il file esiste già salvano _2, _3… L'originale del cliente resta com'è.</span></div></li>
-          <li class="reveal"><svg class="ico"><use href="#i-shield"/></svg><div><b>Non indovinano</b><span>quello che non è sicuro te lo chiedono, e quello che una fresa non raggiunge è scritto CONTROLLARE.</span></div></li>
-          <li class="reveal"><svg class="ico"><use href="#i-shield"/></svg><div><b>Controllano tutto</b><span>sgorbiature, materiale rimasto, zone non lavorate, morsetti toccati dalla fresa, prima di scrivere il programma.</span></div></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- CALCOLATORE -->
     <section class="sec sec-alt" id="risparmio">
       <div class="shell">
         <div class="head">
@@ -543,76 +572,161 @@
       </div>
     </section>
 
+    <section class="sec" id="controllo">
+      <div class="shell split">
+        <div>
+          <p class="kicker">Tu resti al comando</p>
+          <h2>Fa il lavoro lungo, <em>decidi tu.</em></h2>
+          <p class="sub">AlphaPilot prepara, controlla e propone. Ogni passaggio pericoloso resta nelle mani dell’operatore.</p>
+        </div>
+        <ul class="safe">
+          <li class="reveal"><svg class="ico"><use href="#i-shield"/></svg><div><b>Non avviano mai la macchina</b><span>il programma lo carichi tu (o lo mandi dal PC col collegamento diretto) e lo avvii tu. La prima volta con ogni macchina si controllano zero, frese e intestazione e si fa la prova in aria.</span></div></li>
+          <li class="reveal"><svg class="ico"><use href="#i-shield"/></svg><div><b>Non sovrascrivono mai niente</b><span>se il file esiste già salvano _2, _3… L'originale del cliente resta com'è.</span></div></li>
+          <li class="reveal"><svg class="ico"><use href="#i-shield"/></svg><div><b>Non indovinano</b><span>quello che non è sicuro te lo chiedono, e quello che una fresa non raggiunge è scritto CONTROLLARE.</span></div></li>
+          <li class="reveal"><svg class="ico"><use href="#i-shield"/></svg><div><b>Controllano tutto</b><span>sgorbiature, materiale rimasto, zone non lavorate, morsetti toccati dalla fresa, prima di scrivere il programma.</span></div></li>
+        </ul>
+      </div>
+    </section>
+
     <!-- REQUISITI -->
-    <section class="sec" id="requisiti">
+    <section class="sec sec-alt" id="requisiti">
       <div class="shell split">
         <div>
           <p class="kicker">Requisiti</p>
-          <h2>Cosa serve <em>per usarli.</em></h2>
+          <h2>Cosa serve <em>per partire.</em></h2>
         </div>
         <dl class="req reveal">
-          <div><dt>Computer</dt><dd>Windows 10 o 11, circa 350 MB di spazio. Le finestre usano WebView2, già presente in Windows.</dd></div>
-          <div><dt>Altri software</dt><dd>Non serve nessun altro programma di disegno o CAM: AlphaPilot Pro, ForgeCAM, Render e Transform fanno tutto da soli. Solo AlphaPilot Start lavora dentro il CAM che usi già.</dd></div>
-          <div><dt>Macchina</dt><dd>Pantografi e centri di lavoro (SCM, Homag, Biesse, OSAI, NUM, Fanuc, Siemens, Heidenhain, G-code), taglio laser, plasma e ad acqua, elettroerosione a filo, torni CNC e macchine per pietra e marmo. Scegli la macchina alla prima apertura; il post-processor lo adattiamo noi in installazione.</dd></div>
-          <div><dt>Licenza</dt><dd>Internet per attivarla la prima volta; poi funziona anche offline fino a 7 giorni di fila. Si può spostare su un altro PC.</dd></div>
+          <div><dt>Computer</dt><dd>Windows 10 o 11 a 64 bit, 8 GB di RAM. Meglio 16 GB per STEP molto grandi o tanti pezzi in nesting.</dd></div>
+          <div><dt>Server</dt><dd>Solo per Enterprise. Un mini PC dedicato, Linux o Windows, in rete col cavo. Per Orion consigliamo un processore recente a 6 o 8 core, 32 GB di RAM, un disco SSD da 1 o 2 TB e un gruppo di continuità.</dd></div>
+          <div><dt>Reparto</dt><dd>Un PC per postazione e, se vuoi, un lettore di codici USB. Per la sala controllo basta un PC con un monitor grande.</dd></div>
+          <div><dt>Macchine</dt><dd>Pantografi e centri di lavoro, laser, plasma, waterjet, elettroerosione a filo, torni e macchine per pietra e marmo. Il post-processor lo adattiamo noi in installazione.</dd></div>
+          <div><dt>Licenza</dt><dd>Start e Pro si attivano con internet e poi lavorano anche offline, fino a 7 giorni di fila. Per i PC che non vanno mai in internet c’è la versione offline.</dd></div>
         </dl>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="sec sec-alt" id="faq">
+    <!-- DOMANDE -->
+    <section class="sec" id="faq">
       <div class="shell narrow">
         <div class="head">
           <p class="kicker">Domande</p>
           <h2>Domande <em>frequenti.</em></h2>
         </div>
+        <h3 class="faq-h">Enterprise</h3>
+        <div class="faq">
+          <details>
+            <summary>Che differenza c’è tra Start, Pro ed Enterprise?</summary>
+            <p>Start prepara il disegno finito e le lavorazioni dentro il software CAM che usi già. Pro fa tutto da solo, dal file del cliente al programma per la macchina. Enterprise comprende Pro e gestisce anche il resto dell’azienda: preventivi, commesse, piano, postazioni degli operatori, macchine, magazzino, qualità, timbrature e costi, con un server in azienda.</p>
+          </details>
+          <details>
+            <summary>Enterprise si collega alle macchine che ho?</summary>
+            <p>Legge i controlli con OPC UA, MTConnect, MQTT, Modbus TCP e i protocolli di Heidenhain, Haas e Fanuc. Per alcuni controlli servono opzioni o librerie del costruttore. Le macchine più vecchie si collegano con un modulo sulle luci della colonnina, oppure le fasi si registrano a mano. Prima del contratto guardiamo le tue macchine una per una e ti diciamo che cosa si può leggere. Enterprise legge i dati e manda i programmi: non avvia nessuna macchina.</p>
+          </details>
+          <details>
+            <summary>Dove stanno i dati di Enterprise? Serve internet?</summary>
+            <p>I dati stanno sul server nella tua azienda, un mini PC con Linux o Windows. Computer e postazioni si collegano in rete locale: se manca internet si continua a lavorare. Le copie di sicurezza si fanno sul server.</p>
+          </details>
+          <details>
+            <summary>Posso iniziare con una parte e aggiungere il resto?</summary>
+            <p>Sì, ed è il modo che consigliamo. Di solito si parte da commesse, piano e postazioni. Poi si collegano le macchine, il magazzino, le timbrature e i costi, quando il reparto è pronto.</p>
+          </details>
+          <details>
+            <summary>Che cosa può fare Orion, l’assistente?</summary>
+            <p>Risponde sui dati della tua azienda: a che punto è un lavoro, quando finisce, che cosa manca, quali frese sono da cambiare. Prepara anche azioni, come un ordine o uno spostamento nel piano, e le fa solo dopo la tua conferma. Rispetta i permessi di chi lo usa e non avvia le macchine. Per le domande libere e per leggere le foto delle frese serve un modello di intelligenza artificiale sul server: lo installiamo noi e lavora senza internet.</p>
+          </details>
+          <details>
+            <summary>Posso vedere l’officina dal telefono?</summary>
+            <p>Sì. Il titolare apre dal telefono una pagina protetta con le macchine, le commesse aperte e i disegni approvati, anche da fuori. È in sola lettura. Per lavorare si usano i computer e le postazioni.</p>
+          </details>
+          <details>
+            <summary>Enterprise si collega al mio gestionale?</summary>
+            <p>Importa ed esporta commesse e articoli in CSV e JSON, e ha un’API per il gestionale. Il collegamento con il tuo programma si valuta insieme.</p>
+          </details>
+        </div>
+        <h3 class="faq-h">Pro e Start</h3>
         <div class="faq">
           <details>
             <summary>Funziona con la mia macchina?</summary>
             <p>Quasi sempre sì: ci sono più di 50 post-processor pronti per pantografi e centri di lavoro (SCM, Homag, Biesse, OSAI, NUM, Fanuc, Siemens, Heidenhain, G-code…), laser, plasma, waterjet, elettroerosione a filo, torni e macchine per pietra e marmo. In installazione adattiamo il post al tuo controllo e facciamo con te la prima prova in aria. Scrivici marca, modello e controllo.</p>
           </details>
           <details>
-            <summary>Che differenza c'è tra AlphaPilot Start e AlphaPilot Pro?</summary>
-            <p>Start lavora dentro il software CAM che usi già: prepara il disegno finito e le lavorazioni, e il programma per la macchina lo scrivi tu da lì. Pro non ha bisogno di nessun altro software: comprende anche ForgeCAM e Render e scrive da solo il programma per la tua macchina, con nesting, automazioni e simulazione.</p>
+            <summary>Scrive il programma per la mia macchina?</summary>
+            <p>Con AlphaPilot Pro ed Enterprise sì: SCM (.pgmx e .xxl), Homag e Weeke (.mpr), Biesse (.cix), ShopBot (.sbp), OSAI (anche .anc), NUM, Fanuc, Siemens, Heidenhain, Haas, Mazak e G-code; per laser, plasma, waterjet, filo e tornio i loro controlli (ISO, Fanuc, Siemens, Hypertherm, DXF, HPGL), anche per i torni con l'asse C e gli utensili motorizzati. Per i centri di lavoro col tastatore (Fanuc, Haas, Siemens, Heidenhain) il programma ha anche i cicli di tastatura: lo zero del pezzo e il controllo delle misure. C'è anche il post-processor personalizzato. La macchina non viene mai avviata: il programma lo carichi e lo provi tu.</p>
           </details>
           <details>
-            <summary>Scrive il programma per la mia macchina?</summary>
-            <p>Con AlphaPilot Pro e ForgeCAM sì: SCM (.pgmx e .xxl), Homag e Weeke (.mpr), Biesse (.cix), ShopBot (.sbp), OSAI (anche .anc), NUM, Fanuc, Siemens, Heidenhain, Haas, Mazak e G-code; per laser, plasma, waterjet, filo e tornio i loro controlli (ISO, Fanuc, Siemens, Hypertherm, DXF, HPGL). C'è anche il post-processor personalizzato. La macchina non viene mai avviata: il programma lo carichi e lo provi tu.</p>
+            <summary>Il programma può arrivare da solo alla macchina?</summary>
+            <p>Sì, se vuoi: AlphaPilot Pro ed Enterprise hanno il collegamento diretto alla macchina, facoltativo, per tutti i tipi di macchina. Il programma va nella cartella di rete della macchina (o del suo PC), al suo FTP, col cavo seriale RS-232 (DNC: nella memoria del controllo o mentre la macchina lavora; si può anche ricevere un programma dalla macchina) o sulla chiavetta USB, anche nell’immagine del dischetto per le macchine con l’emulatore floppy USB. Lo mandi col pulsante «Alla macchina» oppure, per rete, FTP e chiavetta, parte da solo appena il programma è pronto. Per il cavo seriale ci sono le impostazioni più usate dei controlli Fanuc, Haas, Mitsubishi, Siemens, Heidenhain e Fagor, da controllare sul manuale della macchina, e servono l’adattatore USB-seriale e il cavo giusto. C’è il pulsante «Prova il collegamento», ogni invio resta nel registro e la password dell’FTP resta sul tuo PC, protetta da Windows. La macchina non parte mai da sola: il programma lo avvia sempre l’operatore.</p>
           </details>
           <details>
             <summary>Devo avere per forza lo STEP?</summary>
             <p>No. Con lo STEP ottieni il massimo (profondità esatte, retro, fori sui fianchi, smussi). Con solo ARD, DXF o PDF il programma legge quello che si capisce con sicurezza e il resto te lo chiede in una finestra dove clicchi le zone e scegli la profondità.</p>
           </details>
           <details>
-            <summary>Funziona con un PDF scansionato?</summary>
-            <p>Serve il PDF esportato dal CAD, cioè fatto di linee. Una scansione è un'immagine e non si può misurare con precisione.</p>
+            <summary>Funziona con un PDF scansionato o con un'immagine?</summary>
+            <p>Per le misure esatte serve il PDF esportato dal CAD, cioè fatto di linee, o lo STEP: una scansione è un'immagine e non si può misurare con precisione. Ma il pezzo non va ridisegnato da zero: in ForgeCAM, compreso in AlphaPilot Pro, Geometria › Sagoma da un'immagine trasforma una scansione o un'immagine (PNG, JPG, BMP, TIF), per esempio un logo o un disegno, in contorni da lavorare. Scrivi la larghezza vera, controlli le misure e aggiungi le lavorazioni.</p>
           </details>
           <details>
             <summary>Usa le frese che ho io?</summary>
-            <p>Sì. In installazione inseriamo la tua tabella: posizione nel magazzino, correttore, diametro, lunghezza utile, avanzamenti. Puoi togliere le frese che non hai, e le scelte vengono ricordate.</p>
+            <p>Sì. In installazione inseriamo la tua tabella: posizione nel magazzino, correttore, diametro, lunghezza utile, avanzamenti. Le frese si possono anche importare dal file di attrezzaggio della macchina o da un file CSV. Il programma usa solo le frese della tabella (puoi togliere quelle che non hai) e dove nessuna arriva non inventa: lo scrive (CONTROLLARE). Le scelte vengono ricordate.</p>
+          </details>
+          <details>
+            <summary>Posso decidere io come lavora la fresa?</summary>
+            <p>Sì. AlphaPilot fa tutto da solo, ma in ForgeCAM, compreso in AlphaPilot Pro, ogni lavorazione si cambia a mano: fresa, profondità e passate, avanzamenti, verso del giro, compensazione (G41/G42), entrata e uscita (dritte o ad arco) e la loro misura, sovrapposizione, ponticelli che tengono il pezzo, ingresso in rampa o a spirale, sgrossatura trocoidale delle tasche (per gli acciai e i materiali duri). Scegli il materiale del pezzo (MDF, massello, plexiglas, alluminio, pietra…) e giri e avanzamenti si calcolano da soli. Le macro registrano i tuoi comandi e possono chiederti le misure e fare i calcoli.</p>
+          </details>
+          <details>
+            <summary>Tiene conto di morsetti, ventose e aggregati?</summary>
+            <p>Sì. Morsetti e ventose si mettono a mano, e le ventose anche in automatico, con la loro altezza: prima di scrivere il programma si controlla che la fresa non li tocchi. La simulazione 3D controlla anche il portautensile e mostra gli urti. Ci sono post-processor per gruppo a forare, piano inclinato, RTCP, aggregati e lama inclinata.</p>
+          </details>
+          <details>
+            <summary>Va bene per la produzione in serie?</summary>
+            <p>Sì, con AlphaPilot Pro ed Enterprise. L'elenco dei pezzi si carica da un file CSV, che esce da qualsiasi foglio di calcolo o gestionale. Il nesting mette i pezzi, anche di spessori diversi, sulle lastre del magazzino (anche gli avanzi) e tiene gli sfridi grandi per la volta dopo. Per ogni pezzo esce l'etichetta in PDF col codice a barre e il numero della lastra; la scheda di lavoro in PDF ha il codice a barre del programma, e il preventivo esce dai tuoi costi. Il registro dei lavori fatti segna data, pezzi e frese e conta la vita delle frese. Con la cartella sorvegliata i disegni messi in una cartella diventano programmi da soli e, se usi il collegamento diretto, vanno anche alla macchina. Con il gestionale si lavora scambiando i file: il CSV dei pezzi in entrata, etichette e schede in PDF in uscita.</p>
           </details>
           <details>
             <summary>I disegni dei miei clienti restano riservati?</summary>
-            <p>Sì. I programmi girano sul tuo PC: i file non vengono inviati da nessuna parte.</p>
+            <p>Sì. I programmi girano sul tuo PC e, con Enterprise, sul server della tua azienda: i file non escono dall’officina. Col collegamento diretto, se lo usi, il programma va solo alla tua macchina, nella tua officina.</p>
+          </details>
+          <details>
+            <summary>I file e i post-processor restano miei?</summary>
+            <p>Sì. Il disegno finito e quello lavorato escono in DXF o ARD e i programmi sono nei formati delle macchine (ISO, .xxl, .pgmx, .mpr, .cix…): restano sul tuo PC e si aprono anche con altri programmi. I post-processor li puoi cambiare tu riga per riga, copiare, esportare e importare. La copia di sicurezza mette in un solo file impostazioni, frese, post-processor, modelli, registro dei lavori e magazzino delle lastre.</p>
           </details>
           <details>
             <summary>Cosa comprende il canone mensile?</summary>
             <p>Mantiene attiva la licenza e comprende aggiornamenti e assistenza. Dalla pagina Licenza puoi anche spostare il programma su un altro PC.</p>
           </details>
-          <details><summary>Posso continuare a usare il mio software CAM?</summary><p>Sì. Con AlphaPilot Start il disegno finito e le lavorazioni vanno nel tuo CAM. Con AlphaPilot Pro e ForgeCAM, se alla prima apertura scegli il software che usi già, oltre al programma per la macchina ricevi il disegno finito e quello con le lavorazioni nel suo formato (ARD o DXF).</p></details>
-          <details><summary>In che lingue è?</summary><p>Italiano, inglese, spagnolo, francese e tedesco: schermate, messaggi, schede di lavoro e guida. Si cambia in basso a sinistra.</p></details>
-          <details><summary>C’è un aiuto dentro il programma?</summary><p>Sì. In AlphaPilot Pro, ForgeCAM e Transform la guida all’uso, con le schermate, si apre col tasto F1 proprio nella parte che stai usando. E c’è l’Assistente (tasto F2): gli scrivi una domanda o cosa fare, con parole tue, e risponde con la guida o lo fa dopo il tuo sì. Funziona anche senza internet.</p></details>
+          <details>
+            <summary>Funziona senza internet?</summary>
+            <p>Sì. Internet serve per attivare la licenza; poi i programmi lavorano anche offline: basta collegarsi almeno una volta ogni 7 giorni. La guida e l'Assistente funzionano sempre senza internet, e i disegni restano sul tuo PC. Per i PC che non vanno mai in internet c'è la versione offline di AlphaPilot Start, Pro ed Enterprise: la chiave per quel PC te la diamo noi, vale fino a una data e poi ti mandiamo quella nuova.</p>
+          </details>
+          <details>
+            <summary>Come arrivano gli aggiornamenti?</summary>
+            <p>AlphaPilot Pro ti dice da soli, all'apertura, quando c'è una versione nuova, con le novità nella tua lingua: la scarichi e la installi dal programma. Si installa sopra quella di prima, nella stessa cartella: impostazioni, frese, post-processor, lavori e licenza restano. Per AlphaPilot Start, per Enterprise e per i PC offline ti diamo noi il programma di installazione, anche su chiavetta, e si installa allo stesso modo.</p>
+          </details>
+          <details>
+            <summary>Si può usare su più PC?</summary>
+            <p>Sì. La licenza si sposta da un PC all'altro dalla pagina Licenza: «Disattiva su questo PC», poi la attivi sull'altro. Se ti serve su più PC insieme, per esempio in ufficio e a bordo macchina, la stessa chiave può valere per più postazioni: chiedici il prezzo.</p>
+          </details>
+          <details>
+            <summary>Posso continuare a usare il mio software CAM?</summary>
+            <p>Sì. Con AlphaPilot Start il disegno finito e le lavorazioni vanno nel tuo CAM. Con AlphaPilot Pro, se alla prima apertura scegli il software che usi già, oltre al programma per la macchina ricevi il disegno finito e quello con le lavorazioni nel suo formato (ARD o DXF).</p>
+          </details>
+          <details>
+            <summary>In che lingue è?</summary>
+            <p>Italiano, inglese, spagnolo, francese e tedesco: schermate, messaggi, schede di lavoro e guida. Si cambia in basso a sinistra.</p>
+          </details>
+          <details>
+            <summary>C’è un aiuto dentro il programma?</summary>
+            <p>Sì. In AlphaPilot Pro ed Enterprise la guida all’uso, con le schermate, si apre col tasto F1 proprio nella parte che stai usando. E c’è l’Assistente (tasto F2): gli scrivi una domanda o cosa fare, con parole tue, e risponde con la guida o lo fa dopo il tuo sì. Funziona anche senza internet.</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <!-- CONTATTI -->
     <section class="sec" id="contatti">
       <div class="shell contact">
         <div class="contact-copy">
           <p class="kicker">Contatti</p>
-          <h2>Mandaci un pezzo. <em>Ti facciamo vedere il risultato.</em></h2>
-          <p class="sub">Raccontaci cosa lavori e con quale macchina. Ti rispondiamo per organizzare la prova gratuita su un tuo disegno.</p>
+          <h2>Raccontaci la tua officina. <em>Ti facciamo vedere AlphaPilot al lavoro.</em></h2>
+          <p class="sub">Scrivici che cosa produci, quante macchine hai e quale prodotto ti interessa. Organizziamo una dimostrazione, dal vivo o a distanza, anche su un tuo disegno.</p>
           <div class="direct">
             <a href="tel:+393391749658"><svg class="ico"><use href="#i-phone"/></svg>339 174 9658</a>
             <a href="mailto:info@eactechnologies.it"><svg class="ico"><use href="#i-mail"/></svg>info@eactechnologies.it</a>
@@ -634,12 +748,10 @@
           </div>
           <label>Ti interessa
             <select name="tipo" id="tipo">
-              <option>Prova gratuita</option>
+              <option>AlphaPilot Enterprise</option>
               <option>AlphaPilot Pro</option>
               <option>AlphaPilot Start</option>
-              <option>EAC ForgeCAM</option>
-              <option>EAC Render</option>
-              <option>EAC Transform</option>
+              <option>Prova gratuita</option>
               <option>Altro</option>
             </select>
           </label>
@@ -658,12 +770,13 @@
       <div class="ftr-main">
         <div>
           <span class="ftr-brand"><img src="media/eac-mark.png" alt="" width="30" height="28" loading="lazy"> EAC Technologies · Software CNC</span>
-          <p>EAC AlphaPilot Pro e Start, EAC ForgeCAM, EAC Render ed EAC Transform.  Software per officine con pantografi, centri di lavoro, laser, plasma, waterjet, filo, torni e macchine per pietra e marmo.</p>
+          <p>AlphaPilot Start, Pro ed Enterprise. Software per officine con pantografi, centri di lavoro, laser, plasma, waterjet, filo, torni e macchine per pietra e marmo.</p>
         </div>
         <nav class="ftr-col" aria-label="Link utili">
           <b>Sito</b>
-          <a href="#prodotti">Prodotti</a>
+          <a href="#enterprise">AlphaPilot Enterprise</a>
           <a href="#pro">AlphaPilot Pro</a>
+          <a href="#start">AlphaPilot Start</a>
           <a href="#prezzi">Prezzi</a>
           <a href="#faq">Domande</a>
           <a href="../">EAC Technologies</a>
@@ -684,14 +797,17 @@
     <div class="ftr-giant" aria-hidden="true">EAC CNC</div>
   </footer>
 
+  <dialog class="luce" id="luce" aria-label="Immagine ingrandita"><button type="button" aria-label="Chiudi"><svg class="ico"><use href="#i-chiudi"/></svg></button><img alt=""><p></p></dialog>
+
   <a class="to-top" id="toTop" href="#inizio" aria-label="Torna su"><svg class="ico"><use href="#i-up"/></svg></a>
 
   <nav class="mobile-cta" aria-label="Contatto rapido">
     <a href="tel:+393391749658"><svg class="ico"><use href="#i-phone"/></svg>Chiama</a>
     <a href="mailto:info@eactechnologies.it"><svg class="ico"><use href="#i-mail"/></svg>Email</a>
-    <a class="primary" href="#contatti">Prova gratis</a>
+    <a class="primary" href="#contatti">Chiedi una demo</a>
   </nav>
 
-  <script src="assets/app.js?v=5"></script>
+  <script src="assets/app.js?v=6"></script>
+  <script src="assets/isola.js?v=1" defer></script>
 </body>
 </html>

@@ -554,7 +554,7 @@ html.cnc-arriving .win { animation: cncPanelIn .9s var(--ez) .08s both; }
   .js .compare:not(.in) .bar i { transform: none; }
 }
 
-/* AlphaPilot Pro: 9 schede, 3 per riga sul PC; sul tablet l'ultima occupa tutta la riga */
+/* AlphaPilot Pro: 3 schede per riga sul PC; sul tablet 2 per riga e, se sono dispari, l'ultima occupa tutta la riga */
 .cards.pro-cards { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 1080px) {
   .cards.pro-cards { grid-template-columns: repeat(2, 1fr); }
@@ -562,4 +562,11 @@ html.cnc-arriving .win { animation: cncPanelIn .9s var(--ez) .08s both; }
 }
 @media (max-width: 640px) {
   .cards.pro-cards { grid-template-columns: 1fr; }
+}
+
+/* la scheda larga (collegamento diretto alla macchina): tutta la riga sul PC, normale su tablet e telefono */
+.cards.pro-cards > .card.wide { grid-column: 1 / -1; }
+.cards.pro-cards > .card.wide p { max-width: 980px; }
+@media (max-width: 1080px) {
+  .cards.pro-cards > .card.wide { grid-column: auto; }
 }

@@ -56,49 +56,53 @@
     daMostrare.forEach(function (el) { el.classList.add('in'); });
   }
 
-  // registro animato nella finestra dell'hero
-  var log = $('#log');
-  var righe = [
-    'Lettura STEP… pezzo 2725 × 447 × 40 mm',
-    'Confronto ARD con STEP: contorno ok, non specchiato',
-    '51 tasche chiuse su 4 profondità (-10 -20 -30 -35)',
-    '15 fori passanti, 3 asole, perni come isole',
-    'Retro: 2 tasche R15 · pezzo girato da destra a sinistra',
-    '12 fori sui fianchi → scheda _FORI_LATERALI.pdf',
-    'Frese: D20 · D16 · D12 · D10 riprese R5 · D6',
-    '436 percorsi creati, nessuna fresa oltre il suo "Arriva"',
-    'Simulazione della lastra: nessuna sgorbiatura',
-    '<i class="ok">✓</i> Scritto Part3_08.xxl per la macchina SCM + scheda di lavoro'
-  ];
-  if (log && !calma) {
-    var i = 1;
-    setInterval(function () {
-      var p = document.createElement('p');
-      p.innerHTML = '<span>›</span>' + righe[i % righe.length];
-      log.appendChild(p);
-      while (log.children.length > 4) log.removeChild(log.firstChild);
-      i++;
-    }, 1500);
-  }
-
-  // schede del caso reale
-  var schede = $$('.tabs [role=tab]');
-  function apri(t) {
-    schede.forEach(function (b) {
-      var sel = b === t;
-      b.setAttribute('aria-selected', sel ? 'true' : 'false');
-      b.tabIndex = sel ? 0 : -1;
-      $('#' + b.getAttribute('aria-controls')).hidden = !sel;
-    });
-  }
-  schede.forEach(function (b, k) {
-    b.addEventListener('click', function () { apri(b); });
-    b.addEventListener('keydown', function (e) {
-      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-      var n = schede[(k + (e.key === 'ArrowRight' ? 1 : schede.length - 1)) % schede.length];
-      apri(n); n.focus();
+  // schede: sezioni di Enterprise e pezzi d'esempio di Pro
+  $$('[role=tablist]').forEach(function (lista) {
+    var schede = $$('[role=tab]', lista);
+    function apri(t) {
+      schede.forEach(function (b) {
+        var sel = b === t, p = $('#' + b.getAttribute('aria-controls'));
+        b.setAttribute('aria-selected', sel ? 'true' : 'false'); b.tabIndex = sel ? 0 : -1; if (p) p.hidden = !sel;
+      });
+      if (lista.scrollWidth > lista.clientWidth) lista.scrollTo({ left: t.offsetLeft - lista.offsetLeft - 20, behavior: calma ? 'auto' : 'smooth' });
+      filmati();
+    }
+    schede.forEach(function (b, k) {
+      b.addEventListener('click', function () { apri(b); });
+      b.addEventListener('keydown', function (e) {
+        var d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+        if (!d) return;
+        e.preventDefault(); var n = schede[(k + d + schede.length) % schede.length]; apri(n); n.focus();
+      });
     });
   });
+
+  // filmati brevi: si caricano e partono solo quando si vedono
+  var corti = $$('video.clip'), visibili = [];
+  function filmati() {
+    corti.forEach(function (v) {
+      var vede = visibili.indexOf(v) >= 0 && v.offsetParent !== null;
+      if (vede && !calma) { if (!v.src) v.src = v.getAttribute('data-src'); var p = v.play(); if (p && p.catch) p.catch(function () { }); }
+      else if (!v.paused) v.pause();
+    });
+  }
+  if (calma) corti.forEach(function (v) { v.controls = true; v.src = v.getAttribute('data-src'); });
+  if ('IntersectionObserver' in window) {
+    var ov = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { var i = visibili.indexOf(e.target); if (e.isIntersecting && i < 0) visibili.push(e.target); if (!e.isIntersecting && i >= 0) visibili.splice(i, 1); });
+      filmati();
+    }, { rootMargin: '80px 0px' });
+    corti.forEach(function (v) { ov.observe(v); });
+  }
+
+  // immagini ingrandite
+  var luce = $('#luce');
+  if (luce && luce.showModal) {
+    $$('.ingr').forEach(function (b) {
+      b.addEventListener('click', function () { var i = $('img', b), g = $('img', luce); g.src = i.currentSrc || i.src; g.alt = i.alt; $('p', luce).textContent = i.alt; luce.showModal(); });
+    });
+    luce.addEventListener('click', function (e) { if (e.target.tagName !== 'IMG') luce.close(); });
+  }
 
   // calcolatore del risparmio
   var rn = $('#r-n'), rh = $('#r-h'), rc = $('#r-c');

@@ -27,7 +27,7 @@
     burger.addEventListener('click', function () {
       var aperto = doc.classList.toggle('menu-open');
       burger.setAttribute('aria-expanded', aperto ? 'true' : 'false');
-      burger.setAttribute('aria-label', aperto ? 'Close menu' : 'Open menu');
+      burger.setAttribute('aria-label', aperto ? 'true' : 'Open menu');
     });
     $$('a', links).forEach(function (a) { a.addEventListener('click', chiudiMenu); });
     addEventListener('keydown', function (e) { if (e.key === 'Escape') chiudiMenu(); });
@@ -56,55 +56,59 @@
     daMostrare.forEach(function (el) { el.classList.add('in'); });
   }
 
-  // registro animato nella finestra dell'hero
-  var log = $('#log');
-  var righe = [
-    'Reading STEP… part 2725 × 447 × 40 mm',
-    'Comparing ARD with STEP: contour OK, not mirrored',
-    '51 closed pockets at 4 depths (-10 -20 -30 -35)',
-    '15 through holes, 3 slots, pins as islands',
-    'Back: 2 R15 pockets · part flipped right to left',
-    '12 side holes → _FORI_LATERALI.pdf sheet',
-    'Cutters: D20 · D16 · D12 · D10 corner finishing R5 · D6',
-    '436 toolpaths created, no cutter beyond its reach',
-    'Board simulation: no gouging',
-    '<i class="ok">✓</i> Part3_08.xxl written for the SCM machine + job card'
-  ];
-  if (log && !calma) {
-    var i = 1;
-    setInterval(function () {
-      var p = document.createElement('p');
-      p.innerHTML = '<span>›</span>' + righe[i % righe.length];
-      log.appendChild(p);
-      while (log.children.length > 4) log.removeChild(log.firstChild);
-      i++;
-    }, 1500);
-  }
-
-  // schede del caso reale
-  var schede = $$('.tabs [role=tab]');
-  function apri(t) {
-    schede.forEach(function (b) {
-      var sel = b === t;
-      b.setAttribute('aria-selected', sel ? 'true' : 'false');
-      b.tabIndex = sel ? 0 : -1;
-      $('#' + b.getAttribute('aria-controls')).hidden = !sel;
-    });
-  }
-  schede.forEach(function (b, k) {
-    b.addEventListener('click', function () { apri(b); });
-    b.addEventListener('keydown', function (e) {
-      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-      var n = schede[(k + (e.key === 'ArrowRight' ? 1 : schede.length - 1)) % schede.length];
-      apri(n); n.focus();
+  // schede: sezioni di Enterprise e pezzi d'esempio di Pro
+  $$('[role=tablist]').forEach(function (lista) {
+    var schede = $$('[role=tab]', lista);
+    function apri(t) {
+      schede.forEach(function (b) {
+        var sel = b === t, p = $('#' + b.getAttribute('aria-controls'));
+        b.setAttribute('aria-selected', sel ? 'true' : 'false'); b.tabIndex = sel ? 0 : -1; if (p) p.hidden = !sel;
+      });
+      if (lista.scrollWidth > lista.clientWidth) lista.scrollTo({ left: t.offsetLeft - lista.offsetLeft - 20, behavior: calma ? 'auto' : 'smooth' });
+      filmati();
+    }
+    schede.forEach(function (b, k) {
+      b.addEventListener('click', function () { apri(b); });
+      b.addEventListener('keydown', function (e) {
+        var d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+        if (!d) return;
+        e.preventDefault(); var n = schede[(k + d + schede.length) % schede.length]; apri(n); n.focus();
+      });
     });
   });
+
+  // filmati brevi: si caricano e partono solo quando si vedono
+  var corti = $$('video.clip'), visibili = [];
+  function filmati() {
+    corti.forEach(function (v) {
+      var vede = visibili.indexOf(v) >= 0 && v.offsetParent !== null;
+      if (vede && !calma) { if (!v.src) v.src = v.getAttribute('data-src'); var p = v.play(); if (p && p.catch) p.catch(function () { }); }
+      else if (!v.paused) v.pause();
+    });
+  }
+  if (calma) corti.forEach(function (v) { v.controls = true; v.src = v.getAttribute('data-src'); });
+  if ('IntersectionObserver' in window) {
+    var ov = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { var i = visibili.indexOf(e.target); if (e.isIntersecting && i < 0) visibili.push(e.target); if (!e.isIntersecting && i >= 0) visibili.splice(i, 1); });
+      filmati();
+    }, { rootMargin: '80px 0px' });
+    corti.forEach(function (v) { ov.observe(v); });
+  }
+
+  // immagini ingrandite
+  var luce = $('#luce');
+  if (luce && luce.showModal) {
+    $$('.ingr').forEach(function (b) {
+      b.addEventListener('click', function () { var i = $('img', b), g = $('img', luce); g.src = i.currentSrc || i.src; g.alt = i.alt; $('p', luce).textContent = i.alt; luce.showModal(); });
+    });
+    luce.addEventListener('click', function (e) { if (e.target.tagName !== 'IMG') luce.close(); });
+  }
 
   // calcolatore del risparmio
   var rn = $('#r-n'), rh = $('#r-h'), rc = $('#r-c');
   // punto delle migliaia anche sotto 10.000 (toLocaleString scrive 2250, non 2.250)
-  var mig = function (v) { return String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); };
-  var euro = function (v) { return mig(v) + ' €'; };
+  var mig = function (v) { return String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ','); };
+  var euro = function (v) { return '€' + mig(v); };
   function riempi(r) { r.style.setProperty('--p', ((r.value - r.min) / (r.max - r.min) * 100) + '%'); }
   function calcola() {
     var n = +rn.value, h = +rh.value, c = +rc.value;
