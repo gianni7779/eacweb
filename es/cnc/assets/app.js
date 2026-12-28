@@ -157,3 +157,8 @@
     $$('input, textarea', form).forEach(function (c) { c.addEventListener('input', function () { c.classList.remove('bad'); }); });
   }
 })();
+// sito aperto dal PC con un doppio clic
+if (window.location.protocol === 'file:') Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
+  var h = a.getAttribute('href');
+  if (!/^[a-z]+:/i.test(h) && /\/(#.*)?$/.test(h)) a.setAttribute('href', h.replace(/\/(#.*)?$/, '/index.html$1'));
+});

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://eactechnologies.it/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://eactechnologies.it/privacy.html</loc>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://eactechnologies.it/en/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://eactechnologies.it/en/privacy.html</loc>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://eactechnologies.it/es/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://eactechnologies.it/es/privacy.html</loc>
@@ -93,4 +93,40 @@
   <url><loc>https://eactechnologies.it/vision/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://eactechnologies.it/en/vision/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://eactechnologies.it/es/vision/</loc><lastmod>2026-12-06</lastmod></url>
+  <url>
+    <loc>https://eactechnologies.it/orion/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://eactechnologies.it/tank/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://eactechnologies.it/isolanti/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://eactechnologies.it/en/orion/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://eactechnologies.it/en/tank/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://eactechnologies.it/en/isolanti/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://eactechnologies.it/es/orion/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://eactechnologies.it/es/tank/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://eactechnologies.it/es/isolanti/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
 </urlset>

@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050b14">
   <title>EAC Technologies – Electronic Ascione Company | Sistemi integrati per case e aziende</title>
-  <meta name="description" content="EAC Technologies progetta e integra domotica, reti, videosorveglianza, backup, automazioni, siti web e app per case e aziende. Un solo interlocutore, tutto connesso.">
+  <meta name="description" content="EAC Technologies progetta domotica, reti, videosorveglianza, automazioni, siti e app, software CNC, robotica, casse e isolanti per trasformatori. Un solo interlocutore.">
   <link rel="canonical" href="https://eactechnologies.it/">
 
   <meta property="og:type" content="website">
@@ -27,6 +27,7 @@
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/fonts.css?v=1">
   <link rel="stylesheet" href="assets/style.css?v=5">
+  <link rel="stylesheet" href="assets/home.css?v=1">
 
   <script type="application/ld+json">
   {
@@ -46,7 +47,7 @@
       "email": "info@eactechnologies.it",
       "availableLanguage": "Italian"
     },
-    "knowsAbout": ["Domotica", "Smart building", "Reti professionali", "Videosorveglianza", "Server e backup", "Automazioni aziendali", "Automazione di macchinari", "Siti web ed e-commerce", "Applicazioni web"]
+    "knowsAbout": ["Domotica", "Smart building", "Reti professionali", "Videosorveglianza", "Server e backup", "Automazioni aziendali", "Automazione di macchinari", "Siti web ed e-commerce", "Applicazioni web", "Software CNC", "Robotica umanoide", "Casse per trasformatori", "Isolanti in legno e cartogeno per trasformatori"]
   }
   </script>
   <script type="application/ld+json">
@@ -113,7 +114,6 @@
         <a href="#contatti">Contatti</a>
         <span class="nav-ind" id="navInd" aria-hidden="true"></span>
       </nav>
-      <a class="button sm magnetic nav-cta" href="#contatti">Parliamo del progetto <svg class="ico"><use href="#arrow"/></svg></a>
       <nav class="lang-switch" aria-label="Lingua"><a href="index.html" lang="it" aria-current="page">IT</a><a href="en/" lang="en">EN</a><a href="es/" lang="es">ES</a></nav>
       <button class="burger" id="burger" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
     </div>
@@ -121,6 +121,10 @@
 
   <div class="mnav" id="mnav" aria-hidden="true" inert>
     <nav class="mnav-links" aria-label="Menu">
+      <a class="menu-area" href="cnc/" data-cnc-link><img src="cnc/media/ico-enterprise.svg" width="27" height="30" alt="">EAC CNC <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="menu-area" href="orion/" data-area-link="EAC ORION"><img src="media/aree/logo-orion.svg" width="27" height="30" alt="">EAC Orion <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="menu-area" href="tank/" data-area-link="EAC TANK"><img src="media/aree/logo-tank.svg" width="27" height="30" alt="">EAC Tank <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a class="menu-area" href="isolanti/" data-area-link="EAC ISOLANTI"><img src="media/aree/logo-isolanti.svg" width="27" height="30" alt="">EAC Isolanti <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
       <a href="#servizi"><span>01</span>Servizi</a>
       <a href="#automazioni"><span>02</span>Automazioni</a>
       <a href="#automazione-macchinari"><span>03</span>Macchinari</a>
@@ -143,42 +147,69 @@
         <div class="hero-copy">
           <p class="kicker hero-k">Tecnologia integrata · case e aziende</p>
           <h1 class="hero-t"><span class="ln"><span style="--d:0s">Un solo sistema.</span></span><span class="ln"><span style="--d:.14s">Tutto connesso.</span></span></h1>
-          <p class="hero-lead">In EAC Technologies (Electronic Ascione Company) progettiamo e integriamo domotica, sicurezza, reti e infrastrutture digitali per abitazioni e aziende. Meno sistemi isolati, più controllo.</p>
+          <p class="hero-lead">In EAC Technologies integriamo domotica, reti e sicurezza per case e aziende. Sviluppiamo siti web, app e automazioni per uffici e officine.</p>
           <div class="hero-actions">
-            <a class="button lg magnetic" href="#contatti">Parlaci del tuo progetto <svg class="ico"><use href="#arrow"/></svg></a>
-            <a class="button ghost lg" href="#servizi">Esplora i servizi</a>
+            <a class="button lg" href="#servizi">Esplora i servizi <svg class="ico" aria-hidden="true"><use href="#arrow-down"/></svg></a>
+            <a class="button ghost lg" href="#contatti">Parlaci del progetto</a>
           </div>
-          <ul class="hero-notes" aria-label="Punti chiave">
-            <li>Progetto su misura</li>
-            <li>Installazione e integrazione</li>
-            <li>Assistenza continuativa</li>
-          </ul>
         </div>
+        <ul class="hero-notes" aria-label="Punti chiave">
+          <li>Progetto su misura</li>
+          <li>Installazione e integrazione</li>
+          <li>Assistenza continuativa</li>
+        </ul>
 
         <div class="hero-visual">
-          <div class="system-card tilt" role="img" aria-label="Schema EAC che collega domotica, rete, sicurezza e dati">
+          <div class="system-card core-hex tilt" role="group" aria-label="Schema EAC: sei aree collegate">
             <div class="card-top"><i></i><i></i><i></i><b>EAC / CORE</b><span>SISTEMA ATTIVO</span></div>
             <div class="diagram">
               <svg class="links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-                <path pathLength="100" d="M50 50L21 22"/><path pathLength="100" d="M50 50L79 24"/><path pathLength="100" d="M50 50L20 79"/><path pathLength="100" d="M50 50L80 81"/>
-                <path class="pulse" pathLength="100" d="M50 50L21 22"/><path class="pulse" pathLength="100" d="M50 50L79 24"/><path class="pulse" pathLength="100" d="M50 50L20 79"/><path class="pulse" pathLength="100" d="M50 50L80 81"/>
+                <path pathLength="100" d="M50 50L50 12"/><path pathLength="100" d="M50 50L84 29"/><path pathLength="100" d="M50 50L84 71"/><path pathLength="100" d="M50 50L50 88"/><path pathLength="100" d="M50 50L16 71"/><path pathLength="100" d="M50 50L16 29"/>
+                <path class="pulse" pathLength="100" style="--d:0.00s" d="M50 50L50 12"/><path class="pulse" pathLength="100" style="--d:0.43s" d="M50 50L84 29"/><path class="pulse" pathLength="100" style="--d:0.86s" d="M50 50L84 71"/><path class="pulse" pathLength="100" style="--d:1.29s" d="M50 50L50 88"/><path class="pulse" pathLength="100" style="--d:1.72s" d="M50 50L16 71"/><path class="pulse" pathLength="100" style="--d:2.15s" d="M50 50L16 29"/>
               </svg>
               <div class="core"><img src="media/eac-mark.png" alt="" width="168" height="157"></div>
-              <div class="node n1"><b>Smart spaces</b><small>Controllo e scenari</small></div>
-              <div class="node n2"><b>Networking</b><small>Wi-Fi · LAN · VPN</small></div>
-              <div class="node n3"><b>Sicurezza</b><small>Video · Accessi</small></div>
-              <div class="node n4"><b>Dati &amp; server</b><small>Backup · NAS</small></div>
+              <a class="node n1" href="#software-cnc"><b>Automazioni CNC</b><small>Macchine · programmi</small></a>
+              <a class="node n2" href="#orion"><b>Robotica</b><small>EAC Orion</small></a>
+              <a class="node n3" href="#tank"><b>Trasformatori</b><small>Casse · isolanti</small></a>
+              <a class="node n4" href="#reti-professionali"><b>Reti e dati</b><small>Wi-Fi · NAS · backup</small></a>
+              <a class="node n5" href="#domotica"><b>Domotica</b><small>Casa · azienda</small></a>
+              <a class="node n6" href="#videosorveglianza"><b>Sicurezza</b><small>Video · accessi</small></a>
             </div>
           </div>
         </div>
+        <nav class="aree" aria-label="Le aree EAC">
+          <a class="tasto cnc" href="cnc/" data-cnc-link>
+            <span class="tasto-foto" aria-hidden="true"><img src="media/aree/tasto-cnc.webp" alt="" width="520" height="416"></span>
+            <span class="tasto-nome"><img src="cnc/media/ico-enterprise.svg" alt="" width="21" height="23">EAC CNC</span>
+            <strong>Lavori con macchine CNC?</strong>
+            <span class="tasto-vai">Scopri <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="tasto orion" href="orion/" data-area-link="EAC ORION">
+            <span class="tasto-foto" aria-hidden="true"><img src="media/aree/tasto-orion.webp" alt="" width="520" height="416"></span>
+            <span class="tasto-nome"><img src="media/aree/logo-orion.svg" alt="" width="21" height="23">EAC Orion</span>
+            <strong>Il robot umanoide di EAC</strong>
+            <span class="tasto-vai">Scopri <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="tasto tank" href="tank/" data-area-link="EAC TANK">
+            <span class="tasto-foto" aria-hidden="true"><img src="media/aree/tasto-tank.webp" alt="" width="520" height="416"></span>
+            <span class="tasto-nome"><img src="media/aree/logo-tank.svg" alt="" width="21" height="23">EAC Tank</span>
+            <strong>Casse in ferro per trasformatori</strong>
+            <span class="tasto-vai">Scopri <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="tasto isolanti" href="isolanti/" data-area-link="EAC ISOLANTI">
+            <span class="tasto-foto" aria-hidden="true"><img src="media/aree/tasto-iso.webp" alt="" width="520" height="416"></span>
+            <span class="tasto-nome"><img src="media/aree/logo-isolanti.svg" alt="" width="21" height="23">EAC Isolanti</span>
+            <strong>Legno e cartone per trasformatori</strong>
+            <span class="tasto-vai">Scopri <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span>
+          </a>
+        </nav>
       </div>
-      <a class="scroll-cue" href="#servizi" aria-label="Scorri ai servizi"><span>Scorri</span><i></i></a>
     </section>
 
     <div class="marquee" aria-hidden="true">
       <div class="mq-track">
-        <span>Domotica</span><svg class="ico fill"><use href="#bolt"/></svg><span>Reti professionali</span><svg class="ico fill"><use href="#bolt"/></svg><span>Videosorveglianza</span><svg class="ico fill"><use href="#bolt"/></svg><span>Server &amp; backup</span><svg class="ico fill"><use href="#bolt"/></svg><span>Automazioni</span><svg class="ico fill"><use href="#bolt"/></svg><span>Macchinari</span><svg class="ico fill"><use href="#bolt"/></svg><span>Siti web</span><svg class="ico fill"><use href="#bolt"/></svg><span>App &amp; portali</span><svg class="ico fill"><use href="#bolt"/></svg>
-        <span>Domotica</span><svg class="ico fill"><use href="#bolt"/></svg><span>Reti professionali</span><svg class="ico fill"><use href="#bolt"/></svg><span>Videosorveglianza</span><svg class="ico fill"><use href="#bolt"/></svg><span>Server &amp; backup</span><svg class="ico fill"><use href="#bolt"/></svg><span>Automazioni</span><svg class="ico fill"><use href="#bolt"/></svg><span>Macchinari</span><svg class="ico fill"><use href="#bolt"/></svg><span>Siti web</span><svg class="ico fill"><use href="#bolt"/></svg><span>App &amp; portali</span><svg class="ico fill"><use href="#bolt"/></svg>
+        <span>Domotica</span><svg class="ico fill"><use href="#bolt"/></svg><span>Reti professionali</span><svg class="ico fill"><use href="#bolt"/></svg><span>Videosorveglianza</span><svg class="ico fill"><use href="#bolt"/></svg><span>Server &amp; backup</span><svg class="ico fill"><use href="#bolt"/></svg><span>Automazioni</span><svg class="ico fill"><use href="#bolt"/></svg><span>Macchinari</span><svg class="ico fill"><use href="#bolt"/></svg><span>Siti web</span><svg class="ico fill"><use href="#bolt"/></svg><span>App &amp; portali</span><svg class="ico fill"><use href="#bolt"/></svg><span>Automazioni CNC</span><svg class="ico fill"><use href="#bolt"/></svg><span>Robotica</span><svg class="ico fill"><use href="#bolt"/></svg><span>Casse per trasformatori</span><svg class="ico fill"><use href="#bolt"/></svg><span>Isolanti in legno e cartogeno</span><svg class="ico fill"><use href="#bolt"/></svg>
+        <span>Domotica</span><svg class="ico fill"><use href="#bolt"/></svg><span>Reti professionali</span><svg class="ico fill"><use href="#bolt"/></svg><span>Videosorveglianza</span><svg class="ico fill"><use href="#bolt"/></svg><span>Server &amp; backup</span><svg class="ico fill"><use href="#bolt"/></svg><span>Automazioni</span><svg class="ico fill"><use href="#bolt"/></svg><span>Macchinari</span><svg class="ico fill"><use href="#bolt"/></svg><span>Siti web</span><svg class="ico fill"><use href="#bolt"/></svg><span>App &amp; portali</span><svg class="ico fill"><use href="#bolt"/></svg><span>Automazioni CNC</span><svg class="ico fill"><use href="#bolt"/></svg><span>Robotica</span><svg class="ico fill"><use href="#bolt"/></svg><span>Casse per trasformatori</span><svg class="ico fill"><use href="#bolt"/></svg><span>Isolanti in legno e cartogeno</span><svg class="ico fill"><use href="#bolt"/></svg>
       </div>
     </div>
 
@@ -189,75 +220,109 @@
           <p>Partiamo dall’ambiente reale e costruiamo l’infrastruttura adatta: connettività, automazione, protezione e gestione diventano parti coordinate dello stesso progetto.</p>
         </div>
         <div class="services-grid" data-stagger>
-          <a class="service-card spot" data-code="SYS / 01" href="#domotica" data-reveal>
-            <span class="service-icon"><svg class="ico"><use href="#i-home"/></svg></span>
+          <a class="service-card spot area-service" data-code="SYS / 01" href="#domotica" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/servizi/casa.webp" alt="" loading="lazy" width="620" height="459"></span>
+            <span class="service-icon esa"><svg class="ico"><use href="#i-home"/></svg></span>
             <h3>Domotica e smart building</h3>
             <p>Luci, clima, tapparelle, accessi, energia e scenari coordinati in un’esperienza semplice da usare, a casa e in azienda.</p>
             <ul><li>Home Assistant</li><li>Controllo locale</li><li>Dashboard</li></ul>
             <span class="more">Scopri <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot" data-code="NET / 02" href="#reti-professionali" data-reveal>
-            <span class="service-icon"><svg class="ico"><use href="#i-net"/></svg></span>
+          <a class="service-card spot area-service" data-code="NET / 02" href="#reti-professionali" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/servizi/rete.webp" alt="" loading="lazy" width="620" height="459"></span>
+            <span class="service-icon esa"><svg class="ico"><use href="#i-net"/></svg></span>
             <h3>Reti professionali</h3>
             <p>Wi-Fi, cablaggio, ponti radio, switching e segmentazione progettati per coprire spazi reali e sostenere tutti i sistemi connessi.</p>
             <ul><li>Wi-Fi &amp; mesh</li><li>VLAN</li><li>VPN</li></ul>
             <span class="more">Scopri <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot" data-code="SEC / 03" href="vision/" data-vision-link data-reveal>
-            <span class="service-icon"><svg class="ico"><use href="#i-cam"/></svg></span>
+          <a class="service-card spot area-service" data-code="SEC / 03" href="vision/" data-vision-link data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/servizi/camera.webp" alt="" loading="lazy" width="620" height="459"></span>
+            <span class="service-icon esa"><svg class="ico"><use href="#i-cam"/></svg></span>
             <h3>Videosorveglianza ed EAC Vision</h3>
             <p>Il nostro registratore EAC NVR con AI locale: riconosce persone, veicoli e animali, ti avvisa con la foto e registra 24/7. Niente cloud, niente abbonamenti.</p>
             <ul><li>AI locale</li><li>Notifiche</li><li>EAC NVR</li></ul>
             <span class="more">Esplora EAC Vision <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot" data-code="DAT / 04" href="#server-backup" data-reveal>
-            <span class="service-icon"><svg class="ico"><use href="#i-server"/></svg></span>
+          <a class="service-card spot area-service" data-code="DAT / 04" href="#server-backup" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/servizi/nas.webp" alt="" loading="lazy" width="620" height="459"></span>
+            <span class="service-icon esa"><svg class="ico"><use href="#i-server"/></svg></span>
             <h3>Server, backup e automazione</h3>
             <p>NAS, backup, accesso remoto e workflow digitali per proteggere i dati e ridurre attività ripetitive nei processi aziendali.</p>
             <ul><li>NAS &amp; backup</li><li>Automazioni</li><li>Assistenza</li></ul>
             <span class="more">Scopri <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot" data-code="AUT / 05" href="#automazioni" data-reveal>
-            <span class="service-icon"><svg class="ico"><use href="#i-flow"/></svg></span>
+          <a class="service-card spot area-service" data-code="AUT / 05" href="#automazioni" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/servizi/flusso.webp" alt="" loading="lazy" width="620" height="459"></span>
+            <span class="service-icon esa"><svg class="ico"><use href="#i-flow"/></svg></span>
             <h3>Automazioni aziendali</h3>
             <p>Documenti, richieste, notifiche e attività ripetitive collegati in flussi ordinati, verificabili e su misura.</p>
             <ul><li>Workflow</li><li>Documenti</li><li>AI supervisionata</li></ul>
             <span class="more">Scopri <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot" data-code="WEB / 06" href="#web-siti" data-reveal>
-            <span class="service-icon"><svg class="ico"><use href="#i-web"/></svg></span>
+          <a class="service-card spot area-service" data-code="WEB / 06" href="#web-siti" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/servizi/sito.webp" alt="" loading="lazy" width="620" height="459"></span>
+            <span class="service-icon esa"><svg class="ico"><use href="#i-web"/></svg></span>
             <h3>Siti aziendali ed e-commerce</h3>
             <p>Siti veloci e responsive per presentare l’azienda, raccogliere contatti e vendere prodotti o servizi online.</p>
             <ul><li>Responsive</li><li>SEO</li><li>E-commerce</li></ul>
             <span class="more">Scopri <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot" data-code="APP / 07" href="#web-portali" data-reveal>
-            <span class="service-icon"><svg class="ico"><use href="#i-app"/></svg></span>
+          <a class="service-card spot area-service" data-code="APP / 07" href="#web-portali" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/servizi/app.webp" alt="" loading="lazy" width="620" height="459"></span>
+            <span class="service-icon esa"><svg class="ico"><use href="#i-app"/></svg></span>
             <h3>Portali e applicazioni web</h3>
             <p>Aree clienti, strumenti interni e applicazioni su misura accessibili ovunque direttamente dal browser.</p>
             <ul><li>Web app</li><li>Area clienti</li><li>Gestionali</li></ul>
             <span class="more">Scopri <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot" data-code="API / 08" href="#web-dashboard" data-reveal>
-            <span class="service-icon"><svg class="ico"><use href="#i-chart"/></svg></span>
+          <a class="service-card spot area-service" data-code="API / 08" href="#web-dashboard" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/servizi/dashboard.webp" alt="" loading="lazy" width="620" height="459"></span>
+            <span class="service-icon esa"><svg class="ico"><use href="#i-chart"/></svg></span>
             <h3>Dashboard e integrazioni</h3>
             <p>Dati, impianti e servizi riuniti in interfacce operative semplici, collegate tramite API e automazioni.</p>
             <ul><li>Dashboard</li><li>API</li><li>Integrazioni</li></ul>
             <span class="more">Scopri <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot featured-service" data-code="MCH / 09" href="#automazione-macchinari" data-reveal>
-            <span class="service-icon"><svg class="ico"><use href="#i-gear"/></svg></span>
+          <a class="service-card spot area-service featured-service" data-code="MCH / 09" href="#automazione-macchinari" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/servizi/macchine.webp" alt="" loading="lazy" width="620" height="459"></span>
+            <span class="service-icon esa"><svg class="ico"><use href="#i-gear"/></svg></span>
             <h3>Automazione di macchinari</h3>
             <p>Controllo, sensori, interfacce e raccolta dati per rendere macchine e linee più coordinate e semplici da gestire.</p>
             <ul><li>PLC &amp; HMI</li><li>Revamping</li><li>Monitoraggio</li></ul>
             <span class="more">Scopri <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
-          <a class="service-card spot cnc-service" data-code="CNC / 10" href="cnc/" data-cnc-link data-reveal>
-            <span class="service-icon"><svg class="ico"><use href="#i-cnc"/></svg></span>
+          <a class="service-card spot area-service cnc-service" data-code="CNC / 10" href="cnc/" data-cnc-link data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/servizi/cnc.webp" alt="" loading="lazy" width="1240" height="653"></span>
+            <span class="service-icon"><img src="cnc/media/ico-enterprise.svg" alt="" width="50" height="50"></span>
             <h3>EAC CNC</h3>
             <p>AlphaPilot Enterprise gestisce tutta l’officina, dal preventivo alla spedizione. AlphaPilot Pro e Start preparano disegni e programmi per pantografi, laser, plasma, torni e macchine per pietra e marmo. La compatibilità si verifica per modello e controllo.</p>
             <ul><li>Enterprise</li><li>Pro</li><li>Start</li></ul>
             <span class="more">Esplora EAC CNC <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot area-service orion" data-code="ORN / 11" href="orion/" data-area-link="EAC ORION" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/tasto-orion.webp" alt="" loading="lazy" width="520" height="416"></span>
+            <span class="service-icon"><img src="media/aree/logo-orion.svg" alt="" width="50" height="55"></span>
+            <h3>EAC Orion</h3>
+            <p>Il robot umanoide progettato in EAC: un metro e cinquanta, mani a cinque dita e un volto che è uno schermo. È un progetto in sviluppo.</p>
+            <ul><li>Robot umanoide</li><li>Stazioni di energia</li><li>Voce</li></ul>
+            <span class="more">Esplora EAC Orion <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot area-service tank" data-code="TNK / 12" href="tank/" data-area-link="EAC TANK" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/tank-intero-m.webp" alt="" loading="lazy" width="520" height="416"></span>
+            <span class="service-icon"><img src="media/aree/logo-tank.svg" alt="" width="50" height="55"></span>
+            <h3>EAC Tank</h3>
+            <p>Casse in ferro per trasformatori costruite sul tuo disegno: cassa, coperchio, torrette, conservatore e accessori, fino alla vernice.</p>
+            <ul><li>Casse</li><li>Conservatori</li><li>Carpenteria</li></ul>
+            <span class="more">Esplora EAC Tank <svg class="ico"><use href="#arrow"/></svg></span>
+          </a>
+          <a class="service-card spot area-service isolanti" data-code="ISO / 13" href="isolanti/" data-area-link="EAC ISOLANTI" data-reveal>
+            <span class="area-img" aria-hidden="true"><img src="media/aree/iso-intero-m.webp" alt="" loading="lazy" width="520" height="416"></span>
+            <span class="service-icon"><img src="media/aree/logo-isolanti.svg" alt="" width="50" height="55"></span>
+            <h3>EAC Isolanti</h3>
+            <p>Isolatori e isolanti per trasformatori in legno densificato e cartogeno: cilindri, stecche, spaziatori, anelli e supporti lavorati a misura.</p>
+            <ul><li>Legno</li><li>Cartogeno</li><li>Kit a misura</li></ul>
+            <span class="more">Esplora EAC Isolanti <svg class="ico"><use href="#arrow"/></svg></span>
           </a>
         </div>
       </div>
@@ -331,6 +396,69 @@
           <span class="cnc-preview-screen"><img src="cnc/media/enterprise/officina.webp" alt="Officina 3D di AlphaPilot Enterprise con le macchine e il loro stato" width="1600" height="1000" loading="lazy"></span>
           <span class="cnc-preview-flow" aria-hidden="true"><span>Disegno del cliente</span><svg class="ico"><use href="#arrow"/></svg><strong>Pezzo spedito</strong></span>
           <span class="cnc-preview-action">Esplora i software CNC <svg class="ico"><use href="#arrow"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="focus-section" id="orion">
+      <div class="shell focus-grid reverse">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">ORN / 11 · EAC Orion</p>
+          <h2>Orion, il robot umanoide <em>disegnato in EAC.</em></h2>
+          <p>Un metro e cinquanta, mani a cinque dita, un volto che è uno schermo. Orion è un progetto in sviluppo: il corpo è disegnato al computer pezzo per pezzo, la sua voce lavora già dentro AlphaPilot Enterprise.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Corpo</h3><p>63 assi di movimento e 525 pezzi disegnati, dalla testa alle dita.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Energia</h3><p>Una cartuccia estraibile sulla schiena e due stazioni di appoggio, oggi allo studio.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Voce</h3><p>È lo stesso Orion che in AlphaPilot Enterprise risponde su commesse, macchine e magazzino.</p></div></div>
+          </div>
+          <a class="button lg magnetic cnc-focus-cta" href="orion/" data-area-link="EAC ORION">Conosci Orion <svg class="ico"><use href="#arrow"/></svg></a>
+        </div>
+        <a class="focus-visual panel cnc-preview area-vista orion" href="orion/" data-area-link="EAC ORION" data-reveal aria-label="Fai il giro del robot: EAC Orion">
+          <span class="panel-bar"><b>EAC / ORION</b><span class="panel-state progetto">IN SVILUPPO</span></span>
+          <span class="area-scena"><img src="media/aree/orion/saluto.webp" alt="Orion, il robot umanoide di EAC, saluta con la mano destra" width="900" height="1336" loading="lazy"></span>
+          <span class="cnc-preview-action">Fai il giro del robot <svg class="ico"><use href="#arrow"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="focus-section alt" id="tank">
+      <div class="shell focus-grid">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">TNK / 12 · EAC Tank</p>
+          <h2>Casse per trasformatori, <em>dal disegno alla vernice.</em></h2>
+          <p>Casse in ferro saldate, coperchi, torrette, conservatori e accessori costruiti sul disegno del cliente. Nella pagina trovi un modello 3D da montare e smontare pezzo per pezzo.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Sul tuo disegno</h3><p>Partiamo da STEP, DWG, DXF o PDF e sviluppiamo le lamiere.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Lamiera e saldatura</h3><p>Taglio, piega, calandratura e saldatura, con le prove di tenuta concordate.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Finitura e montaggio</h3><p>Preparazione, vernice nel colore richiesto e accessori montati.</p></div></div>
+          </div>
+          <a class="button lg magnetic cnc-focus-cta" href="tank/" data-area-link="EAC TANK">Scopri EAC Tank <svg class="ico"><use href="#arrow"/></svg></a>
+        </div>
+        <a class="focus-visual panel cnc-preview area-vista tank" href="tank/" data-area-link="EAC TANK" data-reveal aria-label="Apri il modello 3D: EAC Tank">
+          <span class="panel-bar"><b>EAC / TANK</b><span class="panel-state">SU DISEGNO</span></span>
+          <span class="area-scena"><img src="media/aree/tank-intero.webp" alt="Cassa per trasformatore con conservatore, torrette e radiatori, modello EAC" width="1200" height="921" loading="lazy"></span>
+          <span class="cnc-preview-action">Apri il modello 3D <svg class="ico"><use href="#arrow"/></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="focus-section" id="isolanti">
+      <div class="shell focus-grid reverse">
+        <div class="focus-copy" data-reveal>
+          <p class="kicker">ISO / 13 · EAC Isolanti</p>
+          <h2>Legno e cartogeno <em>per trasformatori.</em></h2>
+          <p>Cilindri, stecche, spaziatori, anelli, traverse e supporti per cavi: isolatori e isolanti solidi lavorati a misura, pezzo singolo o kit già ordinato per il montaggio.</p>
+          <div class="focus-list">
+            <div class="focus-item"><span>01</span><div><h3>Cartogeno</h3><p>Il cartone isolante per trasformatori: cilindri, stecche, spaziatori e collari sagomati.</p></div></div>
+            <div class="focus-item"><span>02</span><div><h3>Legno densificato</h3><p>Anelli di pressione, traverse, blocchi e morsetti per i cavi.</p></div></div>
+            <div class="focus-item"><span>03</span><div><h3>Pronti al montaggio</h3><p>Ogni pezzo con il suo codice, imballato nell’ordine in cui serve.</p></div></div>
+          </div>
+          <a class="button lg magnetic cnc-focus-cta" href="isolanti/" data-area-link="EAC ISOLANTI">Scopri EAC Isolanti <svg class="ico"><use href="#arrow"/></svg></a>
+        </div>
+        <a class="focus-visual panel cnc-preview area-vista isolanti" href="isolanti/" data-area-link="EAC ISOLANTI" data-reveal aria-label="Apri il kit in 3D: EAC Isolanti">
+          <span class="panel-bar"><b>EAC / ISOLANTI</b><span class="panel-state">A MISURA</span></span>
+          <span class="area-scena"><img src="media/aree/iso-intero.webp" alt="Kit di isolanti in legno e cartogeno per trasformatore trifase, modello EAC" width="1200" height="852" loading="lazy"></span>
+          <span class="cnc-preview-action">Apri il kit in 3D <svg class="ico"><use href="#arrow"/></svg></span>
         </a>
       </div>
     </section>
@@ -551,7 +679,7 @@
           <div class="field"><label for="azienda">Azienda <span>(facoltativa)</span></label><input id="azienda" name="azienda" type="text" autocomplete="organization" placeholder="Nome azienda" maxlength="160"></div>
           <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="nome@azienda.it" maxlength="200" required></div>
           <div class="field"><label for="telefono">Telefono <span>(facoltativo)</span></label><input id="telefono" name="telefono" type="tel" autocomplete="tel" placeholder="Per essere ricontattato" maxlength="60"></div>
-          <div class="field"><label for="tipo">Tipo di progetto</label><select id="tipo" name="tipo" required><option value="" selected disabled>Seleziona un servizio</option><option>Sito web o e-commerce</option><option>Applicazione web o portale</option><option>Automazione aziendale</option><option>Automazione di macchinari</option><option>Domotica o smart building</option><option>Reti e infrastruttura</option><option>Videosorveglianza ed EAC Vision</option><option>Altro progetto</option></select></div>
+          <div class="field"><label for="tipo">Tipo di progetto</label><select id="tipo" name="tipo" required><option value="" selected disabled>Seleziona un servizio</option><option>Sito web o e-commerce</option><option>Applicazione web o portale</option><option>Automazione aziendale</option><option>Automazione di macchinari</option><option>Domotica o smart building</option><option>Reti e infrastruttura</option><option>Videosorveglianza ed EAC Vision</option><option>EAC Orion</option><option>EAC Tank: casse per trasformatori</option><option>EAC Isolanti: legno e cartogeno</option><option>Altro progetto</option></select></div>
           <div class="field"><label for="macchina">Tipo di macchina CNC <span>(se pertinente)</span></label><select id="macchina" name="macchina"><option value="" selected>Seleziona la tecnologia</option><option>Pantografo o centro di lavoro</option><option>Taglio laser</option><option>Taglio plasma</option><option>Taglio ad acqua (waterjet)</option><option>Elettroerosione a filo</option><option>Tornio CNC</option><option>Pietra e marmo</option><option>Altro macchinario</option></select></div>
           <div class="field"><label for="modello">Marca, modello e controllo <span>(se pertinente)</span></label><input id="modello" name="modello" type="text" placeholder="Es. marca, modello, controllo" maxlength="160"></div>
           <div class="field"><label for="budget">Budget indicativo</label><select id="budget" name="budget" required><option value="" selected disabled>Seleziona una fascia</option><option>Da definire</option><option>Fino a 2.500 €</option><option>Da 2.500 € a 5.000 €</option><option>Da 5.000 € a 10.000 €</option><option>Oltre 10.000 €</option></select></div>
@@ -575,15 +703,22 @@
       <div class="footer-main">
         <div>
           <span class="footer-brand"><img src="media/eac-mark.png" alt="" width="30" height="28" loading="lazy"> EAC Technologies</span>
-          <p>Electronic Ascione Company · Soluzioni tecnologiche integrate per case e aziende: domotica, reti, sicurezza, dati, automazioni, web e app.</p>
+          <p>Electronic Ascione Company · Soluzioni tecnologiche integrate per case e aziende: domotica, reti, sicurezza, dati, automazioni, web e app, software CNC, robotica, casse e isolanti per trasformatori.</p>
         </div>
         <nav class="footer-col" aria-label="Link utili">
           <b>Sito</b>
           <a href="#servizi">Servizi</a>
-          <a href="vision/">EAC Vision</a>
           <a href="#metodo">Come lavoriamo</a>
           <a href="#chi-siamo">Chi siamo</a>
           <a href="#contatti">Contatti</a>
+        </nav>
+        <nav class="footer-col" aria-label="Le aree EAC">
+          <b>Le aree EAC</b>
+          <a href="cnc/">EAC CNC</a>
+          <a href="orion/">EAC Orion</a>
+          <a href="tank/">EAC Tank</a>
+          <a href="isolanti/">EAC Isolanti</a>
+          <a href="vision/">EAC Vision</a>
         </nav>
         <div class="footer-col">
           <b>Contatti</b>
@@ -617,6 +752,6 @@
     </div>
   </div>
 
-  <script src="assets/app.js?v=5"></script>
+  <script src="assets/app.js?v=6"></script>
 </body>
 </html>

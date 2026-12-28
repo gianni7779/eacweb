@@ -10,6 +10,13 @@
   var finePointer = window.matchMedia('(pointer: fine)').matches;
   var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
 
+  // sito aperto dal PC con un doppio clic: i collegamenti alle cartelle vanno alla loro pagina
+  if (window.location.protocol === 'file:') each(document.querySelectorAll('a[href]'), function (a) {
+    var h = a.getAttribute('href');
+    if (/^[a-z]+:/i.test(h) || !/\/(#.*)?$/.test(h)) return;
+    a.setAttribute('href', h.replace(/\/(#.*)?$/, '/index.html$1'));
+  });
+
   // introduzione: barra di avvio, poi la schermata sale (solo alla prima visita)
   var loader = document.getElementById('loader');
   if (loader && root.classList.contains('intro')) {
@@ -346,14 +353,15 @@
   var cncTransition = document.getElementById('cnc-transition');
   if (cncTransition) {
     var cncLabel = cncTransition.querySelector('strong');
-    each(document.querySelectorAll('a[data-cnc-link], a[data-vision-link]'), function (link) {
+    each(document.querySelectorAll('a[data-cnc-link], a[data-vision-link], a[data-area-link]'), function (link) {
       link.addEventListener('click', function (event) {
         if (reduced || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target === '_blank') return;
         event.preventDefault();
         if (document.body.classList.contains('cnc-leaving')) return;
         var isVision = link.hasAttribute('data-vision-link');
-        if (cncLabel) cncLabel.textContent = isVision ? 'EAC VISION' : 'EAC CNC';
-        try { sessionStorage.setItem(isVision ? 'eac-vision-arriving' : 'eac-cnc-arriving', '1'); } catch (err) { /* navigazione privata */ }
+        var area = link.getAttribute('data-area-link');
+        if (cncLabel) cncLabel.textContent = area || (isVision ? 'EAC VISION' : 'EAC CNC');
+        try { if (!area) sessionStorage.setItem(isVision ? 'eac-vision-arriving' : 'eac-cnc-arriving', '1'); } catch (err) { /* navigazione privata */ }
         document.body.classList.add('cnc-leaving');
         window.setTimeout(function () { window.location.href = link.href; }, 690);
       });
