@@ -200,7 +200,7 @@ html.js .nota { opacity: 0; animation: fadeUp .7s var(--ez) forwards; animation-
 @media (max-width: 374px) { .nota { font-size: .54rem; gap: 4px; } .nota span { padding: 5px 6px; } }
 @media (max-width: 374px) { .mobile-cta a { padding-inline: 4px; font-size: .74rem; } }
 
-/* stazione di Orion: ricarica, cambio della batteria, spinotto */
+/* Orion: cambio della batteria, spina automatica, autonomia */
 .stazione .v3d { height: clamp(460px, 72svh, 680px); }
 .stazione .modi { flex: 1; grid-auto-rows: minmax(0, 1fr); gap: 10px; margin: 0; }
 .stazione .modi button { position: relative; align-items: center; padding: 14px 13px 17px; overflow: hidden; border-color: var(--line); }
@@ -244,4 +244,32 @@ html.js .nota { opacity: 0; animation: fadeUp .7s var(--ez) forwards; animation-
   .stazione .v3d { height: 500px; }
   .carica { left: 12px; top: 12px; padding: 9px 13px 9px 11px; }
   .etichetta { padding: 5px 8px; gap: 6px; }
+}
+
+/* Il saluto, compreso il polso, resta entro l'inquadratura su schermi stretti. */
+body.orion .prod .prod-img img { object-fit: contain; object-position: center bottom; }
+body.orion .giro { width: min(100%, 548px); max-height: min(80svh, 820px); aspect-ratio: .68; }
+body.orion .giro-aiuto { max-width: 100%; text-align: center; }
+body.orion .giro-aiuto svg { flex: 0 0 auto; }
+body.orion .etichetta { transition: opacity .12s; }
+body.orion .stazione .breve {display:none;}
+body.orion .stazione .v3d-info { min-height: 83px; }
+@media (max-width: 900px) {
+  body.orion .giro { width: min(100%, 440px); max-height: 78svh; }
+}
+@media (max-width: 900px) {
+  body.orion .giro-aiuto { padding: 8px 12px; font-size: .68rem; }
+  body.orion .stazione .v3d-info b { font-size: .97rem; }
+  body.orion .stazione .v3d-info span { font-size: .8rem; }
+  body.orion .carica b { font-size: 1.1rem; }
+  body.orion .carica > i { height: 36px; width: 21px; }
+  body.orion .stazione .v3d { height: clamp(335px, 55svh, 570px); }
+  body.orion .stazione .montaggio-lista { flex-direction:row; gap:6px; padding:9px; }
+  body.orion .stazione .modi { grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px; }
+  body.orion .stazione .modi button { min-height:46px; display:flex; text-align:center; justify-content:center; align-items:center; padding:4px 1px 6px; border-radius:10px; }
+  body.orion .stazione .modi b { font-size:clamp(.65rem,3.15vw,.81rem); }
+  body.orion .stazione .breve {display:inline;}
+  body.orion .stazione .modi i,body.orion .stazione .modi small,body.orion .stazione .lunga {display:none;}
+  body.orion .stazione .play { width:46px; min-height:46px; margin:0; padding:0; gap:0; }
+  body.orion .stazione .play span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
 }
