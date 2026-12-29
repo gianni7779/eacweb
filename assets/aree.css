@@ -273,18 +273,3 @@ body.orion .stazione .v3d-info { min-height: 83px; }
   body.orion .stazione .play { width:46px; min-height:46px; margin:0; padding:0; gap:0; }
   body.orion .stazione .play span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
 }
-
-body.orion .giro { max-height: min(69svh, 732px); }
-body.orion .giro-aiuto { border: 0; background: none; margin-top: 6px; padding: 5px 0; gap: 7px; }
-.prove-orion:not([hidden]) { display:flex; align-items:center; justify-content:center; gap:10px; margin:9px auto 0; width:min(100%,372px); }
-.prove-orion button { display:flex; flex:1; position:relative; gap:9px; justify-content:center; align-items:center; padding:9px 5px; background: rgba(var(--rgb),.06); color:var(--tx); border:1px solid rgba(var(--rgb),.38); border-radius:14px; cursor:pointer; font:600 .85rem/1.26 var(--ff-d); min-height:46px; transition:background .22s,border-color .22s; overflow:hidden; }
-.prove-orion button:hover,.prove-orion [aria-pressed=true] { border-color:var(--acc); background:rgba(var(--rgb),.15); }
-.prove-orion button:focus-visible { outline:2px solid var(--acc); outline-offset:3px; }
-.prove-orion button i { flex:0 0 11px; height:12px; background:var(--acc); clip-path:polygon(12% 0,100% 50%,12% 100%); }
-.prove-orion [aria-pressed=true] i { clip-path:inset(5% 0 round 2px); }
-.prove-orion [aria-pressed=true]::after { content:""; position:absolute; bottom:0; left:0; background:var(--acc); width:var(--parte,0%); height:3px; }
-@media (max-width:900px) {
-  body.orion .giro { max-height:min(67svh,max(288px,calc(100svh - 262px))); }
-  .prove-orion { gap:6px; }
-  .prove-orion button { gap:6px; font-size:clamp(.69rem,3.35vw,.84rem); }
-}
